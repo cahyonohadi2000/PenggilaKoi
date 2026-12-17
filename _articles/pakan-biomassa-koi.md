@@ -4,7 +4,7 @@ slug: pakan-biomassa-koi
 category: Pakan
 summary: Gunakan estimasi berat ikan agar pemberian pakan lebih terukur.
 intro: Jumlah ikan saja belum cukup. Sepuluh koi kecil dan sepuluh koi jumbo menghasilkan kebutuhan pakan serta limbah yang berbeda.
-cover: ""
+cover: /assets/articles/pakan-biomassa-koi.webp
 author: Penggila Koi
 date: 2026-08-25
 reading_time: 5 menit membaca

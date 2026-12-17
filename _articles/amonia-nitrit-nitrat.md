@@ -4,7 +4,7 @@ slug: amonia-nitrit-nitrat
 category: Kualitas Air
 summary: Pahami perjalanan limbah nitrogen dan tindakan dasar ketika parameternya meningkat.
 intro: Pakan yang habis dimakan tetap menghasilkan limbah. Inilah perjalanan nitrogen dan hubungannya dengan biofilter.
-cover: ""
+cover: /assets/articles/amonia-nitrit-nitrat.webp
 author: Penggila Koi
 date: 2026-09-01
 reading_time: 6 menit membaca

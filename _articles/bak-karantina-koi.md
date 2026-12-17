@@ -4,7 +4,7 @@ slug: bak-karantina-koi
 category: Kesehatan
 summary: Kurangi risiko kesalahan dosis dengan menghitung volume air aktual.
 intro: Dosis yang benar dimulai dari volume air aktual—bukan kapasitas yang tertulis pada bak atau perkiraan mata.
-cover: ""
+cover: /assets/articles/bak-karantina-koi.webp
 author: Penggila Koi
 date: 2026-08-18
 reading_time: 5 menit membaca
