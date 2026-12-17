@@ -1,7 +1,6 @@
 :root { --niji-ink: #0a223a; --niji-deep: #061a2e; --niji-aqua: #67c6d3; --niji-mist: #e9f5f6; --niji-red: #ce353c; }
 .nijikawa-site { background: #fbfcfc; color: var(--niji-ink); }
 .nijikawa-site .topbar { z-index: 20; }
-.nijikawa-site .main-nav a { font-size: 12px; }
 .niji-hero { position: relative; overflow: hidden; color: #fff; background: radial-gradient(ellipse at 76% 46%, rgba(19,83,108,.5), transparent 34%), linear-gradient(125deg,#071a2e 0%,#0b304b 100%); }
 .niji-hero:after { content:""; position:absolute; width:520px; height:520px; border:1px solid rgba(255,255,255,.07); border-radius:50%; right:-185px; top:-285px; box-shadow:0 0 0 45px rgba(255,255,255,.018),0 0 0 90px rgba(255,255,255,.018); pointer-events:none; }
 .niji-hero-inner { position:relative; z-index:1; max-width:1200px; min-height:565px; margin:auto; padding:65px 30px 55px; display:grid; grid-template-columns:1.02fr .98fr; gap:54px; align-items:center; }
