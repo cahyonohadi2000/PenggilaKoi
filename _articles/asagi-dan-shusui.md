@@ -42,7 +42,7 @@ Asagi dibedakan terutama dari tingkat gelap atau terangnya warna biru di punggun
 
 ## Mengenal Shusui
 
-Shusui adalah Asagi versi **doitsu**, yaitu koi yang hampir tanpa sisik. Varietas ini dikembangkan oleh Yoshigoro Akiyama di Jepang pada awal 1900-an, dengan menyilangkan Asagi dan ikan mas cermin dari Jerman. Shusui sering disebut sebagai varietas doitsu pertama. Namanya berarti "air musim gugur".
+Shusui adalah Asagi versi **doitsu**, yaitu koi yang hampir tanpa sisik. Breeder yang berhasil menemukan varietas ini adalah Yoshigoro Akiyama di Jepang pada awal 1900-an, lewat persilangan Asagi dengan ikan mas cermin dari Jerman. Shusui sering disebut sebagai varietas doitsu pertama. Namanya berarti "air musim gugur".
 
 Karena hampir tanpa sisik, Shusui tidak memiliki pola jaring. Kulitnya tampak bersih dan terang, sementara warna biru muncul dari **barisan sisik besar** di sepanjang punggung. Barisan sisik ini idealnya tersusun rapi di kiri dan kanan sirip punggung, lalu menyatu menjadi satu baris menuju ekor.
 
