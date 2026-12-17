@@ -263,3 +263,12 @@
 .niji-breeder-facts { margin:0 0 16px; padding:12px 0 0 15px; border-top:1px solid #e8eef0; color:#4f6370; font-size:11.5px; line-height:1.6; }
 .niji-breeder-facts li { margin:0 0 6px; }
 .niji-breeder-facts li::marker { color:#08738b; }
+
+/* Digestion explainer */
+.niji-digest-art { display:flex; align-items:center; padding-bottom:40px; }
+.niji-digest-art svg { min-height:0; height:auto; }
+.niji-digest-steps { gap:11px; counter-reset:none; }
+.niji-digest-steps li { align-items:start; line-height:1.6; color:#c9d9df; }
+.niji-digest-steps b { padding-top:3px; }
+.niji-digest-steps strong { color:#fff; font-weight:700; }
+.niji-formula-overview-copy > .niji-digest-note { margin:18px 0 0; padding:10px 12px; border-left:2px solid #f2c36b; border-radius:4px; background:rgba(242,195,107,.08); color:#e9dcc0; font-size:11px; line-height:1.6; }
