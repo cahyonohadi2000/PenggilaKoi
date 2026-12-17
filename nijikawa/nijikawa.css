@@ -257,6 +257,6 @@
 .niji-breeder-card .niji-breeder-info { flex:1; display:flex; flex-direction:column; align-items:flex-start; }
 .niji-breeder-card .niji-breeder-info p { min-height:0; }
 .niji-breeder-card .niji-profile-status { margin-top:auto; padding-top:7px; color:#08738b; background:#e9f4f6; }
-.niji-breeder-card .niji-breeder-info p + .niji-profile-status { margin-top:16px; }
+.niji-breeder-card .niji-breeder-info p { margin-bottom:16px; }
 @media(max-width:1000px) { .niji-breeder-grid { grid-template-columns:repeat(2,1fr); } }
 @media(max-width:650px) { .niji-breeder-grid { grid-template-columns:1fr; } .niji-breeder-photo-real { height:auto; aspect-ratio:4/5; } }
