@@ -31,7 +31,18 @@ calculatorToolTabs.forEach((tab, index) => {
   });
 });
 
-selectCalculatorTool(window.location.hash === '#kalkulator-pakan' ? 'feed' : window.location.hash === '#dosis-treatment' ? 'treatment' : 'composition');
+function selectCalculatorFromHash() {
+  const hash = window.location.hash;
+  selectCalculatorTool(hash === '#kalkulator-pakan' ? 'feed' : hash === '#dosis-treatment' ? 'treatment' : 'composition');
+  if (hash === '#kalkulator-pakan' || hash === '#dosis-treatment') {
+    document.querySelector('#kalkulator')?.scrollIntoView();
+  }
+}
+
+selectCalculatorFromHash();
+window.addEventListener('hashchange', () => {
+  if (['#kalkulator', '#kalkulator-pakan', '#dosis-treatment'].includes(window.location.hash)) selectCalculatorFromHash();
+});
 
 const tabs = document.querySelectorAll('.shape-tab');
 const rectangleFields = document.querySelector('#rectangle-fields');

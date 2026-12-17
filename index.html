@@ -7,13 +7,13 @@ title: Penggila Koi Tools
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#087ea4">
-  <meta name="description" content="Kalkulator dan panduan praktis untuk penghobi koi.">
-  <title>Penggila Koi Tools</title>
+  <meta name="description" content="Artikel, kalkulator, dan panduan praktis untuk penghobi koi Indonesia.">
+  <title>Penggila Koi: Artikel dan Tools Koi</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261218-1">
+  <link rel="stylesheet" href="styles.css?v=20261218-2">
 </head>
 <body>
   <header class="topbar">
@@ -26,224 +26,75 @@ title: Penggila Koi Tools
   </header>
 
   <main>
-    <section class="hero" id="beranda">
-      <div class="hero-copy">
-        <p class="eyebrow">TOOLS PRAKTIS UNTUK KOI KEEPER</p>
-        <h1>Rawat kolam dengan hitungan yang lebih tepat.</h1>
-        <p>Mulai dari volume air. Hasil pengukuran yang benar membantu menentukan kapasitas pompa, jumlah pakan, dan dosis treatment.</p>
-        <a class="primary-button" href="#kalkulator">Hitung volume kolam</a>
-      </div>
-      <figure class="water-card hero-technical-card">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" role="img" aria-labelledby="skema-title skema-desc">
-  <title id="skema-title">Skema kolam koi 5 × 4 meter</title>
-  <desc id="skema-desc">Denah kolam 500 × 400 cm dengan dua bottom drain 4 inci, skimmer, tiga return 2 inci, dan lima ruang filter: pengendapan, mekanis, biologis, aerasi, serta pompa dan UV. Potongan melintang menunjukkan kedalaman 110 cm dengan lantai miring ke drain. Volume 22.000 liter, chamber minimal 6.600 liter, pompa sekitar 22.000 liter per jam, aerator 154 sampai 220 LPM.</desc>
-  <defs>
-    <style>
-      .h{font-family:Manrope,"DM Sans",sans-serif;font-weight:800;fill:#08223b}
-      .t{font-family:"DM Sans",sans-serif;fill:#08223b}
-      .m{font-family:"DM Sans",sans-serif;fill:#627282}
-      .lbl{font-size:13px;font-weight:600}
-      .sm{font-size:12px}
-      .cap{font-size:12px;font-weight:700;letter-spacing:.12em}
-      .dim{stroke:#627282;stroke-width:1.2;fill:none}
-      .dirty{stroke:#08223b;stroke-width:4;fill:none;stroke-linejoin:round;stroke-linecap:round}
-      .clean{stroke:#1fb5cc;stroke-width:4;fill:none;stroke-linejoin:round;stroke-linecap:round}
-      .under{stroke-dasharray:9 6}
-      .wall{fill:#d9e3e8;stroke:#08223b;stroke-width:1.5}
-      .water{fill:#d4f0f5}
-      .ch{fill:#ffffff;stroke:#08223b;stroke-width:1.5}
-      .tile{fill:#ffffff;stroke:#d8e5e9;stroke-width:1.2}
-      .flow{stroke:#087ea4;stroke-width:1.6;fill:none;stroke-dasharray:3 7;stroke-linecap:round;opacity:.75}
-    </style>
-    <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0 0 10 5 0 10z" fill="#627282"/>
-    </marker>
-    <marker id="af" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#087ea4"/>
-    </marker>
-    <marker id="ac" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto">
-      <path d="M0 0 10 5 0 10z" fill="#1fb5cc"/>
-    </marker>
-    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="8" stroke="#b9c8cf" stroke-width="2"/>
-    </pattern>
-  </defs>
+    {% assign latest_articles = site.articles | where: 'published', true | sort: 'date' | reverse %}
+    {% assign bulan = "Januari,Februari,Maret,April,Mei,Juni,Juli,Agustus,September,Oktober,November,Desember" | split: "," %}
+    <section class="home-feed" id="beranda" aria-labelledby="home-feed-title">
+      <div class="home-feed-layout">
+        <div class="home-feed-main">
+          <div class="home-feed-heading">
+            <p class="eyebrow">ARTIKEL TERBARU</p>
+            <h1 id="home-feed-title">Belajar merawat koi bersama Penggila Koi</h1>
+            <p>Panduan praktis seputar kualitas air, pakan, kesehatan, varietas, dan breeding untuk koi keeper Indonesia.</p>
+          </div>
+          {% for article in latest_articles limit: 9 %}
+          {% assign m = article.date | date: "%-m" | minus: 1 %}
+          {% capture tanggal %}{{ article.date | date: "%-d" }} {{ bulan[m] }} {{ article.date | date: "%Y" }}{% endcapture %}
+          {% if forloop.first %}
+          <a class="feed-lead" href="{{ article.url | relative_url }}">
+            {% if article.cover and article.cover != "" %}<img class="feed-lead-cover" src="{{ article.cover | relative_url }}" alt="" width="720" height="450">{% endif %}
+            <span class="feed-lead-body">
+              <span class="feed-meta"><span class="feed-badge">TERBARU</span><span class="article-category">{{ article.category | upcase }}</span></span>
+              <h2>{{ article.title }}</h2>
+              <p>{{ article.summary }}</p>
+              <span class="feed-date">{{ tanggal }}{% if article.reading_time %} · {{ article.reading_time }}{% endif %}</span>
+              <span class="read-more">Baca artikel →</span>
+            </span>
+          </a>
+          <div class="feed-grid">
+          {% else %}
+            <a class="feed-card" href="{{ article.url | relative_url }}">
+              {% if article.cover and article.cover != "" %}<img class="feed-card-cover" src="{{ article.cover | relative_url }}" alt="" loading="lazy" width="480" height="300">{% endif %}
+              <span class="feed-card-body">
+                <span class="article-category">{{ article.category | upcase }}</span>
+                <h3>{{ article.title }}</h3>
+                <p>{{ article.summary }}</p>
+                <span class="feed-date">{{ tanggal }}{% if article.reading_time %} · {{ article.reading_time }}{% endif %}</span>
+              </span>
+            </a>
+          {% endif %}
+          {% if forloop.last %}</div>{% endif %}
+          {% endfor %}
+          <a class="feed-all-link" href="/artikel/">Lihat semua artikel →</a>
+        </div>
 
-  <rect width="1200" height="730" rx="24" fill="#f7fcfd"/>
-
-  <!-- Header -->
-  <text x="48" y="62" class="h" font-size="27">Skema kolam koi 5 × 4 m</text>
-  <text x="48" y="88" class="m" font-size="15">Contoh hasil kalkulator volume · kedalaman air 110 cm</text>
-
-  <!-- ===== PLAN VIEW ===== -->
-  <text x="80" y="128" class="m cap">DENAH</text>
-
-  <!-- dimension 500 cm -->
-  <line x1="80" y1="140" x2="580" y2="140" class="dim" marker-start="url(#ah)" marker-end="url(#ah)"/>
-  <rect x="300" y="131" width="60" height="18" fill="#f7fcfd"/>
-  <text x="330" y="145" class="t sm" text-anchor="middle" font-weight="700">500 cm</text>
-
-  <!-- dimension 400 cm -->
-  <line x1="34" y1="172" x2="34" y2="572" class="dim" marker-start="url(#ah)" marker-end="url(#ah)"/>
-  <rect x="25" y="342" width="18" height="60" fill="#f7fcfd"/>
-  <text transform="translate(38 372) rotate(-90)" class="t sm" text-anchor="middle" font-weight="700">400 cm</text>
-
-  <!-- pond walls + water -->
-  <rect x="66" y="158" width="528" height="428" rx="4" class="wall"/>
-  <rect x="80" y="172" width="500" height="400" class="water"/>
-
-  <!-- circulation hint -->
-  <rect x="150" y="236" width="360" height="276" rx="70" class="flow"/>
-  <path d="M322 236h12" class="flow" marker-end="url(#af)"/>
-  <path d="M510 368v12" class="flow" marker-end="url(#af)"/>
-  <path d="M338 512h-12" class="flow" marker-end="url(#af)"/>
-  <path d="M150 380v-12" class="flow" marker-end="url(#af)"/>
-  <text x="330" y="292" class="h" font-size="17" text-anchor="middle">Kolam utama</text>
-  <text x="330" y="314" class="m" font-size="14" text-anchor="middle">±22.000 liter</text>
-
-  <!-- under-floor dirty pipes from drains -->
-  <path d="M205 372 V606" class="dirty under"/>
-  <path d="M455 372 V606 H205" class="dirty under"/>
-  <!-- skimmer line -->
-  <path d="M96 196 H52 V606 H120 V626" class="dirty"/>
-  <path d="M205 606 H120" class="dirty under"/>
-
-  <!-- bottom drains -->
-  <g>
-    <circle cx="205" cy="372" r="13" fill="#fff" stroke="#08223b" stroke-width="1.6"/>
-    <path d="M196 372h18M205 363v18M199 366l12 12M211 366l-12 12" stroke="#08223b" stroke-width="1"/>
-    <circle cx="455" cy="372" r="13" fill="#fff" stroke="#08223b" stroke-width="1.6"/>
-    <path d="M446 372h18M455 363v18M449 366l12 12M461 366l-12 12" stroke="#08223b" stroke-width="1"/>
-    <text x="205" y="348" class="t lbl" text-anchor="middle">Bottom drain 4″</text>
-    <text x="455" y="348" class="t lbl" text-anchor="middle">Bottom drain 4″</text>
-  </g>
-
-  <!-- skimmer -->
-  <rect x="80" y="182" width="34" height="28" fill="#fff" stroke="#08223b" stroke-width="1.6"/>
-  <path d="M86 189h22M86 196h22M86 203h22" stroke="#08223b" stroke-width="1"/>
-  <text x="122" y="201" class="t lbl">Skimmer</text>
-
-  <!-- clean return line -->
-  <path d="M594 650 H620 V210 H584" class="clean"/>
-  <path d="M620 500 H584" class="clean"/>
-  <path d="M620 210 V164 H420 V176" class="clean"/>
-  <!-- return nozzles -->
-  <g fill="#fff" stroke="#08223b" stroke-width="1.5">
-    <rect x="570" y="203" width="14" height="14" rx="3"/>
-    <rect x="570" y="493" width="14" height="14" rx="3"/>
-    <rect x="413" y="172" width="14" height="14" rx="3"/>
-  </g>
-  <text x="562" y="236" class="t lbl" text-anchor="end">Return 2″</text>
-  <text x="562" y="482" class="t lbl" text-anchor="end">Return 2″</text>
-  <text x="438" y="203" class="t lbl">Return 2″</text>
-
-  <!-- ===== FILTER CHAMBERS ===== -->
-  <rect x="66" y="626" width="528" height="78" rx="4" class="wall"/>
-  <g>
-    <rect x="76" y="634" width="96" height="62" class="ch"/>
-    <rect x="180" y="634" width="96" height="62" class="ch"/>
-    <rect x="284" y="634" width="96" height="62" class="ch"/>
-    <rect x="388" y="634" width="96" height="62" class="ch"/>
-    <rect x="492" y="634" width="92" height="62" class="ch"/>
-  </g>
-  <!-- chamber fills -->
-  <rect x="77" y="672" width="94" height="23" fill="url(#hatch)"/>
-  <g stroke="#627282" stroke-width="3" stroke-linecap="round">
-    <path d="M196 668v20M208 668v20M220 668v20M232 668v20M244 668v20M256 668v20"/>
-  </g>
-  <g fill="none" stroke="#627282" stroke-width="1.5">
-    <circle cx="300" cy="676" r="5"/><circle cx="314" cy="682" r="5"/><circle cx="328" cy="674" r="5"/><circle cx="342" cy="683" r="5"/><circle cx="356" cy="675" r="5"/><circle cx="366" cy="686" r="4"/><circle cx="307" cy="688" r="4"/><circle cx="335" cy="689" r="4"/>
-  </g>
-  <g fill="none" stroke="#087ea4" stroke-width="1.3">
-    <circle cx="412" cy="684" r="3"/><circle cx="420" cy="676" r="2.5"/><circle cx="430" cy="686" r="3"/><circle cx="438" cy="672" r="2.5"/><circle cx="448" cy="682" r="3"/><circle cx="458" cy="674" r="2.5"/><circle cx="466" cy="686" r="3"/>
-  </g>
-  <line x1="404" y1="692" x2="472" y2="692" stroke="#08223b" stroke-width="2"/>
-  <circle cx="518" cy="678" r="11" fill="#fff" stroke="#08223b" stroke-width="1.6"/>
-  <path d="M512 678h12M520 673l5 5-5 5" stroke="#08223b" stroke-width="1.4" fill="none"/>
-  <rect x="536" y="671" width="40" height="14" rx="7" fill="#fff" stroke="#08223b" stroke-width="1.6"/>
-  <text x="556" y="682" class="t" font-size="9" font-weight="700" text-anchor="middle">UV</text>
-
-  <g class="t" font-size="11" font-weight="700">
-    <text x="84" y="652">1 Pengendapan</text>
-    <text x="188" y="652">2 Mekanis</text>
-    <text x="292" y="652">3 Biologis</text>
-    <text x="396" y="652">4 Aerasi</text>
-    <text x="500" y="652">5 Pompa+UV</text>
-  </g>
-  <!-- arrows between chambers -->
-  <g fill="#08223b">
-    <path d="M172 660l8 4-8 4z"/><path d="M276 660l8 4-8 4z"/><path d="M380 660l8 4-8 4z"/><path d="M484 660l8 4-8 4z"/>
-  </g>
-
-  <!-- ===== SECTION VIEW ===== -->
-  <text x="680" y="128" class="m cap">POTONGAN MELINTANG</text>
-  <!-- ground -->
-  <rect x="680" y="160" width="452" height="190" fill="#e7eef1"/>
-  <path d="M680 160H1132" stroke="#627282" stroke-width="1.2"/>
-  <!-- pond cavity -->
-  <path d="M704 160V292L906 312L1108 292V160Z" fill="#f7fcfd"/>
-  <path d="M704 172V292L906 312L1108 292V172Z" class="water"/>
-  <path d="M704 172H1108" stroke="#087ea4" stroke-width="1.5"/>
-  <path d="M704 160V292L898 311M914 311L1108 292V160" fill="none" stroke="#08223b" stroke-width="5" stroke-linejoin="round"/>
-  <!-- drain in floor -->
-  <rect x="896" y="309" width="20" height="10" fill="#fff" stroke="#08223b" stroke-width="1.5"/>
-  <path d="M906 319V338H1132" class="dirty under"/>
-  <text x="922" y="334" class="t sm" font-weight="600">ke chamber</text>
-  <text x="760" y="286" class="m sm">lantai miring ke drain</text>
-  <!-- depth dimension -->
-  <line x1="1150" y1="172" x2="1150" y2="292" class="dim" marker-start="url(#ah)" marker-end="url(#ah)"/>
-  <text transform="translate(1168 232) rotate(-90)" class="t sm" text-anchor="middle" font-weight="700">110 cm</text>
-
-  <!-- ===== KEY FIGURES ===== -->
-  <g>
-    <rect x="680" y="376" width="222" height="78" rx="14" class="tile"/>
-    <text x="698" y="402" class="m" font-size="13">Volume air</text>
-    <text x="698" y="434" class="h" font-size="24">22.000 L</text>
-
-    <rect x="910" y="376" width="222" height="78" rx="14" class="tile"/>
-    <text x="928" y="402" class="m" font-size="13">Chamber filter (min. 30%)</text>
-    <text x="928" y="434" class="h" font-size="24">6.600 L</text>
-
-    <rect x="680" y="464" width="222" height="78" rx="14" class="tile"/>
-    <text x="698" y="490" class="m" font-size="13">Pompa (1× sirkulasi/jam)</text>
-    <text x="698" y="522" class="h" font-size="24">22.000 L/jam</text>
-
-    <rect x="910" y="464" width="222" height="78" rx="14" class="tile"/>
-    <text x="928" y="490" class="m" font-size="13">Aerator</text>
-    <text x="928" y="522" class="h" font-size="24">154–220 LPM</text>
-
-    <rect x="680" y="552" width="222" height="78" rx="14" class="tile"/>
-    <text x="698" y="578" class="m" font-size="13">Bottom drain</text>
-    <text x="698" y="610" class="h" font-size="24">2 × 4 inci</text>
-
-    <rect x="910" y="552" width="222" height="78" rx="14" class="tile"/>
-    <path d="M928 576h34" class="dirty"/><text x="972" y="580" class="t sm" font-weight="600">Air kotor ke filter</text>
-    <path d="M928 596h34" class="clean"/><text x="972" y="600" class="t sm" font-weight="600">Air bersih kembali</text>
-    <path d="M928 616h34" class="dirty under" stroke-width="3"/><text x="972" y="620" class="t sm" font-weight="600">Pipa di bawah lantai</text>
-  </g>
-
-  <text x="680" y="664" class="m sm">Ilustrasi konsep, tidak berskala. Ukuran pipa dan pompa perlu</text>
-  <text x="680" y="681" class="m sm">disesuaikan dengan panjang jalur, elevasi, dan kehilangan tekanan.</text>
-</svg>
-      </figure>
-    </section>
-
-    <section class="features" id="fitur" aria-labelledby="feature-title">
-      <div class="section-heading">
-        <div><p class="eyebrow">DASHBOARD</p><h2 id="feature-title">Pilih kebutuhan Paman</h2></div>
-        <span class="status-pill">MVP 1.0</span>
-      </div>
-      <div class="feature-grid">
-        <a class="feature-card available" href="#kalkulator"><span class="feature-icon">▱</span><span><strong>Volume Kolam</strong><small>Hitung liter dan kebutuhan pompa</small></span><span class="arrow">→</span></a>
-        <a class="feature-card available" href="#kalkulator-pakan"><span class="feature-icon">◌</span><span><strong>Kalkulator Pakan</strong><small>Hitung kebutuhan harian dan per sesi</small></span><span class="arrow">→</span></a>
-        <a class="feature-card available" href="#dosis-treatment"><span class="feature-icon">+</span><span><strong>Dosis Treatment</strong><small>Garam, obat bubuk, dan obat cair</small></span><span class="arrow">→</span></a>
-        <a class="feature-card available" href="#varietas"><span class="feature-icon">◇</span><span><strong>Varietas Koi</strong><small>Kenali ciri dan fokus kualitas</small></span><span class="arrow">→</span></a>
-        <a class="feature-card available" href="ebook-gila-koi/"><span class="feature-icon">▥</span><span><strong>Ebook Gila Koi</strong><small>Buku pedoman lengkap memelihara koi</small></span><span class="arrow">→</span></a>
-        <a class="feature-card available" href="ebook-dokter-koi/"><span class="feature-icon">✚</span><span><strong>Ebook Dokter Koi</strong><small>Kenali penyakit koi dan cara menanganinya</small></span><span class="arrow">→</span></a>
-        <a class="feature-card available" href="ebook-feeding-protocol/"><span class="feature-icon">◎</span><span><small class="free-label">FREE EBOOK</small><strong>Japanese Breeder Feeding Protocol</strong><small>Cara breeder Jepang memberi pakan koi</small></span><span class="arrow">→</span></a>
-        <a class="feature-card available" href="ebook-kohaku/"><span class="feature-icon">▤</span><span><small class="construction-label">WIP</small><strong>Ebook Kohaku</strong><small>Panduan memahami kualitas, pola, dan potensi</small></span><span class="arrow">→</span></a>
+        <aside class="home-sidebar" aria-label="Tools dan ebook">
+          <div class="sidebar-box sidebar-tools">
+            <p class="sidebar-title">TOOLS KOLAM</p>
+            <a class="sidebar-link" href="#kalkulator"><span class="sidebar-icon" aria-hidden="true">▱</span><span><strong>Volume Kolam</strong><small>Liter, pompa, chamber, aerasi</small></span></a>
+            <a class="sidebar-link" href="#kalkulator-pakan"><span class="sidebar-icon" aria-hidden="true">◌</span><span><strong>Kalkulator Pakan</strong><small>Kebutuhan harian dan per sesi</small></span></a>
+            <a class="sidebar-link" href="#dosis-treatment"><span class="sidebar-icon" aria-hidden="true">＋</span><span><strong>Dosis Treatment</strong><small>Garam, obat bubuk, obat cair</small></span></a>
+            <a class="sidebar-link" href="#varietas"><span class="sidebar-icon" aria-hidden="true">◇</span><span><strong>Varietas Koi</strong><small>Ciri dan fokus kualitas</small></span></a>
+          </div>
+          <div class="sidebar-box sidebar-ebooks">
+            <p class="sidebar-title">EBOOK</p>
+            <a class="sidebar-link" href="/ebook-gila-koi/"><span class="sidebar-icon" aria-hidden="true">▥</span><span><strong>Gila Koi</strong><small>Pedoman lengkap memelihara koi</small></span></a>
+            <a class="sidebar-link" href="/ebook-dokter-koi/"><span class="sidebar-icon" aria-hidden="true">✚</span><span><strong>Dokter Koi</strong><small>Kenali penyakit dan penanganannya</small></span></a>
+            <a class="sidebar-link" href="/ebook-feeding-protocol/"><span class="sidebar-icon" aria-hidden="true">◎</span><span><strong>Japanese Breeder Feeding Protocol <em class="sidebar-badge sidebar-badge-free">FREE</em></strong><small>Cara breeder Jepang memberi pakan</small></span></a>
+            <a class="sidebar-link" href="/ebook-kohaku/"><span class="sidebar-icon" aria-hidden="true">▤</span><span><strong>Kohaku <em class="sidebar-badge sidebar-badge-wip">WIP</em></strong><small>Kualitas, pola, dan potensi</small></span></a>
+          </div>
+          <div class="sidebar-box sidebar-explore">
+            <p class="sidebar-title">JELAJAHI</p>
+            <a class="sidebar-link" href="/rekomendasi/"><span class="sidebar-icon" aria-hidden="true">★</span><span><strong>Rekomendasi</strong><small>Peralatan dan pakan pilihan</small></span></a>
+            <a class="sidebar-link" href="/koi-farm/"><span class="sidebar-icon" aria-hidden="true">⌂</span><span><strong>Koi Farm</strong><small>Direktori breeder dan farm</small></span></a>
+          </div>
+        </aside>
       </div>
     </section>
+
+    <div class="tools-divider" id="tools">
+      <p class="eyebrow">TOOLS PENGGILA KOI</p>
+      <h2>Kalkulator kolam, pakan, dan treatment</h2>
+    </div>
 
     <section class="calculator-tools" id="kalkulator" aria-label="Kalkulator kolam, pakan, dan treatment">
       <div class="calculator-tool-tabs" role="tablist" aria-label="Pilih kalkulator">
@@ -444,21 +295,6 @@ title: Penggila Koi Tools
       </div>
     </section>
 
-    {% assign latest_articles = site.articles | where: 'published', true | sort: 'date' | reverse %}
-    <section class="home-articles" aria-labelledby="home-article-title">
-      <div class="section-heading">
-        <div><p class="eyebrow">EDUKASI KOI</p><h2 id="home-article-title">Artikel terbaru</h2></div>
-        <a class="text-link" href="artikel/">Lihat semua artikel →</a>
-      </div>
-      <div class="article-card-grid">
-        {% for article in latest_articles limit: 3 %}
-        <a class="article-card{% if forloop.first %} featured{% endif %}" href="{{ article.url | relative_url }}">
-          <span class="article-category">{{ article.category | upcase }}</span><h3>{{ article.title }}</h3><p>{{ article.summary }}</p><span class="read-more">Baca artikel →</span>
-        </a>
-        {% endfor %}
-      </div>
-    </section>
-
     <section class="water-guide" aria-labelledby="water-guide-title">
       <div class="section-heading">
         <div><p class="eyebrow">PANDUAN CEPAT</p><h2 id="water-guide-title">Tiga parameter limbah nitrogen</h2></div>
@@ -473,6 +309,6 @@ title: Penggila Koi Tools
   </main>
 
   <footer><span>© 2026 Penggila Koi</span><span>Dibuat untuk koi keeper Indonesia</span></footer>
-  <script src="app.js?v=20261003-3"></script>
+  <script src="app.js?v=20261218-1"></script>
 </body>
 </html>
