@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#061b30">
-  <meta name="description" content="Ebook Dokter Koi karya Doni Bastian: panduan mengenali gejala, penyakit, obat, antibiotika, obat herbal, dan pakan koi.">
+  <meta name="description" content="Ebook Dokter Koi karya Doni Bastian, buku wajib penghobi koi pemula: panduan mengenali gejala, penyakit, obat, antibiotika, obat herbal, dan pakan koi.">
   <title>Ebook Dokter Koi | Penggila Koi</title>
   <link rel="icon" href="../assets/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,8 +20,28 @@
     .about-book strong { display:block; color:var(--ebook-navy); font:800 30px Manrope,sans-serif; }
     .about-book span { display:block; margin-top:6px; color:#5b6672; font-size:14px; line-height:1.5; }
     .purchase-box a.ebook-button { width:100%; margin-top:18px; }
+    .must-badge { display:inline-flex; align-items:center; gap:8px; margin:0 0 20px; padding:8px 14px; border-radius:99px; color:#1b1203; background:var(--ebook-gold); font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    .compare-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:52px; }
+    .compare-grid article { padding:30px 28px; border-radius:20px; }
+    .compare-grid h3 { margin:0 0 16px; font:800 20px Manrope,sans-serif; }
+    .compare-grid ul { margin:0; padding:0; list-style:none; display:grid; gap:12px; }
+    .compare-grid li { display:flex; gap:10px; font-size:15px; line-height:1.55; }
+    .compare-grid li b { flex:none; width:22px; height:22px; display:grid; place-items:center; border-radius:50%; font-size:12px; }
+    .compare-bad { border:1px solid #f0d6d4; background:#fdf6f5; color:#5b3a37; }
+    .compare-bad h3 { color:#9b231d; } .compare-bad li b { color:#fff; background:#c9453e; }
+    .compare-good { border:1px solid #cfe3ea; background:#f2f9fb; color:#24485e; }
+    .compare-good h3 { color:var(--ebook-navy); } .compare-good li b { color:#fff; background:#1d8a5b; }
+    .symptom-section { padding:105px 0; background:var(--ebook-cream); }
+    .symptom-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+    .symptom-grid article { padding:24px; border:1px solid #e6dfcf; border-radius:18px; background:#fff; }
+    .symptom-grid h3 { margin:0 0 8px; color:var(--ebook-navy); font:800 18px Manrope,sans-serif; line-height:1.35; }
+    .symptom-grid p { margin:0; color:#5f6f7b; font-size:14px; line-height:1.6; }
+    .symptom-grid small { display:inline-block; margin-top:14px; padding:5px 10px; border-radius:99px; color:var(--ebook-red); background:#fbecea; font-size:11px; font-weight:800; letter-spacing:.06em; }
+    .mid-cta { margin-top:40px; display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:center; text-align:center; }
+    .mid-cta p { margin:0; color:#4e5f6c; font-size:16px; }
+    .value-line { margin-top:18px !important; padding:14px 16px; border-left:3px solid var(--ebook-gold); border-radius:0 12px 12px 0; background:rgba(255,255,255,.06); color:#e5edf2 !important; }
     @media (max-width: 760px) {
-      .chapter-grid, .about-book { grid-template-columns:1fr; }
+      .chapter-grid, .about-book, .compare-grid, .symptom-grid { grid-template-columns:1fr; }
     }
   </style>
 </head>
@@ -48,17 +68,19 @@
       <div class="hero-glow"></div>
       <div class="ebook-shell hero-layout">
         <div class="ebook-hero-copy">
+          <p class="must-badge">Wajib untuk penghobi koi pemula</p>
           <p class="ebook-kicker">EBOOK DOKTER KOI · DONI BASTIAN</p>
-          <h1>Kenali penyakitnya lebih awal, tangani koi dengan langkah yang tepat.</h1>
-          <p class="hero-lead">Dokter Koi membahas gejala koi sakit, penyebabnya, jenis penyakit dari parasit hingga virus, serta obat, antibiotika, obat herbal, dan pakan untuk mendukung pemulihan.</p>
+          <h1>Punya koi tapi belum punya buku ini? Siapkan sebelum koi jatuh sakit.</h1>
+          <p class="hero-lead">Hampir setiap penghobi pemula pernah panik melihat koinya menggesek badan, muncul bintik putih, atau siripnya geripis. Dokter Koi memandu Paman membaca gejala, mengenali penyakitnya, lalu memilih obat dan pakan yang tepat, tanpa menebak-nebak.</p>
           <div class="hero-benefits" aria-label="Keunggulan ebook">
             <span>160 halaman</span>
             <span>15 bab</span>
-            <span>Penyakit · Obat · Pakan</span>
+            <span>25 penyakit &amp; gangguan</span>
+            <span>Bahasa Indonesia</span>
           </div>
           <div class="hero-price">
             <div><small>Harga promo ebook</small><strong>Rp49.000</strong><del>Rp99.000</del></div>
-            <a class="ebook-button" href="#harga">Dapatkan ebook <span>→</span></a>
+            <a class="ebook-button" href="https://lynk.id/penggilakoi/1mep4lgj4801" target="_blank" rel="noopener">Beli ebook sekarang <span>→</span></a>
           </div>
         </div>
         <figure class="cover-stage">
@@ -71,12 +93,55 @@
     <section class="problem-section">
       <div class="ebook-shell problem-layout">
         <div>
-          <p class="ebook-kicker red">KENAPA BUKU INI</p>
-          <h2>Terlambat mengenali gejala bisa membuat koi sulit disembuhkan.</h2>
+          <p class="ebook-kicker red">KENAPA PEMULA WAJIB PUNYA</p>
+          <h2>Koi jarang mati karena penyakit yang tak bisa diobati. Lebih sering karena terlambat atau salah langkah.</h2>
         </div>
         <div class="problem-copy">
-          <p>Koi yang sakit sering masih terlihat berenang normal. Tanda-tandanya baru tampak jika diamati dari dekat: perubahan perilaku, warna, lendir, sirip, atau bagian tubuh lainnya. Ketika gejala terlewat, penanganan menjadi lebih sulit.</p>
-          <p>Dokter Koi membantu Paman membaca gejala, memahami penyebabnya, lalu memilih langkah perawatan yang sesuai, bukan sekadar mencoba obat satu per satu.</p>
+          <p>Koi yang sakit sering masih terlihat berenang normal. Tandanya baru tampak jika diamati dari dekat: perubahan perilaku, warna, lendir, sirip, atau bagian tubuh lainnya. Pemula biasanya baru sadar ketika kondisinya sudah berat.</p>
+          <p>Lalu datang kepanikan: bertanya di grup, mendapat sepuluh saran berbeda, dan mencoba obat satu per satu. Waktu habis, koi makin lemah.</p>
+          <p><strong>Dokter Koi dibuat untuk memutus kebiasaan itu.</strong> Paman punya satu pegangan yang runut, dari gejala pertama sampai pemulihan.</p>
+        </div>
+      </div>
+      <div class="ebook-shell compare-grid">
+        <article class="compare-bad">
+          <h3>Tanpa pegangan</h3>
+          <ul>
+            <li><b>✕</b>Menebak penyakit dari foto dan komentar di grup.</li>
+            <li><b>✕</b>Mencoba obat satu per satu tanpa tahu fungsinya.</li>
+            <li><b>✕</b>Gejala awal terlewat, baru bertindak saat koi sudah parah.</li>
+            <li><b>✕</b>Lupa bahwa pakan ikut menentukan pemulihan.</li>
+          </ul>
+        </article>
+        <article class="compare-good">
+          <h3>Dengan Dokter Koi</h3>
+          <ul>
+            <li><b>✓</b>Mencocokkan gejala dengan kelompok penyakitnya: parasit, bakteri, jamur, virus, atau non infeksi.</li>
+            <li><b>✓</b>Memahami obat yang umum dipakai, dari garam ikan, PK, hingga methylene blue.</li>
+            <li><b>✓</b>Mengenali tanda sakit lebih awal, saat koi masih mudah ditolong.</li>
+            <li><b>✓</b>Mendukung pemulihan dengan pakan yang tepat.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="symptom-section">
+      <div class="ebook-shell">
+        <div class="section-title centered">
+          <p class="ebook-kicker red">PASTI PAMAN TEMUI</p>
+          <h2>Saat ini terjadi di kolam, Paman tahu harus membuka bab mana</h2>
+          <p>Situasi yang paling sering membuat pemula panik, dan bagian buku yang membahasnya.</p>
+        </div>
+        <div class="symptom-grid">
+          <article><h3>Koi menggesek badan ke dinding atau dasar kolam</h3><p>Sering menjadi tanda parasit, seperti Argulus, Trichodina, atau Costia.</p><small>BAB VI · PARASIT</small></article>
+          <article><h3>Muncul bintik putih seperti taburan garam</h3><p>Ciri khas white spot yang bisa menyebar cepat ke seluruh kolam.</p><small>BAB VI · PARASIT</small></article>
+          <article><h3>Sirip, ekor, atau insang tampak geripis</h3><p>Dibahas bersama infeksi bakteri seperti fin rot, tail rot, dan gill rot.</p><small>BAB VII · BAKTERI</small></article>
+          <article><h3>Ada luka merah atau borok di badan</h3><p>Kenali koi ulcer dan Aeromonas, serta cara menanganinya.</p><small>BAB VII · BAKTERI</small></article>
+          <article><h3>Perut membengkak dan sisik berdiri</h3><p>Pahami dropsy dan gangguan kantong renang sebelum terlambat.</p><small>BAB VII · BAKTERI</small></article>
+          <article><h3>Bingung memilih garam, PK, atau methylene blue</h3><p>Kenali fungsi obat yang umum dipakai sebelum dituang ke kolam.</p><small>BAB XI · OBAT</small></article>
+        </div>
+        <div class="mid-cta">
+          <p>Lebih tenang kalau panduannya sudah ada di ponsel sebelum kejadian.</p>
+          <a class="ebook-button" href="https://lynk.id/penggilakoi/1mep4lgj4801" target="_blank" rel="noopener">Beli Dokter Koi · Rp49.000 <span>→</span></a>
         </div>
       </div>
     </section>
@@ -139,10 +204,11 @@
       <div class="ebook-shell reader-layout">
         <div>
           <p class="ebook-kicker">UNTUK SIAPA?</p>
-          <h2>Untuk Paman yang ingin siap ketika koi mulai menunjukkan tanda sakit.</h2>
+          <h2>Kalau Paman baru memulai hobi koi, buku ini sebaiknya jadi yang pertama dibeli.</h2>
         </div>
         <div class="reader-list">
-          <p><span>✓</span> Penghobi pemula yang belum tahu harus berbuat apa saat koi sakit.</p>
+          <p><span>✓</span> Penghobi pemula yang baru punya kolam atau baru membeli koi pertama.</p>
+          <p><span>✓</span> Paman yang belum tahu harus berbuat apa saat koi sakit.</p>
           <p><span>✓</span> Pemilik kolam yang ingin mengenali gejala sejak awal.</p>
           <p><span>✓</span> Penghobi yang ingin memahami fungsi obat sebelum memakainya.</p>
           <p><span>✓</span> Pembaca buku Gila Koi yang ingin pembahasan kesehatan lebih dalam.</p>
@@ -154,8 +220,9 @@
       <div class="ebook-shell offer-card">
         <div class="offer-copy">
           <p class="ebook-kicker gold">VERSI EBOOK</p>
-          <h2>Simpan panduan Dokter Koi di ponsel Paman.</h2>
-          <p>Saat koi menunjukkan gejala sakit, panduan bisa langsung dibuka di dekat kolam.</p>
+          <h2>Simpan "dokter" koi di ponsel Paman, sebelum dibutuhkan.</h2>
+          <p>Saat koi menunjukkan gejala sakit, panduan bisa langsung dibuka di dekat kolam, tanpa menunggu jawaban dari grup.</p>
+          <p class="value-line">Harganya lebih murah daripada kehilangan satu ekor koi karena salah penanganan.</p>
           <div class="offer-note"><span>File PDF</span><span>Dibaca di ponsel atau laptop</span><span>Checkout via Lynk.id</span></div>
         </div>
         <div class="purchase-box">
@@ -172,6 +239,7 @@
         <div><p class="ebook-kicker red">PERTANYAAN UMUM</p><h2>Sebelum membeli</h2></div>
         <div class="faq-list">
           <details open><summary>Apakah ebook ini cocok untuk pemula?</summary><p>Ya. Dokter Koi memang disusun untuk membantu penghobi pemula yang sering kesulitan mengetahui langkah yang harus dilakukan saat koi sakit.</p></details>
+          <details><summary>Koi saya masih sehat. Apakah perlu membeli sekarang?</summary><p>Justru paling baik dibaca saat koi masih sehat. Paman jadi lebih cepat mengenali tanda awal, dan tidak perlu belajar dalam keadaan panik ketika koi mulai sakit.</p></details>
           <details><summary>Apakah ebook ini menggantikan diagnosis ahli?</summary><p>Tidak. Ebook ini membantu Paman mengenali gejala dan memahami pilihan perawatan. Untuk kasus berat atau yang tidak membaik, tetap minta arahan ahli kesehatan ikan.</p></details>
           <details><summary>Apa bedanya dengan buku Gila Koi?</summary><p>Gila Koi membahas hobi koi secara menyeluruh, dari kolam hingga budidaya. Dokter Koi fokus lebih dalam pada penyakit, obat, dan pakan untuk pemulihan.</p></details>
           <details><summary>Bagaimana saya menerima ebook?</summary><p>Setelah pembayaran di halaman Lynk.id selesai, ebook dikirim sesuai alur yang tersedia pada halaman checkout tersebut.</p></details>
