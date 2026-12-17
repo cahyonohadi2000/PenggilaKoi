@@ -4,7 +4,7 @@ slug: kolam-koi-musim-hujan
 category: Kualitas Air
 summary: Hujan deras bisa mengubah kimia air kolam dalam semalam. Kenali risikonya dan langkah sederhana untuk menjaga koi tetap aman.
 intro: Musim hujan sering dianggap aman karena kolam terasa sejuk dan air bertambah sendiri. Padahal, hujan deras yang turun berhari-hari dapat menurunkan pH dan KH, mengurangi oksigen terlarut, serta membawa kotoran dari luar masuk ke kolam. Perubahan ini kerap terjadi diam-diam, dan baru disadari ketika koi mulai lesu atau menggantung di permukaan.
-cover: ""
+cover: /assets/articles/kolam-koi-musim-hujan.webp
 author: Penggila Koi
 date: 2026-12-17
 reading_time: 5 menit membaca
