@@ -246,3 +246,17 @@
 .niji-formula-more[open] summary::after { content:"−"; }
 .niji-formula-more > p { margin:10px 0 0; color:#b0c4ce; font-size:11px; line-height:1.72; }
 .niji-formula-more summary:focus-visible { outline:2px solid #8ed6dc; outline-offset:4px; border-radius:2px; }
+
+/* Breeder profiles with real photos */
+.niji-breeder-grid { grid-template-columns:repeat(4,1fr); }
+.niji-breeder-card { display:flex; flex-direction:column; }
+.niji-breeder-photo-real { height:auto; margin:0; aspect-ratio:3/4; display:block; background:#0c263f; }
+.niji-breeder-photo-real:before,.niji-breeder-photo-real:after { content:none; }
+.niji-breeder-photo-real img { width:100%; height:100%; display:block; object-fit:cover; object-position:center 30%; }
+.niji-breeder-photo-real figcaption { position:absolute; left:0; right:0; bottom:0; padding:28px 14px 11px; color:#e4f1f4; background:linear-gradient(transparent,rgba(6,26,46,.82)); font-size:8px; font-weight:800; letter-spacing:.14em; }
+.niji-breeder-card .niji-breeder-info { flex:1; display:flex; flex-direction:column; align-items:flex-start; }
+.niji-breeder-card .niji-breeder-info p { min-height:0; }
+.niji-breeder-card .niji-profile-status { margin-top:auto; padding-top:7px; color:#08738b; background:#e9f4f6; }
+.niji-breeder-card .niji-breeder-info p + .niji-profile-status { margin-top:16px; }
+@media(max-width:1000px) { .niji-breeder-grid { grid-template-columns:repeat(2,1fr); } }
+@media(max-width:650px) { .niji-breeder-grid { grid-template-columns:1fr; } .niji-breeder-photo-real { height:auto; aspect-ratio:4/5; } }
