@@ -411,3 +411,16 @@ footer { display: flex; justify-content: space-between; padding: 26px max(5vw, 2
   .main-nav .nav-dropdown-menu a { padding: 9px 0 9px 4px; border-radius: 0; }
   .main-nav .nav-dropdown-menu a:hover, .main-nav .nav-dropdown-menu a.active { background: none; }
 }
+
+/* Nijikawa product packshots on Rekomendasi */
+.recommendation-nijikawa-products { flex-direction:row; align-items:flex-end; gap:12px; padding:22px 18px 18px; min-height:230px; text-decoration:none; }
+.recommendation-nijikawa-products:before { width:300px; height:300px; }
+.recommendation-nijikawa-products:after { width:400px; height:400px; }
+.recommendation-nijikawa-products figure { position:relative; z-index:1; flex:1; max-width:128px; margin:0; padding:8px 8px 6px; border-radius:12px; background:#fff; box-shadow:0 12px 26px rgba(0,0,0,.25); transition:transform .2s ease; }
+.recommendation-nijikawa-products figure.is-center { max-width:146px; transform:translateY(-10px); }
+.recommendation-nijikawa-products img { display:block; width:100%; aspect-ratio:.58; object-fit:cover; }
+.recommendation-nijikawa-products figcaption { margin-top:4px; color:#0b2a44; font-size:9px; font-weight:800; letter-spacing:.04em; text-align:center; }
+.recommendation-nijikawa-products:hover figure { transform:translateY(-4px); }
+.recommendation-nijikawa-products:hover figure.is-center { transform:translateY(-14px); }
+@media(max-width:650px) { .recommendation-nijikawa-products { min-height:0; gap:8px; padding:18px 12px 12px; } }
+@media(prefers-reduced-motion:reduce) { .recommendation-nijikawa-products figure { transition:none; } }
