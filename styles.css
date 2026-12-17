@@ -62,6 +62,7 @@ h2 { font-size: clamp(30px, 4vw, 44px); }
 .feature-card strong, .feature-card small { display: block; }
 .feature-card strong { font-size: 17px; }
 .feature-card small.construction-label { width: max-content; margin: 0 0 9px; padding: 4px 7px; border: 1px solid rgba(255,210,122,.55); border-radius: 999px; color: #ffd27a; background: rgba(255,193,72,.1); font-size: 10px; font-weight: 800; letter-spacing: .08em; line-height: 1; opacity: 1; }
+.feature-card small.free-label { width: max-content; margin: 0 0 9px; padding: 4px 7px; border: 1px solid rgba(110,231,183,.55); border-radius: 999px; color: #6ee7b7; background: rgba(16,185,129,.12); font-size: 10px; font-weight: 800; letter-spacing: .08em; line-height: 1; opacity: 1; }
 .feature-card small { margin-top: 7px; line-height: 1.4; opacity: .62; }
 .arrow { align-self: end; font-size: 24px; }
 
@@ -403,6 +404,7 @@ footer { display: flex; justify-content: space-between; padding: 26px max(5vw, 2
 .main-nav .nav-dropdown-menu a { padding: 10px 14px; border: 0; border-radius: 9px; color: var(--navy); }
 .main-nav .nav-dropdown-menu a:hover, .main-nav .nav-dropdown-menu a.active { color: var(--blue); background: var(--ice); }
 .nav-dropdown-menu .nav-badge { margin-left: 6px; padding: 2px 7px; border-radius: 999px; color: #fff; background: var(--blue); font-size: 10px; font-weight: 800; letter-spacing: .06em; vertical-align: 1px; }
+.nav-dropdown-menu .nav-badge-wip { color: #7a4b00; background: #ffd27a; }
 @media (max-width: 800px) {
   .nav-dropdown { flex-direction: column; }
   .nav-dropdown-toggle { padding: 12px 0; border: 0; cursor: default; }
