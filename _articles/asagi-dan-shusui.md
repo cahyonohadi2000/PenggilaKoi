@@ -46,6 +46,8 @@ Shusui adalah Asagi versi **doitsu**, yaitu koi yang hampir tanpa sisik. Breeder
 
 Karena hampir tanpa sisik, Shusui tidak memiliki pola jaring. Kulitnya tampak bersih dan terang, sementara warna biru muncul dari **barisan sisik besar** di sepanjang punggung. Barisan sisik ini idealnya tersusun rapi di kiri dan kanan sirip punggung, lalu menyatu menjadi satu baris menuju ekor.
 
+![Shusui dengan barisan sisik biru di sepanjang punggung](/assets/varieties/shusui.webp)
+
 Hi pada Shusui boleh naik lebih tinggi dibanding Asagi. Beberapa jenis Shusui yang sering ditemui:
 
 - **Hi Shusui:** merah melebar dari sisi badan sampai ke punggung.
