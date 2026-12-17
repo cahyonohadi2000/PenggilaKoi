@@ -392,3 +392,22 @@ footer { display: flex; justify-content: space-between; padding: 26px max(5vw, 2
 .recommendation-nijikawa-art span,.recommendation-nijikawa-art small { color:#c4d9e0;font-size:8px;font-weight:800;letter-spacing:.17em; }
 .recommendation-nijikawa-art strong { margin:7px 0;color:#9de0e2;font:800 78px/1 Manrope,sans-serif; }
 @media(max-width:650px) { .recommendation-nijikawa { grid-template-columns:1fr; gap:20px; padding:23px; } .recommendation-nijikawa-art { min-height:125px; } .recommendation-nijikawa-art strong { font-size:54px; } }
+
+/* Ebook dropdown menu */
+.nav-dropdown { position: relative; display: flex; }
+.nav-dropdown-toggle { display: flex; align-items: center; gap: 7px; padding: 28px 0 24px; border: 0; border-bottom: 3px solid transparent; background: none; color: inherit; font: inherit; cursor: pointer; }
+.nav-dropdown-toggle::after { content: ""; width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.nav-dropdown-toggle.active, .nav-dropdown:hover .nav-dropdown-toggle, .nav-dropdown:focus-within .nav-dropdown-toggle { color: var(--blue); border-color: var(--blue); }
+.nav-dropdown-menu { position: absolute; top: 100%; right: -16px; z-index: 20; min-width: 290px; padding: 8px; display: none; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+.nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu { display: flex; }
+.main-nav .nav-dropdown-menu a { padding: 10px 14px; border: 0; border-radius: 9px; color: var(--navy); }
+.main-nav .nav-dropdown-menu a:hover, .main-nav .nav-dropdown-menu a.active { color: var(--blue); background: var(--ice); }
+.nav-dropdown-menu .nav-badge { margin-left: 6px; padding: 2px 7px; border-radius: 999px; color: #fff; background: var(--blue); font-size: 10px; font-weight: 800; letter-spacing: .06em; vertical-align: 1px; }
+@media (max-width: 800px) {
+  .nav-dropdown { flex-direction: column; }
+  .nav-dropdown-toggle { padding: 12px 0; border: 0; cursor: default; }
+  .nav-dropdown-toggle::after { display: none; }
+  .nav-dropdown-menu { position: static; min-width: 0; padding: 0 0 6px 14px; display: flex; border: 0; border-left: 2px solid var(--line); border-radius: 0; background: none; box-shadow: none; }
+  .main-nav .nav-dropdown-menu a { padding: 9px 0 9px 4px; border-radius: 0; }
+  .main-nav .nav-dropdown-menu a:hover, .main-nav .nav-dropdown-menu a.active { background: none; }
+}

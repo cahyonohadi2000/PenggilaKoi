@@ -1,7 +1,7 @@
 const pageMenuButton = document.querySelector('.menu-button');
 const pageNavigation = document.querySelector('.main-nav');
 
-const isNestedPage = ['/artikel/', '/rekomendasi/', '/koi-farm/', '/ebook-kohaku/', '/ebook-gila-koi/', '/konsultasi/', '/nijikawa/', '/auction/'].some((path) => window.location.pathname.includes(path));
+const isNestedPage = ['/artikel/', '/rekomendasi/', '/koi-farm/', '/ebook-kohaku/', '/ebook-gila-koi/', '/ebook-dokter-koi/', '/ebook-feeding-protocol/', '/konsultasi/', '/nijikawa/', '/auction/'].some((path) => window.location.pathname.includes(path));
 const localPrefix = isNestedPage ? '../' : '';
 
 if (pageNavigation && !pageNavigation.querySelector('a[href*="auction/"]')) {
