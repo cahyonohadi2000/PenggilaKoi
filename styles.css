@@ -543,3 +543,29 @@ a.product-category-card:hover { border-color: var(--blue); transform: translateY
 .share-copy.copied { color: #fff; background: var(--blue); box-shadow: none; }
 @media (max-width: 560px) { .share-box { padding: 14px 16px; } .share-btn span { display: none; } .share-btn { padding: 10px; } .share-copy span { display: inline; } .share-copy { padding: 10px 13px; } }
 @media (max-width: 420px) { .share-copy span { display: none; } .share-copy { padding: 10px; } }
+
+/* Halaman panduan varietas */
+.variety-guide-link { display: inline-flex; margin-top: 14px; padding: 10px 14px; border-radius: 10px; color: white; background: var(--blue); font-size: 12px; font-weight: 800; }
+.variety-guide-link:hover { background: var(--navy); }
+.variety-hero-grid { max-width: 1000px; margin: auto; display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: center; }
+.variety-hero .variety-hero-grid > div:first-child p:last-child { max-width: 620px; }
+.variety-hero-jp { display: block; margin-top: 8px; color: var(--cyan); font-size: .42em; letter-spacing: .08em; }
+.variety-hero-photo { aspect-ratio: 1; border-radius: 28px; overflow: hidden; background: #118bc4; box-shadow: 0 18px 45px rgba(0,0,0,.25); }
+.variety-hero-photo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.variety-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 0 0 22px; }
+.variety-facts div { padding: 15px 17px; border: 1px solid var(--line); border-radius: 14px; background: white; }
+.variety-facts dt { color: var(--blue); font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.variety-facts dd { margin: 5px 0 0; color: var(--navy); font-size: 14px; line-height: 1.5; }
+.variety-siblings { margin-top: 34px; }
+.variety-siblings > div { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.variety-siblings a { display: flex; gap: 14px; align-items: center; padding: 12px; border: 1px solid var(--line); border-radius: 16px; background: white; }
+.variety-siblings a:hover { border-color: var(--blue); }
+.variety-siblings img { width: 72px; height: 72px; flex: none; border-radius: 12px; object-fit: contain; background: #118bc4; }
+.variety-siblings strong, .variety-siblings small { display: block; }
+.variety-siblings strong { font-family: Manrope; font-size: 16px; }
+.variety-siblings small { margin-top: 3px; color: var(--muted); font-size: 12px; line-height: 1.45; }
+@media (max-width: 760px) {
+  .variety-hero-grid { grid-template-columns: 1fr; gap: 26px; }
+  .variety-hero-photo { max-width: 260px; }
+  .variety-facts, .variety-siblings > div { grid-template-columns: 1fr; }
+}

@@ -80,6 +80,7 @@ const koiVarieties = [
   {
     name: 'Kohaku', japanese: '紅白', category: 'gosanke', group: 'Gosanke', colors: 'Shiroji • Hi',
     image: 'assets/varieties/kohaku.webp',
+    guide: '/varietas/kohaku/',
     pattern: 'radial-gradient(circle at 30% 55%, #c9282d 0 19%, transparent 20%), radial-gradient(circle at 72% 42%, #d43838 0 23%, transparent 24%), #f8fbfa',
     summary: 'Koi nonmetallic dengan dasar putih dan pola merah, tanpa sumi.',
     identify: 'Shiroji putih dengan hi merah yang tersusun seimbang dari kepala hingga mendekati ekor.',
@@ -89,6 +90,7 @@ const koiVarieties = [
   {
     name: 'Taisho Sanke', japanese: '大正三色', category: 'gosanke', group: 'Gosanke', colors: 'Shiroji • Hi • Sumi',
     image: 'assets/varieties/taisho-sanke.webp',
+    guide: '/varietas/taisho-sanke/',
     pattern: 'radial-gradient(circle at 25% 52%, #d22f35 0 18%, transparent 19%), radial-gradient(circle at 65% 45%, #cf3035 0 22%, transparent 23%), radial-gradient(circle at 80% 35%, #101a22 0 8%, transparent 9%), #f8fbfa',
     summary: 'Koi dasar putih dengan pola merah dan bercak sumi sebagai aksen.',
     identify: 'Sumi umumnya berupa pulau kecil di tubuh dan tidak hadir di kepala; sirip dapat memiliki tejima.',
@@ -98,6 +100,7 @@ const koiVarieties = [
   {
     name: 'Showa Sanshoku', japanese: '昭和三色', category: 'gosanke', group: 'Gosanke', colors: 'Sumi • Hi • Shiroji',
     image: 'assets/varieties/showa-sanshoku.webp',
+    guide: '/varietas/showa-sanshoku/',
     pattern: 'linear-gradient(120deg, #101820 0 22%, transparent 23% 40%, #c72f35 41% 63%, transparent 64%), radial-gradient(circle at 75% 30%, #111b24 0 18%, transparent 19%), #f4f7f7',
     summary: 'Koi tiga warna berkarakter dasar hitam dengan hi dan shiroji yang membungkus tubuh.',
     identify: 'Sumi dapat muncul di kepala dan turun melewati garis lateral; motoguro lazim terlihat pada pangkal sirip dada.',
@@ -366,6 +369,7 @@ function renderVarieties() {
             <div><strong>Sering tertukar</strong><span>${item.confused}</span></div>
           </div>
         </details>
+        ${item.guide ? `<a class="variety-guide-link" href="${item.guide}">Baca panduan lengkap ${item.name} →</a>` : ''}
       </div>
     </article>
   `).join('');

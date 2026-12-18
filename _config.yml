@@ -12,6 +12,9 @@ collections:
   koi_farms:
     output: true
     permalink: /koi-farm/:name/
+  varieties:
+    output: true
+    permalink: /varietas/:name/
 
 defaults:
   - scope:
@@ -24,6 +27,11 @@ defaults:
       type: koi_farms
     values:
       layout: farm
+  - scope:
+      path: ""
+      type: varieties
+    values:
+      layout: variety
 
 exclude:
   - README.md
