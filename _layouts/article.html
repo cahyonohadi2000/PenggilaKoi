@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{{ page.seo_description | escape }}">
   <title>{{ page.title | escape }} | Penggila Koi</title>
+{% include social-meta.html %}
   <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/styles.css?v=20261218-1' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/styles.css?v=20261218-2' | relative_url }}">
 </head>
 <body class="article-site">
   <header class="topbar">
@@ -21,16 +22,19 @@
     <section class="article-hero"><div><div class="breadcrumb"><a href="{{ '/artikel/' | relative_url }}">Artikel</a> / {{ page.category }}</div><p class="eyebrow">{{ page.category | upcase }}</p><h1>{{ page.title }}</h1><p>{{ page.intro }}</p></div></section>
     <article class="article-shell">
       <div class="article-meta"><span>{{ page.author | default: 'Penggila Koi' }}</span><span>{{ page.reading_time | default: '5 menit membaca' }}</span><span>Diperbarui {{ page.date | date: '%d-%m-%Y' }}</span></div>
+      {% include share.html label='Bagikan:' %}
       {% if page.cover %}<img class="article-cover" src="{{ page.cover | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
       <div class="article-content">
         {{ content }}
         {% if page.cta_title and page.cta_url %}
         <div class="article-cta"><h3>{{ page.cta_title }}</h3>{% if page.cta_text %}<p>{{ page.cta_text }}</p>{% endif %}<a class="primary-button" href="{{ page.cta_url | relative_url }}">{{ page.cta_label | default: 'Pelajari selengkapnya' }}</a></div>
         {% endif %}
+        {% include share.html label='Bermanfaat? Bagikan ke sesama penghobi koi' %}
       </div>
     </article>
   </main>
   <footer><span>© 2026 Penggila Koi</span><a href="{{ '/artikel/' | relative_url }}">Kembali ke semua artikel</a></footer>
+  <script src="{{ '/assets/share.js?v=20261218-1' | relative_url }}"></script>
   <script src="{{ '/navigation.js?v=20261218-1' | relative_url }}"></script>
 </body>
 </html>

@@ -526,3 +526,20 @@ a.product-category-card:hover { border-color: var(--blue); transform: translateY
   .feed-grid { grid-template-columns: 1fr; }
   .tools-divider { padding-top: 44px; }
 }
+
+/* Tombol share artikel */
+.share-box { margin: 26px 0; padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--ice); }
+.share-box.share-top { margin: 0 0 26px; }
+.share-label { margin: 0 0 12px; color: var(--navy); font-size: 14px; font-weight: 700; }
+.share-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.share-btn { display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px; border: 0; border-radius: 999px; color: #fff; font: 600 14px/1 "DM Sans", sans-serif; text-decoration: none; cursor: pointer; transition: transform .15s, opacity .15s; }
+.share-btn:hover { transform: translateY(-1px); opacity: .9; }
+.share-btn svg { width: 17px; height: 17px; fill: currentColor; flex: 0 0 17px; }
+.share-wa { background: #1fa855; }
+.share-fb { background: #1877f2; }
+.share-x { background: #111; }
+.share-tg { background: #229ed9; }
+.share-copy, .share-native { color: var(--navy); background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+.share-copy.copied { color: #fff; background: var(--blue); box-shadow: none; }
+@media (max-width: 560px) { .share-box { padding: 14px 16px; } .share-btn span { display: none; } .share-btn { padding: 10px; } .share-copy span { display: inline; } .share-copy { padding: 10px 13px; } }
+@media (max-width: 420px) { .share-copy span { display: none; } .share-copy { padding: 10px; } }

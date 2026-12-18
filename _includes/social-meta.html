@@ -1,0 +1,13 @@
+{% assign og_image = page.cover | default: page.hero_image_url | default: '/assets/logo-penggila-koi.webp' %}{% unless og_image contains '://' %}{% assign og_image = og_image | absolute_url %}{% endunless %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Penggila Koi">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.seo_description | default: page.summary | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ og_image }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title | escape }}">
+  <meta name="twitter:description" content="{{ page.seo_description | default: page.summary | escape }}">
+  <meta name="twitter:image" content="{{ og_image }}">
