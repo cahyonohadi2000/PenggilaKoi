@@ -15,6 +15,9 @@ collections:
   varieties:
     output: true
     permalink: /varietas/:name/
+  koi_dijual:
+    output: true
+    permalink: /koi-dijual/:name/
 
 defaults:
   - scope:
@@ -32,8 +35,18 @@ defaults:
       type: varieties
     values:
       layout: variety
+  - scope:
+      path: ""
+      type: koi_dijual
+    values:
+      layout: koi_dijual
 
 exclude:
   - README.md
   - CMS-GUIDE.md
 
+
+# Kontak untuk halaman Koi Dijual (/koi-dijual/).
+# Isi nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890
+koi_dijual_whatsapp: ""
+koi_dijual_instagram: "https://www.instagram.com/penggilakoi/"

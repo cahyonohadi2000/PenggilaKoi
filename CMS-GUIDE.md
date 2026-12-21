@@ -32,3 +32,11 @@ Website menggunakan Pages CMS sebagai panel penyuntingan dan GitHub Pages sebaga
 - Profil awal, Terverifikasi, dan Partner Penggila Koi dipakai sebagai status profil farm.
 
 Jangan menyimpan API key, password, atau credential lain di kolom konten maupun repositori.
+
+## Koi Dijual (/koi-dijual/)
+
+Setiap ikan = satu file Markdown di `_koi_dijual/`. Salin `_koi_dijual/_contoh-format.md`, beri nama baru tanpa garis bawah di depan (mis. `kohaku-tosai-01.md`), isi datanya, lalu ubah `published: true`.
+
+- Foto disimpan di `assets/koi-dijual/` (format .webp, potret 3:4). `cover` = foto utama, `gallery` = foto tambahan.
+- `status`: `tersedia`, `booking`, atau `terjual`. Ikan terjual tetap tampil dengan label Terjual (tanpa tombol tanya).
+- Tombol tanya memakai `koi_dijual_whatsapp` di `_config.yml`. Jika kosong, tombol mengarah ke Instagram (`koi_dijual_instagram`).

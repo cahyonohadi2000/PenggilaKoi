@@ -1,0 +1,10 @@
+{% assign k = include.koi %}{% assign status = k.status | default: 'tersedia' %}
+<article class="sale-card sale-{{ status }}" data-variety="{{ k.variety | slugify }}" data-status="{{ status }}" data-search="{{ k.title | append: ' ' | append: k.variety | append: ' ' | append: k.breeder | append: ' ' | append: k.size_cm | append: ' cm ' | append: k.age | downcase | escape }}">
+  <a class="sale-photo" href="{{ k.url | relative_url }}">{% if k.cover %}<img src="{{ k.cover | relative_url }}" alt="{{ k.title | escape }}" loading="lazy" width="360" height="480">{% else %}<span class="sale-photo-empty">Foto segera</span>{% endif %}<span class="sale-status">{% if status == 'terjual' %}Terjual{% elsif status == 'booking' %}Booking{% else %}Tersedia{% endif %}</span></a>
+  <div class="sale-body">
+    <p class="sale-variety">{{ k.variety }}{% if k.breeder %} · {{ k.breeder }}{% endif %}</p>
+    <h3><a href="{{ k.url | relative_url }}">{{ k.title }}</a></h3>
+    <ul class="sale-specs">{% if k.size_cm %}<li>{{ k.size_cm }} cm</li>{% endif %}{% if k.age %}<li>{{ k.age }}</li>{% endif %}{% if k.sex %}<li>{{ k.sex }}</li>{% endif %}</ul>
+    <div class="sale-foot"><strong class="sale-price">{% if status == 'terjual' %}Terjual{% else %}{{ k.price | default: 'Tanya harga' }}{% endif %}</strong><a class="text-link" href="{{ k.url | relative_url }}">Detail →</a></div>
+  </div>
+</article>
