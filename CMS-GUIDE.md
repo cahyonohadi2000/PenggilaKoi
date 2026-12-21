@@ -7,7 +7,7 @@ Website menggunakan Pages CMS sebagai panel penyuntingan dan GitHub Pages sebaga
 1. Kunjungi https://app.pagescms.org
 2. Masuk menggunakan akun GitHub yang memiliki akses ke repositori `cahyonohadi2000/PenggilaKoi`.
 3. Pilih repositori **PenggilaKoi** dan branch **main**.
-4. Pilih menu **Artikel** atau **Koi Farm**.
+4. Pilih menu **Artikel**, **Koi Farm**, atau **Koi Dijual**.
 
 ## Menerbitkan artikel
 
@@ -35,8 +35,15 @@ Jangan menyimpan API key, password, atau credential lain di kolom konten maupun 
 
 ## Koi Dijual (/koi-dijual/)
 
-Setiap ikan = satu file Markdown di `_koi_dijual/`. Salin `_koi_dijual/_contoh-format.md`, beri nama baru tanpa garis bawah di depan (mis. `kohaku-tosai-01.md`), isi datanya, lalu ubah `published: true`.
+Isi lewat Pages CMS, menu **Koi Dijual**.
 
-- Foto disimpan di `assets/koi-dijual/` (format .webp, potret 3:4). `cover` = foto utama, `gallery` = foto tambahan.
-- `status`: `tersedia`, `booking`, atau `terjual`. Ikan terjual tetap tampil dengan label Terjual (tanpa tombol tanya).
-- Tombol tanya memakai `koi_dijual_whatsapp` di `_config.yml`. Jika kosong, tombol mengarah ke Instagram (`koi_dijual_instagram`).
+1. Klik **New Koi Dijual**.
+2. Isi nama ikan, varietas, status, dan harga.
+3. Unggah **Foto utama** (foto tegak tampak atas paling bagus). Foto lain bisa ditambahkan di **Foto tambahan**.
+4. Video: tempel link YouTube, Instagram, TikTok, atau Google Drive di **Link video**. Video tidak diunggah ke website.
+5. Lengkapi ukuran, umur, jenis kelamin, breeder, dan lokasi, lalu simpan. Website diperbarui dalam 1 sampai 2 menit.
+6. Jika ikan laku, buka lagi datanya dan ubah **Status** menjadi **SOLD**. Ikan tetap tampil dengan cap SOLD.
+
+Nomor WhatsApp untuk tombol Tanya diatur di menu **Pengaturan Koi Dijual** (format 62..., tanpa + dan spasi). Jika kosong, tombol mengarah ke Instagram.
+
+File tersimpan di `_koi_dijual/`, foto di `assets/koi-dijual/`, pengaturan di `_data/koi_dijual.yml`.

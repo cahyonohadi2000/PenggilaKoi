@@ -38,7 +38,7 @@ title: Koi Dijual
       <nav class="sale-pager" id="sale-pager" aria-label="Halaman koleksi"></nav>
       <div class="sale-empty" id="sale-empty" hidden><strong>Koi belum ditemukan.</strong><span>Coba ganti varietas, status, atau kata kunci lain.</span></div>
       {% else %}
-      <div class="sale-coming"><strong>Koleksi sedang disiapkan.</strong><span>Koi pilihan akan tampil di sini. Sambil menunggu, ikuti Instagram Penggila Koi untuk kabar stok terbaru.</span><a class="secondary-button" href="{{ site.koi_dijual_instagram }}" target="_blank" rel="noopener">Ikuti Instagram</a></div>
+      <div class="sale-coming"><strong>Koleksi sedang disiapkan.</strong><span>Koi pilihan akan tampil di sini. Sambil menunggu, ikuti Instagram Penggila Koi untuk kabar stok terbaru.</span><a class="secondary-button" href="{{ site.data.koi_dijual.instagram | default: "https://www.instagram.com/penggilakoi/" }}" target="_blank" rel="noopener">Ikuti Instagram</a></div>
       {% endif %}
       <div class="affiliate-disclosure sale-terms"><strong>Cara membeli</strong><p>Pilih koi, lalu tekan tombol tanya. Kami kirim video terbaru ikan sebelum transaksi. Harga belum termasuk ongkos kirim dan packing. Koi yang sudah dibayar penuh diberi tanda SOLD, yang sudah dibayar tanda jadi berstatus booking.</p></div>
     </section>

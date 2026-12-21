@@ -18,7 +18,7 @@
   </header>
   {% assign status = page.status | default: 'tersedia' %}
   {% capture wa_text %}Halo Penggila Koi, saya tertarik dengan {{ page.title }} ({{ page.variety }}{% if page.size_cm %}, {{ page.size_cm }} cm{% endif %}). Apakah masih tersedia? {{ page.url | absolute_url }}{% endcapture %}
-  {% if site.koi_dijual_whatsapp != "" %}{% capture contact_url %}https://wa.me/{{ site.koi_dijual_whatsapp }}?text={{ wa_text | url_encode }}{% endcapture %}{% assign contact_label = 'Tanya via WhatsApp' %}{% else %}{% assign contact_url = site.koi_dijual_instagram %}{% assign contact_label = 'Tanya via Instagram' %}{% endif %}
+  {% assign wa = site.data.koi_dijual.whatsapp | default: "" | strip %}{% if wa != "" %}{% capture contact_url %}https://wa.me/{{ wa }}?text={{ wa_text | url_encode }}{% endcapture %}{% assign contact_label = 'Tanya via WhatsApp' %}{% else %}{% assign contact_url = site.data.koi_dijual.instagram | default: "https://www.instagram.com/penggilakoi/" %}{% assign contact_label = 'Tanya via Instagram' %}{% endif %}
   <main>
     <section class="sale-detail">
       <div class="breadcrumb"><a href="/koi-dijual/">Koi Dijual</a> / {{ page.variety }}</div>

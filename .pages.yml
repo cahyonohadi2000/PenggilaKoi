@@ -5,6 +5,12 @@ media:
     output: /assets/uploads
     rename: safe
     extensions: [jpg, jpeg, png, webp]
+  - name: koi
+    label: Foto Koi Dijual
+    input: assets/koi-dijual
+    output: /assets/koi-dijual
+    rename: safe
+    extensions: [jpg, jpeg, png, webp]
 
 content:
   - name: articles
@@ -259,3 +265,126 @@ content:
         label: Farm unggulan
         type: boolean
         default: false
+
+  - name: koi_dijual
+    label: Koi Dijual
+    type: collection
+    path: _koi_dijual
+    format: yaml-frontmatter
+    filename:
+      template: "{year}{month}{day}-{primary}.md"
+      field: create
+    view:
+      primary: title
+      fields: [title, variety, price, status, published]
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        label: Nama ikan
+        type: string
+        required: true
+        description: "Contoh: Kohaku Tosai 01"
+      - name: variety
+        label: Varietas
+        type: string
+        required: true
+        description: "Contoh: Kohaku, Showa Sanshoku, Asagi"
+      - name: status
+        label: Status
+        type: select
+        required: true
+        default: tersedia
+        options:
+          values:
+            - name: tersedia
+              label: Tersedia
+            - name: booking
+              label: Booking (sudah tanda jadi)
+            - name: terjual
+              label: SOLD (sudah terjual)
+      - name: price
+        label: Harga
+        type: string
+        description: "Tulis lengkap, contoh: Rp 1.500.000. Kosongkan untuk 'Tanya harga'."
+      - name: cover
+        label: Foto utama
+        type: image
+        required: true
+        description: Foto tegak (portrait) tampak atas paling bagus.
+        options:
+          media: koi
+      - name: gallery
+        label: Foto tambahan
+        type: image
+        description: Boleh lebih dari satu foto.
+        options:
+          media: koi
+          multiple: true
+      - name: video_url
+        label: Link video
+        type: string
+        description: Tempel link YouTube, Instagram, TikTok, atau Google Drive. Kosongkan jika tidak ada.
+      - name: size_cm
+        label: Ukuran (cm)
+        type: number
+      - name: age
+        label: Umur
+        type: string
+        description: "Contoh: Tosai, Nisai, Sansai"
+      - name: sex
+        label: Jenis kelamin
+        type: select
+        default: Belum diketahui
+        options:
+          values: [Jantan, Betina, Belum diketahui]
+      - name: breeder
+        label: Breeder
+        type: string
+      - name: location
+        label: Lokasi ikan
+        type: string
+      - name: certificate
+        label: Sertifikat
+        type: string
+        description: Isi jika ada sertifikat breeder.
+      - name: summary
+        label: Kalimat singkat
+        type: text
+        description: Satu kalimat tentang daya tarik ikan ini.
+        options:
+          maxlength: 200
+      - name: order
+        label: Urutan tampil
+        type: number
+        default: 100
+        description: Angka kecil tampil lebih dulu.
+      - name: published
+        label: Tampilkan di website
+        type: boolean
+        default: true
+      - name: body
+        label: Catatan tambahan
+        type: rich-text
+        options:
+          format: markdown
+          media: koi
+
+  - name: koi_dijual_pengaturan
+    label: Pengaturan Koi Dijual
+    type: file
+    path: _data/koi_dijual.yml
+    format: yaml
+    fields:
+      - name: whatsapp
+        label: Nomor WhatsApp untuk tombol Tanya
+        type: string
+        description: "Format 62 tanpa + dan spasi, contoh: 6281234567890. Kosongkan untuk memakai Instagram."
+        pattern:
+          regex: "^(62[0-9]{8,13})?$"
+          message: "Awali dengan 62, hanya angka. Contoh: 6281234567890"
+      - name: instagram
+        label: Link Instagram cadangan
+        type: string

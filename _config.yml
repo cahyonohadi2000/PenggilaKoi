@@ -46,7 +46,3 @@ exclude:
   - CMS-GUIDE.md
 
 
-# Kontak untuk halaman Koi Dijual (/koi-dijual/).
-# Isi nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890
-koi_dijual_whatsapp: ""
-koi_dijual_instagram: "https://www.instagram.com/penggilakoi/"
