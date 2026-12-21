@@ -4,7 +4,7 @@ slug: tategoi-dan-tateshita
 category: Breeding
 summary: Kisah di balik kolam breeder Jepang, tentang Tategoi sebagai lapisan teratas hasil seleksi satu batch pemijahan dan Tateshita sebagai lapisan kedua.
 intro: Di Jepang, setiap batch pemijahan melewati seleksi panjang. Dari ribuan burayak, hanya segelintir yang menempati posisi teratas dan disebut Tategoi. Tepat di bawahnya ada Tateshita, lapisan kedua yang kualitasnya tetap tinggi. Inilah cerita tentang keduanya dari sudut pandang breeder.
-cover: /assets/varieties/kohaku.webp
+cover: /assets/articles/tategoi-dan-tateshita.webp
 author: Penggila Koi
 date: 2026-12-21
 reading_time: 4 menit membaca
