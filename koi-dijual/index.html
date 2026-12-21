@@ -30,29 +30,47 @@ title: Koi Dijual
       <div class="sale-tools">
         <label class="search-box" aria-label="Cari koi"><span>⌕</span><input id="sale-search" type="search" placeholder="Cari varietas, breeder, atau ukuran..."></label>
         <label class="sale-select">Varietas<select id="sale-variety"><option value="all">Semua varietas</option>{% for v in koi_varieties %}<option value="{{ v | slugify }}">{{ v }}</option>{% endfor %}</select></label>
-        <label class="sale-select">Status<select id="sale-status"><option value="all" selected>Semua status</option><option value="tersedia">Tersedia</option><option value="booking">Booking</option><option value="terjual">Terjual</option></select></label>
+        <label class="sale-select">Status<select id="sale-status"><option value="all" selected>Semua status</option><option value="tersedia">Tersedia</option><option value="booking">Booking</option><option value="terjual">Sold</option></select></label>
       </div>
       <div class="sale-grid" id="sale-grid">
         {% for koi in koi_list %}{% include koi-card.html koi=koi %}{% endfor %}
       </div>
+      <nav class="sale-pager" id="sale-pager" aria-label="Halaman koleksi"></nav>
       <div class="sale-empty" id="sale-empty" hidden><strong>Koi belum ditemukan.</strong><span>Coba ganti varietas, status, atau kata kunci lain.</span></div>
       {% else %}
       <div class="sale-coming"><strong>Koleksi sedang disiapkan.</strong><span>Koi pilihan akan tampil di sini. Sambil menunggu, ikuti Instagram Penggila Koi untuk kabar stok terbaru.</span><a class="secondary-button" href="{{ site.koi_dijual_instagram }}" target="_blank" rel="noopener">Ikuti Instagram</a></div>
       {% endif %}
-      <div class="affiliate-disclosure sale-terms"><strong>Cara membeli</strong><p>Pilih koi, lalu tekan tombol tanya. Kami kirim video terbaru ikan sebelum transaksi. Harga belum termasuk ongkos kirim dan packing. Koi yang sudah dibayar penuh berstatus terjual, yang sudah dibayar tanda jadi berstatus booking.</p></div>
+      <div class="affiliate-disclosure sale-terms"><strong>Cara membeli</strong><p>Pilih koi, lalu tekan tombol tanya. Kami kirim video terbaru ikan sebelum transaksi. Harga belum termasuk ongkos kirim dan packing. Koi yang sudah dibayar penuh diberi tanda SOLD, yang sudah dibayar tanda jadi berstatus booking.</p></div>
     </section>
   </main>
   <footer><span>© 2026 Penggila Koi</span><span>Koleksi koi Penggila Koi</span></footer>
   <script>
   (function(){
     var grid=document.getElementById('sale-grid'); if(!grid) return;
-    var q=document.getElementById('sale-search'), v=document.getElementById('sale-variety'), s=document.getElementById('sale-status'), empty=document.getElementById('sale-empty');
-    function run(){ var term=q.value.trim().toLowerCase(), shown=0;
-      grid.querySelectorAll('.sale-card').forEach(function(c){
-        var ok=(v.value==='all'||c.dataset.variety===v.value)&&(s.value==='all'||c.dataset.status===s.value)&&(!term||c.dataset.search.indexOf(term)>-1);
-        c.hidden=!ok; if(ok) shown++; });
-      empty.hidden = shown>0; }
-    [q,v,s].forEach(function(el){ el.addEventListener('input',run); el.addEventListener('change',run); }); run();
+    var PER_PAGE=10, page=1;
+    var q=document.getElementById('sale-search'), v=document.getElementById('sale-variety'), s=document.getElementById('sale-status'), empty=document.getElementById('sale-empty'), pager=document.getElementById('sale-pager');
+    var cards=[].slice.call(grid.querySelectorAll('.sale-card'));
+    var m=location.search.match(/[?&]hal=(\d+)/); if(m) page=parseInt(m[1],10)||1;
+    function render(scroll){
+      var term=q.value.trim().toLowerCase();
+      var match=cards.filter(function(c){ return (v.value==='all'||c.dataset.variety===v.value)&&(s.value==='all'||c.dataset.status===s.value)&&(!term||c.dataset.search.indexOf(term)>-1); });
+      var pages=Math.max(1,Math.ceil(match.length/PER_PAGE)); if(page>pages) page=pages;
+      cards.forEach(function(c){ c.hidden=true; });
+      match.slice((page-1)*PER_PAGE, page*PER_PAGE).forEach(function(c){ c.hidden=false; });
+      empty.hidden=match.length>0;
+      pager.innerHTML='';
+      if(pages>1){
+        function btn(label,target,cls,disabled){ var b=document.createElement('button'); b.type='button'; b.textContent=label; b.className=cls||''; b.disabled=!!disabled; if(target===page&&!cls) b.setAttribute('aria-current','page');
+          b.addEventListener('click',function(){ page=target; render(true); }); pager.appendChild(b); }
+        btn('← Sebelumnya',page-1,'sale-pager-step',page===1);
+        for(var i=1;i<=pages;i++) btn(String(i),i);
+        btn('Berikutnya →',page+1,'sale-pager-step',page===pages);
+      }
+      if(history.replaceState) history.replaceState(null,'',page>1?'?hal='+page:location.pathname);
+      if(scroll) document.getElementById('sale-title').scrollIntoView({behavior:'smooth'});
+    }
+    [q,v,s].forEach(function(el){ el.addEventListener('input',function(){ page=1; render(); }); });
+    render();
   })();
   </script>
   <script src="{{ '/navigation.js?v=20261218-1' | relative_url }}"></script>

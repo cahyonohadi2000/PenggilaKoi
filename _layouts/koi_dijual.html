@@ -23,16 +23,16 @@
     <section class="sale-detail">
       <div class="breadcrumb"><a href="/koi-dijual/">Koi Dijual</a> / {{ page.variety }}</div>
       <div class="sale-detail-grid">
-        <div class="sale-gallery">
+        <div class="sale-gallery{% if status == 'terjual' %} sale-gallery-sold{% endif %}">{% if status == 'terjual' %}<span class="sale-sold-stamp" aria-hidden="true">SOLD</span>{% endif %}
           {% if page.cover %}<img class="sale-gallery-main" id="sale-main" src="{{ page.cover | relative_url }}" alt="{{ page.title | escape }}" width="540" height="720">{% else %}<div class="sale-photo-empty sale-gallery-main">Foto segera</div>{% endif %}
           {% if page.gallery and page.gallery.size > 0 %}<div class="sale-thumbs">{% if page.cover %}<button type="button" data-src="{{ page.cover | relative_url }}"><img src="{{ page.cover | relative_url }}" alt="" width="72" height="96"></button>{% endif %}{% for g in page.gallery %}<button type="button" data-src="{{ g | relative_url }}"><img src="{{ g | relative_url }}" alt="" loading="lazy" width="72" height="96"></button>{% endfor %}</div>{% endif %}
         </div>
         <div class="sale-info">
-          <span class="sale-status sale-status-inline sale-{{ status }}">{% if status == 'terjual' %}Terjual{% elsif status == 'booking' %}Booking{% else %}Tersedia{% endif %}</span>
+          <span class="sale-status sale-status-inline sale-{{ status }}">{% if status == 'terjual' %}Sold{% elsif status == 'booking' %}Booking{% else %}Tersedia{% endif %}</span>
           <p class="eyebrow">{{ page.variety | upcase }}</p>
           <h1>{{ page.title }}</h1>
           {% if page.summary %}<p class="sale-summary">{{ page.summary }}</p>{% endif %}
-          <p class="sale-price sale-price-big">{% if status == 'terjual' %}Sudah terjual{% else %}{{ page.price | default: 'Tanya harga' }}{% endif %}</p>
+          <p class="sale-price sale-price-big{% if status == 'terjual' %} sale-sold-text{% endif %}">{% if status == 'terjual' %}SOLD{% else %}{{ page.price | default: 'Tanya harga' }}{% endif %}</p>
           <dl class="farm-facts sale-facts">
             <div><dt>Varietas</dt><dd>{{ page.variety }}</dd></div>
             <div><dt>Ukuran</dt><dd>{% if page.size_cm %}{{ page.size_cm }} cm{% else %}-{% endif %}</dd></div>
@@ -46,7 +46,7 @@
           <p class="farm-note">Foto dan ukuran diambil saat ikan didata. Minta video terbaru sebelum transaksi. Harga belum termasuk ongkos kirim dan packing.</p>
         </div>
       </div>
-      {% if content != "" %}<div class="article-content sale-content">{{ content }}</div>{% endif %}
+      {% assign body = content | strip %}{% if body != "" %}<div class="article-content sale-content">{{ content }}</div>{% endif %}
       {% include share.html label='Bagikan koi ini:' %}
     </section>
   </main>
