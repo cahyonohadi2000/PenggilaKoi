@@ -388,3 +388,48 @@ content:
       - name: instagram
         label: Link Instagram cadangan
         type: string
+
+  - name: kamus
+    label: Kamus Istilah Koi
+    type: file
+    path: _data/kamus.yml
+    format: yaml
+    fields:
+      - name: istilah
+        label: Istilah
+        type: object
+        list: true
+        fields:
+          - name: nama
+            label: Istilah
+            type: string
+            required: true
+          - name: jepang
+            label: Tulisan Jepang
+            type: string
+          - name: kategori
+            label: Kategori
+            type: select
+            required: true
+            options:
+              values: [Warna, Pola, Sisik, Tubuh, Umur, Seleksi, Varietas, Kontes]
+          - name: arti
+            label: Arti
+            type: text
+            required: true
+          - name: tautan_label
+            label: Teks tautan
+            type: string
+          - name: tautan_url
+            label: Alamat tautan
+            type: string
+            description: "Contoh: /varietas/kohaku/"
+          - name: lihat
+            label: Lihat juga
+            type: string
+            list: true
+            description: Tulis nama istilah persis seperti di kamus ini.
+          - name: foto
+            label: Foto contoh
+            type: string
+            description: "Contoh: /assets/varieties/kohaku.webp"

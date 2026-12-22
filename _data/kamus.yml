@@ -1,0 +1,571 @@
+# Data halaman /kamus/. Bisa diedit lewat Pages CMS (menu "Kamus Istilah Koi").
+istilah:
+  - nama: "Ai Goromo"
+    kategori: "Varietas"
+    arti: "Kelompok Koromo dengan pola merah yang setiap sisiknya bertepi biru indigo, sehingga tampak seperti jaring di atas merah."
+    jepang: "藍衣"
+    lihat: ["Koromo", "Goshiki"]
+    foto: /assets/varieties/ai-goromo.webp
+  - nama: "Aka"
+    kategori: "Warna"
+    arti: "Merah. Biasa dipakai dalam nama varietas, misalnya Aka Matsuba atau Aka Bekko."
+    jepang: "赤"
+    lihat: ["Hi", "Beni"]
+  - nama: "Akame"
+    kategori: "Tubuh"
+    arti: "Mata dengan iris merah. Jarang ditemui, dan paling sering disebut pada Kigoi."
+    jepang: "赤目"
+  - nama: "Ake Nisai"
+    kategori: "Umur"
+    arti: "Koi yang baru memasuki tahun kedua, biasanya setelah melewati musim dingin pertamanya."
+    jepang: "明け二歳"
+    lihat: ["Tosai", "Nisai"]
+  - nama: "Aragoke"
+    kategori: "Sisik"
+    arti: "Sisik besar yang menonjol pada koi Doitsu. Letaknya diharapkan rapi dan simetris."
+    jepang: "荒ゴケ"
+    lihat: ["Doitsu"]
+  - nama: "Asagi"
+    kategori: "Varietas"
+    arti: "Koi berpunggung biru keabu-abuan dengan pola jaring pada sisik, dan merah di perut, pipi, serta sirip."
+    jepang: "浅黄"
+    tautan_label: "Baca artikel Asagi dan Shusui"
+    tautan_url: "/artikel/asagi-dan-shusui.html"
+    lihat: ["Shusui", "Fukurin"]
+    foto: /assets/varieties/asagi.webp
+  - nama: "Bekko"
+    kategori: "Varietas"
+    arti: "Koi berdasar putih, merah, atau kuning dengan bercak hitam di badan. Yang paling dikenal adalah Shiro Bekko."
+    jepang: "べっ甲"
+    lihat: ["Sumi", "Utsurimono"]
+    foto: /assets/varieties/shiro-bekko.webp
+  - nama: "Beni"
+    kategori: "Warna"
+    arti: "Merah yang pekat dan rata. Dalam obrolan sehari-hari sering dipakai bergantian dengan hi."
+    jepang: "紅"
+    lihat: ["Hi", "Aka"]
+  - nama: "Bloodline"
+    kategori: "Seleksi"
+    arti: "Garis keturunan dari breeder tertentu, misalnya Tomoin pada Kohaku atau Matsunosuke pada Sanke. Berguna untuk memperkirakan arah perkembangan koi."
+    jepang: "血統"
+    lihat: ["Oyagoi"]
+  - nama: "Boke"
+    kategori: "Warna"
+    arti: "Sumi yang masih kabur keabu-abuan dan belum pekat. Istilah ini paling sering dipakai pada Showa."
+    jepang: "ボケ"
+    lihat: ["Sumi", "Kage"]
+  - nama: "Bozu"
+    kategori: "Pola"
+    arti: "Kepala polos tanpa merah. Pada Kohaku ini termasuk kekurangan besar."
+    jepang: "坊主"
+    tautan_label: "Baca panduan Kohaku"
+    tautan_url: "/varietas/kohaku/"
+    lihat: ["Menkaburi", "Maruten"]
+  - nama: "Bu"
+    kategori: "Kontes"
+    arti: "Kelas ukuran di kontes, umumnya per 5 cm. Contohnya, 20 Bu untuk koi di atas 15 cm sampai 20 cm."
+    jepang: "部"
+    lihat: ["Kokugyo"]
+  - nama: "Chagoi"
+    kategori: "Varietas"
+    arti: "Koi satu warna cokelat, nonmetallic. Dikenal cepat besar dan mudah jinak."
+    jepang: "茶鯉"
+    lihat: ["Soragoi", "Kawarimono"]
+    foto: /assets/varieties/chagoi.webp
+  - nama: "Dan Moyo"
+    kategori: "Pola"
+    arti: "Pola merah yang tersusun dalam beberapa blok terpisah, seperti anak tangga. Jumlah bloknya menentukan nama pola."
+    jepang: "段模様"
+    lihat: ["Nidan", "Sandan", "Yondan"]
+  - nama: "Doitsu"
+    kategori: "Sisik"
+    arti: "Koi yang hampir tanpa sisik, atau hanya punya sisik besar di garis punggung dan sisi badan. Doitsu adalah tipe sisik, bukan varietas, jadi bisa muncul pada banyak jenis koi."
+    jepang: "ドイツ"
+    lihat: ["Wagoi", "Aragoke", "Kawagoi"]
+    foto: /assets/varieties/kikusui.webp
+  - nama: "Fukurin"
+    kategori: "Sisik"
+    arti: "Kulit terang di sekeliling sisik yang membentuk kesan jaring rapi. Mudah dilihat pada Asagi dan koi satu warna."
+    jepang: "覆輪"
+    lihat: ["Matsuba", "Asagi"]
+  - nama: "Gin Rin"
+    kategori: "Sisik"
+    arti: "Sisik yang berkilau seperti pecahan kaca atau berlian. Kilaunya ada pada sisik, berbeda dengan Hikari yang berkilau di seluruh kulit."
+    jepang: "銀鱗"
+    lihat: ["Hikari"]
+  - nama: "Godan"
+    kategori: "Pola"
+    arti: "Pola Kohaku dengan lima blok merah terpisah."
+    jepang: "五段"
+    lihat: ["Dan Moyo", "Yondan"]
+  - nama: "Gosanke"
+    kategori: "Varietas"
+    arti: "Sebutan untuk tiga varietas utama: Kohaku, Taisho Sanke, dan Showa Sanshoku. Ketiganya paling sering menjadi juara umum di kontes."
+    jepang: "御三家"
+    tautan_label: "Baca panduan Kohaku"
+    tautan_url: "/varietas/kohaku/"
+    lihat: ["Kohaku", "Taisho Sanke", "Showa Sanshoku"]
+  - nama: "Goshiki"
+    kategori: "Varietas"
+    arti: "Koi \"lima warna\" dengan dasar biru muda atau indigo berpola jaring, ditambah pola merah di punggung."
+    jepang: "五色"
+    lihat: ["Koromo", "Asagi"]
+    foto: /assets/varieties/goshiki.webp
+  - nama: "Grand Champion"
+    kategori: "Kontes"
+    arti: "Juara umum, yaitu gelar tertinggi dalam sebuah kontes koi. Sering disingkat GC."
+    jepang: "総合優勝"
+    lihat: ["Kokugyo", "Gosanke"]
+  - nama: "Grow Out"
+    kategori: "Seleksi"
+    arti: "Membesarkan koi muda untuk melihat perkembangannya. Bisa juga berarti lomba, ketika peserta membesarkan koi dari kelompok yang sama lalu hasilnya dinilai."
+    lihat: ["Tosai", "Tategoi"]
+  - nama: "Hachi"
+    kategori: "Tubuh"
+    arti: "Bagian kepala koi. Bentuk dan kebersihan kepala ikut menentukan kesan keseluruhan."
+    jepang: "鉢"
+    lihat: ["Hana", "Menware"]
+  - nama: "Hada"
+    kategori: "Tubuh"
+    arti: "Kulit koi secara keseluruhan. Kulit yang baik tampak bersih, sehat, dan bercahaya."
+    jepang: "肌"
+    lihat: ["Shiroji", "Tsuya"]
+  - nama: "Hana"
+    kategori: "Tubuh"
+    arti: "Hidung atau ujung depan kepala."
+    jepang: "鼻"
+    lihat: ["Hachi", "Kuchibeni"]
+  - nama: "Hariwake"
+    kategori: "Varietas"
+    arti: "Koi metallic berdasar putih platinum dengan pola kuning atau jingga."
+    jepang: "張り分け"
+    lihat: ["Hikarimoyo", "Kikusui"]
+    foto: /assets/varieties/hariwake.webp
+  - nama: "Hi"
+    kategori: "Warna"
+    arti: "Warna atau pola merah pada koi. Yang dicari adalah merah yang tebal dan rata dari kepala sampai ekor."
+    jepang: "緋"
+    lihat: ["Beni", "Kiwa", "Sashi"]
+  - nama: "Hikari"
+    kategori: "Sisik"
+    arti: "Kulit metallic yang berkilau di seluruh badan. Menjadi awalan nama kelompok seperti Hikarimuji dan Hikarimoyo."
+    jepang: "光"
+    lihat: ["Hikarimuji", "Hikarimoyo", "Gin Rin"]
+  - nama: "Hikari Utsurimono"
+    kategori: "Varietas"
+    arti: "Kelompok Utsuri dan Showa berkulit metallic, misalnya Kin Showa."
+    jepang: "光り写り"
+    lihat: ["Utsurimono", "Hikari"]
+    foto: /assets/varieties/kin-showa.webp
+  - nama: "Hikarimoyo"
+    kategori: "Varietas"
+    arti: "Kelompok koi metallic dengan dua warna atau lebih, di luar Utsuri dan Showa metallic. Contohnya Hariwake, Kujaku, dan Yamato Nishiki."
+    jepang: "光り模様"
+    lihat: ["Hariwake", "Kujaku", "Hikarimuji"]
+    foto: /assets/varieties/yamato-nishiki.webp
+  - nama: "Hikarimuji"
+    kategori: "Varietas"
+    arti: "Kelompok koi metallic satu warna, seperti Yamabuki Ogon dan Platinum Ogon."
+    jepang: "光り無地"
+    lihat: ["Ogon", "Muji"]
+    foto: /assets/varieties/platinum-ogon.webp
+  - nama: "Hire"
+    kategori: "Tubuh"
+    arti: "Sirip."
+    jepang: "鰭"
+    lihat: ["Tejima", "Motoguro"]
+  - nama: "Inazuma"
+    kategori: "Pola"
+    arti: "Pola merah menyambung yang berkelok seperti petir dari kepala ke arah ekor."
+    jepang: "稲妻"
+    tautan_label: "Baca panduan Kohaku"
+    tautan_url: "/varietas/kohaku/"
+    lihat: ["Ippon Hi", "Dan Moyo"]
+  - nama: "Ippon Hi"
+    kategori: "Pola"
+    arti: "Pola merah menyambung dari kepala sampai ekor tanpa putus dan tanpa kelokan. Umumnya kurang diminati dibanding Inazuma."
+    jepang: "一本緋"
+    lihat: ["Inazuma"]
+  - nama: "Jari Sumi"
+    kategori: "Warna"
+    arti: "Bintik hitam kecil yang tersebar seperti kerikil. Umumnya dianggap mengganggu pola."
+    jepang: "砂利墨"
+    lihat: ["Sumi", "Shimi"]
+  - nama: "Kabuto"
+    kategori: "Pola"
+    arti: "\"Helm\". Warna kepala yang berbeda dari warna badan sehingga tampak seperti memakai helm."
+    jepang: "兜"
+    lihat: ["Hachi"]
+  - nama: "Kage"
+    kategori: "Warna"
+    arti: "\"Bayangan\". Hitam samar berbentuk jaring atau bayangan di atas putih atau merah, misalnya pada Kage Showa."
+    jepang: "影"
+    lihat: ["Boke", "Showa Sanshoku"]
+  - nama: "Kamisori Kiwa"
+    kategori: "Pola"
+    arti: "Kiwa yang lurus dan tajam seperti dipotong pisau cukur."
+    lihat: ["Kiwa", "Maruzome Kiwa"]
+  - nama: "Kasane Sumi"
+    kategori: "Warna"
+    arti: "Sumi yang berada di atas pola merah."
+    jepang: "重ね墨"
+    tautan_label: "Baca panduan Taisho Sanke"
+    tautan_url: "/varietas/taisho-sanke/"
+    lihat: ["Tsubo Sumi", "Sumi"]
+  - nama: "Kata"
+    kategori: "Tubuh"
+    arti: "Bahu, yaitu bagian badan di belakang kepala dan di depan sirip punggung."
+    jepang: "肩"
+    lihat: ["Kata Sumi", "Sugata"]
+  - nama: "Kata Moyo"
+    kategori: "Pola"
+    arti: "Pola yang berat di satu sisi badan saja, sehingga tampak tidak seimbang."
+    jepang: "片模様"
+    lihat: ["Dan Moyo"]
+  - nama: "Kata Sumi"
+    kategori: "Warna"
+    arti: "Sumi di bahu. Pada Sanke, satu blok sumi yang kuat di bahu dianggap penyeimbang pola yang sangat baik."
+    jepang: "肩墨"
+    tautan_label: "Baca panduan Taisho Sanke"
+    tautan_url: "/varietas/taisho-sanke/"
+    lihat: ["Sumi", "Kata"]
+  - nama: "Kawagoi"
+    kategori: "Sisik"
+    arti: "Koi Doitsu yang nyaris tanpa sisik, atau hanya punya satu baris sisik di punggung. Disebut juga tipe kulit."
+    jepang: "革鯉"
+    lihat: ["Doitsu"]
+  - nama: "Kawarimono"
+    kategori: "Varietas"
+    arti: "Kelompok koi nonmetallic yang tidak masuk kelompok lain, seperti Chagoi, Soragoi, dan Kumonryu."
+    jepang: "変わり物"
+    lihat: ["Chagoi", "Soragoi", "Kumonryu"]
+    foto: /assets/varieties/ochiba-shigure.webp
+  - nama: "Ki"
+    kategori: "Warna"
+    arti: "Kuning. Dipakai dalam nama seperti Ki Utsuri dan Kigoi."
+    jepang: "黄"
+    lihat: ["Utsurimono"]
+    foto: /assets/varieties/ki-utsuri.webp
+  - nama: "Kikusui"
+    kategori: "Varietas"
+    arti: "Hariwake versi Doitsu, yaitu koi putih platinum berpola jingga atau merah dengan kulit hampir tanpa sisik."
+    jepang: "菊水"
+    lihat: ["Hariwake", "Doitsu"]
+    foto: /assets/varieties/kikusui.webp
+  - nama: "Kin"
+    kategori: "Warna"
+    arti: "Emas. Menandai warna metallic, misalnya pada Kin Showa."
+    jepang: "金"
+    lihat: ["Hikari"]
+  - nama: "Kindai"
+    kategori: "Pola"
+    arti: "\"Modern\". Kindai Showa adalah Showa dengan warna putih yang lebih luas sehingga tampak lebih terang."
+    jepang: "近代"
+    tautan_label: "Baca artikel Showa"
+    tautan_url: "/artikel/showa-tiga-warna.html"
+    lihat: ["Showa Sanshoku"]
+  - nama: "Kiwa"
+    kategori: "Pola"
+    arti: "Batas belakang pola, yaitu tepi yang menghadap ke ekor. Kiwa yang tajam dan bersih sangat dihargai."
+    jepang: "際"
+    tautan_label: "Baca panduan Kohaku"
+    tautan_url: "/varietas/kohaku/"
+    lihat: ["Sashi", "Kamisori Kiwa", "Maruzome Kiwa"]
+  - nama: "Kohaku"
+    kategori: "Varietas"
+    arti: "Koi putih dengan pola merah, tanpa hitam. Dianggap sebagai dasar untuk belajar menilai Gosanke."
+    jepang: "紅白"
+    tautan_label: "Baca panduan Kohaku"
+    tautan_url: "/varietas/kohaku/"
+    lihat: ["Gosanke", "Hi", "Shiroji"]
+    foto: /assets/varieties/kohaku.webp
+  - nama: "Kokugyo"
+    kategori: "Kontes"
+    arti: "Gelar untuk koi terbaik di setiap kelas ukuran pada kontes All Japan."
+    jepang: "国魚"
+    lihat: ["Bu", "Grand Champion"]
+  - nama: "Koromo"
+    kategori: "Varietas"
+    arti: "\"Berjubah\". Koi berpola merah yang ujung sisiknya bertepi indigo atau hitam."
+    jepang: "衣"
+    lihat: ["Ai Goromo", "Goshiki"]
+  - nama: "Kuchibeni"
+    kategori: "Pola"
+    arti: "Merah di bibir, seperti memakai lipstik."
+    jepang: "口紅"
+    tautan_label: "Baca panduan Kohaku"
+    tautan_url: "/varietas/kohaku/"
+    lihat: ["Hana", "Maruten"]
+  - nama: "Kujaku"
+    kategori: "Varietas"
+    arti: "\"Merak\". Koi metallic dengan pola merah atau jingga dan sisik berpola jaring."
+    jepang: "孔雀"
+    lihat: ["Matsuba", "Hikarimoyo"]
+    foto: /assets/varieties/kujaku.webp
+  - nama: "Kumonryu"
+    kategori: "Varietas"
+    arti: "Koi Doitsu hitam putih yang polanya terus berubah sepanjang hidupnya."
+    jepang: "九紋竜"
+    lihat: ["Doitsu", "Kawarimono"]
+    foto: /assets/varieties/kumonryu.webp
+  - nama: "Madoaki"
+    kategori: "Pola"
+    arti: "\"Jendela\". Celah di tengah blok merah yang memperlihatkan warna dasar. Termasuk kekurangan."
+    jepang: "窓あき"
+    lihat: ["Hi"]
+  - nama: "Magoi"
+    kategori: "Seleksi"
+    arti: "Ikan mas berwarna gelap yang menjadi leluhur Nishikigoi."
+    jepang: "真鯉"
+    lihat: ["Nishikigoi"]
+  - nama: "Maruten"
+    kategori: "Pola"
+    arti: "Bulatan merah di kepala yang terpisah, sementara badan tetap punya pola merah."
+    lihat: ["Tancho", "Kohaku"]
+  - nama: "Maruzome Kiwa"
+    kategori: "Pola"
+    arti: "Kiwa berlekuk halus yang mengikuti bentuk bulat sisik."
+    lihat: ["Kiwa", "Kamisori Kiwa"]
+  - nama: "Matsuba"
+    kategori: "Sisik"
+    arti: "\"Daun pinus\". Tengah sisik berwarna gelap sehingga punggung tampak berpola jaring atau buah pinus."
+    jepang: "松葉"
+    lihat: ["Fukurin"]
+    foto: /assets/varieties/gin-matsuba.webp
+  - nama: "Menkaburi"
+    kategori: "Pola"
+    arti: "Merah yang menutupi seluruh wajah seperti tudung."
+    jepang: "面被り"
+    lihat: ["Bozu", "Hachi"]
+  - nama: "Menware"
+    kategori: "Pola"
+    arti: "Sumi yang membelah kepala. Menjadi ciri khas Showa dan Utsuri."
+    jepang: "面割れ"
+    tautan_label: "Baca panduan Showa"
+    tautan_url: "/varietas/showa-sanshoku/"
+    lihat: ["Motoguro", "Showa Sanshoku"]
+  - nama: "Mesu"
+    kategori: "Umur"
+    arti: "Koi betina. Badannya umumnya lebih besar dan berisi daripada jantan."
+    jepang: "雌"
+    lihat: ["Osu", "Oyagoi"]
+  - nama: "Motoguro"
+    kategori: "Warna"
+    arti: "Hitam di pangkal sirip dada. Ciri penting pada Showa dan Utsuri."
+    jepang: "元黒"
+    tautan_label: "Baca panduan Showa"
+    tautan_url: "/varietas/showa-sanshoku/"
+    lihat: ["Tejima", "Menware"]
+  - nama: "Mud Pond"
+    kategori: "Seleksi"
+    arti: "Kolam tanah atau lumpur tempat breeder membesarkan koi, biasanya selama musim hangat."
+    jepang: "野池"
+    lihat: ["Grow Out"]
+  - nama: "Muji"
+    kategori: "Pola"
+    arti: "Polos, satu warna tanpa pola. Misalnya Aka Muji untuk koi merah polos."
+    jepang: "無地"
+    lihat: ["Hikarimuji"]
+    foto: /assets/varieties/benigoi.webp
+  - nama: "Nidan"
+    kategori: "Pola"
+    arti: "Pola dengan dua blok merah terpisah."
+    jepang: "二段"
+    lihat: ["Dan Moyo", "Sandan"]
+  - nama: "Nisai"
+    kategori: "Umur"
+    arti: "Koi yang berada di tahun kedua hidupnya."
+    jepang: "二歳"
+    lihat: ["Tosai", "Sansai"]
+  - nama: "Nishikigoi"
+    kategori: "Varietas"
+    arti: "Nama Jepang untuk koi hias. Artinya kurang lebih \"ikan mas brokat\", merujuk pada kain bermotif indah."
+    jepang: "錦鯉"
+    lihat: ["Magoi"]
+  - nama: "Ochiba Shigure"
+    kategori: "Varietas"
+    arti: "Koi abu-abu dengan pola cokelat. Namanya menggambarkan daun gugur di atas air."
+    jepang: "落葉しぐれ"
+    lihat: ["Soragoi", "Chagoi"]
+    foto: /assets/varieties/ochiba-shigure.webp
+  - nama: "Odome"
+    kategori: "Pola"
+    arti: "Bidang putih antara pola terakhir dan pangkal ekor, yang membuat pola terlihat selesai. Sebagian sumber memakai kata ini untuk pola terakhirnya, bukan bidang putihnya."
+    jepang: "尾止め"
+    tautan_label: "Baca panduan Kohaku"
+    tautan_url: "/varietas/kohaku/"
+    lihat: ["Shiroji", "Dan Moyo"]
+  - nama: "Ogon"
+    kategori: "Varietas"
+    arti: "Koi metallic satu warna, seperti Yamabuki Ogon yang kuning dan Platinum Ogon yang putih."
+    jepang: "黄金"
+    lihat: ["Hikarimuji", "Hikari"]
+    foto: /assets/varieties/yamabuki-ogon.webp
+  - nama: "Omoyo"
+    kategori: "Pola"
+    arti: "Pola dengan blok warna yang besar. Kebalikannya adalah komoyo, yaitu pola kecil-kecil."
+    jepang: "大模様"
+    lihat: ["Dan Moyo"]
+  - nama: "Osu"
+    kategori: "Umur"
+    arti: "Koi jantan. Badannya umumnya lebih ramping daripada betina."
+    jepang: "雄"
+    lihat: ["Mesu", "Oyagoi"]
+  - nama: "Oyagoi"
+    kategori: "Seleksi"
+    arti: "Koi induk yang dipakai untuk pemijahan."
+    jepang: "親鯉"
+    tautan_label: "Baca persiapan pemijahan koi"
+    tautan_url: "/artikel/10-persiapan-pemijahan-koi.html"
+    lihat: ["Bloodline", "Sembetsu"]
+  - nama: "Sandan"
+    kategori: "Pola"
+    arti: "Pola dengan tiga blok merah terpisah."
+    jepang: "三段"
+    lihat: ["Dan Moyo", "Nidan", "Yondan"]
+  - nama: "Sansai"
+    kategori: "Umur"
+    arti: "Koi yang berada di tahun ketiga hidupnya."
+    jepang: "三歳"
+    lihat: ["Nisai", "Yonsai"]
+  - nama: "Sashi"
+    kategori: "Pola"
+    arti: "Batas depan pola, yaitu tepi yang menghadap ke kepala. Sisik putih menutupi tepi warna sehingga tampak kabur merah muda atau abu-abu."
+    tautan_label: "Baca panduan Kohaku"
+    tautan_url: "/varietas/kohaku/"
+    lihat: ["Kiwa", "Hi"]
+  - nama: "Sembetsu"
+    kategori: "Seleksi"
+    arti: "Seleksi bertahap yang dilakukan breeder untuk memilih burayak dan koi muda terbaik."
+    jepang: "選別"
+    tautan_label: "Baca artikel Tategoi dan Tateshita"
+    tautan_url: "/artikel/tategoi-dan-tateshita.html"
+    lihat: ["Tategoi", "Tateshita"]
+  - nama: "Shimi"
+    kategori: "Warna"
+    arti: "Bintik hitam kecil yang tidak diinginkan pada kulit."
+    jepang: "シミ"
+    lihat: ["Jari Sumi", "Shiroji"]
+  - nama: "Shinkokai"
+    kategori: "Kontes"
+    arti: "Sebutan singkat untuk All Japan Nishikigoi Promotion Association, penyelenggara All Japan Koi Show."
+    jepang: "振興会"
+    lihat: ["ZNA", "Kokugyo"]
+  - nama: "Shiro"
+    kategori: "Warna"
+    arti: "Putih. Dipakai dalam nama seperti Shiro Utsuri dan Shiro Bekko."
+    jepang: "白"
+    lihat: ["Shiroji"]
+  - nama: "Shiroji"
+    kategori: "Warna"
+    arti: "Warna dasar putih pada kulit. Idealnya putih bersih, tidak kekuningan dan tanpa bintik."
+    jepang: "白地"
+    lihat: ["Hada", "Shimi"]
+  - nama: "Showa Sanshoku"
+    kategori: "Varietas"
+    arti: "Koi tiga warna berdasar hitam, dengan pola merah dan putih. Hitamnya melilit badan dan muncul di kepala."
+    jepang: "昭和三色"
+    tautan_label: "Baca panduan Showa"
+    tautan_url: "/varietas/showa-sanshoku/"
+    lihat: ["Gosanke", "Menware", "Motoguro"]
+    foto: /assets/varieties/showa-sanshoku.webp
+  - nama: "Shusui"
+    kategori: "Varietas"
+    arti: "Asagi versi Doitsu, dengan barisan sisik biru besar di punggung."
+    jepang: "秋翠"
+    tautan_label: "Baca artikel Asagi dan Shusui"
+    tautan_url: "/artikel/asagi-dan-shusui.html"
+    lihat: ["Asagi", "Doitsu"]
+    foto: /assets/varieties/shusui.webp
+  - nama: "Soragoi"
+    kategori: "Varietas"
+    arti: "Koi satu warna abu-abu, nonmetallic."
+    jepang: "空鯉"
+    lihat: ["Chagoi", "Ochiba Shigure"]
+    foto: /assets/varieties/soragoi.webp
+  - nama: "Sugata"
+    kategori: "Kontes"
+    arti: "Bentuk dan proporsi badan. Di kontes, bentuk badan menjadi hal terpenting yang dilihat juri."
+    jepang: "姿"
+    lihat: ["Kata", "Hada"]
+  - nama: "Sumi"
+    kategori: "Warna"
+    arti: "Hitam, dari kata untuk tinta. Yang dicari adalah hitam pekat dan mengkilap dengan tepi tegas."
+    jepang: "墨"
+    lihat: ["Motoguro", "Tsubo Sumi", "Kasane Sumi"]
+  - nama: "Taisho Sanke"
+    kategori: "Varietas"
+    arti: "Koi putih dengan pola merah dan aksen hitam di badan. Kepalanya umumnya tanpa hitam."
+    jepang: "大正三色"
+    tautan_label: "Baca panduan Taisho Sanke"
+    tautan_url: "/varietas/taisho-sanke/"
+    lihat: ["Gosanke", "Tejima", "Tsubo Sumi"]
+    foto: /assets/varieties/taisho-sanke.webp
+  - nama: "Tancho"
+    kategori: "Pola"
+    arti: "Satu bulatan merah di kepala, tanpa merah lain di badan. Bisa muncul pada Kohaku, Sanke, dan Showa."
+    jepang: "丹頂"
+    lihat: ["Maruten", "Kohaku"]
+    foto: /assets/varieties/tancho.webp
+  - nama: "Tategoi"
+    kategori: "Seleksi"
+    arti: "Koi di lapisan teratas hasil seleksi satu batch pemijahan. Banyak breeder menyimpannya untuk dibesarkan sendiri."
+    jepang: "立て鯉"
+    tautan_label: "Baca artikel Tategoi dan Tateshita"
+    tautan_url: "/artikel/tategoi-dan-tateshita.html"
+    lihat: ["Tateshita", "Sembetsu"]
+  - nama: "Tateshita"
+    kategori: "Seleksi"
+    arti: "Lapisan kedua hasil seleksi, tepat di bawah Tategoi. Kualitasnya tetap tinggi dan lebih sering dilepas untuk dijual."
+    tautan_label: "Baca artikel Tategoi dan Tateshita"
+    tautan_url: "/artikel/tategoi-dan-tateshita.html"
+    lihat: ["Tategoi", "Sembetsu"]
+  - nama: "Tejima"
+    kategori: "Warna"
+    arti: "Garis-garis hitam tipis pada sirip dada. Lazim ditemui pada Sanke."
+    jepang: "手縞"
+    tautan_label: "Baca panduan Taisho Sanke"
+    tautan_url: "/varietas/taisho-sanke/"
+    lihat: ["Motoguro", "Taisho Sanke"]
+  - nama: "Tosai"
+    kategori: "Umur"
+    arti: "Koi di tahun pertama hidupnya, sampai berumur sekitar satu tahun."
+    jepang: "当歳"
+    lihat: ["Ake Nisai", "Nisai"]
+  - nama: "Tsubo Sumi"
+    kategori: "Warna"
+    arti: "Sumi yang berada di atas dasar putih. Sangat dihargai pada Sanke karena kontrasnya bersih."
+    tautan_label: "Baca panduan Taisho Sanke"
+    tautan_url: "/varietas/taisho-sanke/"
+    lihat: ["Kasane Sumi", "Sumi"]
+  - nama: "Tsuya"
+    kategori: "Tubuh"
+    arti: "Kilau sehat pada kulit dan warna koi."
+    jepang: "艶"
+    lihat: ["Hada"]
+  - nama: "Utsurimono"
+    kategori: "Varietas"
+    arti: "Kelompok koi berdasar hitam dengan satu warna lain: putih (Shiro Utsuri), merah (Hi Utsuri), atau kuning (Ki Utsuri)."
+    jepang: "写り物"
+    lihat: ["Sumi", "Menware", "Bekko"]
+    foto: /assets/varieties/shiro-utsuri.webp
+  - nama: "Wagoi"
+    kategori: "Sisik"
+    arti: "Koi yang bersisik penuh. Istilah ini dipakai untuk membedakannya dari Doitsu."
+    jepang: "和鯉"
+    lihat: ["Doitsu"]
+  - nama: "Yondan"
+    kategori: "Pola"
+    arti: "Pola Kohaku dengan empat blok merah terpisah."
+    jepang: "四段"
+    lihat: ["Dan Moyo", "Sandan"]
+  - nama: "Yonsai"
+    kategori: "Umur"
+    arti: "Koi yang berada di tahun keempat hidupnya."
+    jepang: "四歳"
+    lihat: ["Sansai"]
+  - nama: "ZNA"
+    kategori: "Kontes"
+    arti: "Zen Nippon Airinkai, perkumpulan penghobi koi asal Jepang yang mengadakan kontes tahunan."
+    jepang: "全日本愛鱗会"
+    lihat: ["Shinkokai"]

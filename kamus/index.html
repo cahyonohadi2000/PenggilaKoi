@@ -1,0 +1,98 @@
+---
+title: "Kamus Istilah Koi"
+seo_description: "Arti istilah koi dalam bahasa Indonesia, dari kiwa, sashi, dan shiroji sampai tosai, tategoi, dan Gosanke. Lengkap dengan tulisan Jepang dan contoh foto."
+cover: /assets/varieties/kohaku.webp
+---
+{% assign daftar = site.data.kamus.istilah | sort_natural: 'nama' %}
+{% assign kategori = "Warna,Pola,Sisik,Tubuh,Umur,Seleksi,Varietas,Kontes" | split: "," %}
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087ea4"><meta name="description" content="{{ page.seo_description | escape }}">
+  <title>Kamus Istilah Koi: Arti Kiwa, Sashi, Tosai, dan Lainnya | Penggila Koi</title>
+{% include social-meta.html %}
+  <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/styles.css?v=20261222-1' | relative_url }}">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"DefinedTermSet","name":"Kamus Istilah Koi","inLanguage":"id","url":{{ page.url | absolute_url | jsonify }},"hasDefinedTerm":[{% for t in daftar %}{"@type":"DefinedTerm","name":{{ t.nama | jsonify }},"description":{{ t.arti | jsonify }},"url":{% assign tid = t.nama | slugify %}{{ page.url | absolute_url | append: '#' | append: tid | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+  </script>
+</head>
+<body class="article-site kamus-site">
+  <header class="topbar">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Penggila Koi Tools"><img class="brand-logo" src="{{ '/assets/logo-penggila-koi.webp' | relative_url }}" alt="Logo Penggila Koi" width="48" height="48"><span><strong>PENGGILA KOI</strong><small>TOOLS</small></span></a>
+    <button class="menu-button" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Navigasi utama"><a href="/">Beranda</a><a href="/#kalkulator">Kalkulator</a><a class="active" href="/#varietas">Varietas</a><a href="/artikel/">Artikel</a><a href="/rekomendasi/">Rekomendasi</a><a href="/koi-farm/">Koi Farm</a><a href="/koi-dijual/">Koi Dijual</a><div class="nav-dropdown"><button class="nav-dropdown-toggle" type="button" aria-haspopup="true">Ebook</button><div class="nav-dropdown-menu"><a href="/ebook-gila-koi/">Gila Koi</a><a href="/ebook-dokter-koi/">Dokter Koi</a><a href="/ebook-kohaku/">Kohaku<span class="nav-badge nav-badge-wip">WIP</span></a><a href="/ebook-feeding-protocol/">Japan Breeder Feeding Protocol<span class="nav-badge">FREE</span></a></div></div></nav>
+  </header>
+  <main>
+    <section class="article-hero sale-hero"><div class="sale-hero-inner"><div><p class="eyebrow">KAMUS PENGGILA KOI</p><h1>Kamus istilah koi</h1><p>Arti istilah yang sering Paman dengar dari breeder, penjual, dan juri kontes. Semuanya dalam bahasa Indonesia yang mudah dipahami.</p></div><div class="sale-hero-stat"><strong>{{ daftar.size }}</strong><span>istilah</span></div></div></section>
+
+    <section class="kamus-wrap" aria-labelledby="kamus-foto-title">
+      <h2 id="kamus-foto-title">Kenali langsung di badan koi</h2>
+      <p class="kamus-lead">Tekan angka pada foto untuk membaca artinya. Kepala koi berada di bagian bawah foto.</p>
+      <div class="kamus-figs">
+        <figure class="kamus-fig">
+          <div class="kamus-photo"><img src="/assets/varieties/kohaku.webp" alt="Koi Kohaku tampak atas dengan penanda istilah" width="500" height="693" loading="lazy"><svg viewBox="0 0 500 693" aria-hidden="true"><path d="M400 440L250 440"/><circle cx="250" cy="440" r="6"/><path d="M100 425L197 425"/><circle cx="197" cy="425" r="6"/><path d="M100 300L222 320"/><circle cx="222" cy="320" r="6"/><path d="M400 235L290 234"/><circle cx="290" cy="234" r="6"/><path d="M130 150L246 157"/><circle cx="246" cy="157" r="6"/></svg><a class="kamus-dot" style="left:80.0%;top:63.5%" href="#hi" aria-label="1: Hi">1</a><a class="kamus-dot" style="left:20.0%;top:61.3%" href="#shiroji" aria-label="2: Shiroji">2</a><a class="kamus-dot" style="left:20.0%;top:43.3%" href="#sashi" aria-label="3: Sashi">3</a><a class="kamus-dot" style="left:80.0%;top:33.9%" href="#kiwa" aria-label="4: Kiwa">4</a><a class="kamus-dot" style="left:26.0%;top:21.6%" href="#odome" aria-label="5: Odome">5</a></div>
+          <figcaption><strong>Kohaku</strong><ol><li><a href="#hi">Hi</a></li><li><a href="#shiroji">Shiroji</a></li><li><a href="#sashi">Sashi</a></li><li><a href="#kiwa">Kiwa</a></li><li><a href="#odome">Odome</a></li></ol></figcaption>
+        </figure>
+        <figure class="kamus-fig">
+          <div class="kamus-photo"><img src="/assets/varieties/taisho-sanke.webp" alt="Koi Taisho Sanke tampak atas dengan penanda istilah" width="500" height="802" loading="lazy"><svg viewBox="0 0 500 802" aria-hidden="true"><path d="M60 520L142 618"/><circle cx="142" cy="618" r="6"/><path d="M440 600L322 578"/><circle cx="322" cy="578" r="6"/><path d="M440 430L306 440"/><circle cx="306" cy="440" r="6"/></svg><a class="kamus-dot" style="left:12.0%;top:64.8%" href="#tejima" aria-label="1: Tejima">1</a><a class="kamus-dot" style="left:88.0%;top:74.8%" href="#tsubo-sumi" aria-label="2: Tsubo Sumi">2</a><a class="kamus-dot" style="left:88.0%;top:53.6%" href="#kasane-sumi" aria-label="3: Kasane Sumi">3</a></div>
+          <figcaption><strong>Taisho Sanke</strong><ol><li><a href="#tejima">Tejima</a></li><li><a href="#tsubo-sumi">Tsubo Sumi</a></li><li><a href="#kasane-sumi">Kasane Sumi</a></li></ol></figcaption>
+        </figure>
+        <figure class="kamus-fig">
+          <div class="kamus-photo"><img src="/assets/varieties/showa-sanshoku.webp" alt="Koi Showa Sanshoku tampak atas dengan penanda istilah" width="500" height="811" loading="lazy"><svg viewBox="0 0 500 811" aria-hidden="true"><path d="M400 690L243 650"/><circle cx="243" cy="650" r="6"/><path d="M60 500L152 578"/><circle cx="152" cy="578" r="6"/><path d="M430 440L295 465"/><circle cx="295" cy="465" r="6"/></svg><a class="kamus-dot" style="left:80.0%;top:85.1%" href="#menware" aria-label="1: Menware">1</a><a class="kamus-dot" style="left:12.0%;top:61.7%" href="#motoguro" aria-label="2: Motoguro">2</a><a class="kamus-dot" style="left:86.0%;top:54.3%" href="#sumi" aria-label="3: Sumi">3</a></div>
+          <figcaption><strong>Showa Sanshoku</strong><ol><li><a href="#menware">Menware</a></li><li><a href="#motoguro">Motoguro</a></li><li><a href="#sumi">Sumi</a></li></ol></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="kamus-wrap kamus-list" aria-labelledby="kamus-title">
+      <h2 id="kamus-title">Semua istilah</h2>
+      <div class="kamus-tools" id="kamus-tools" hidden>
+        <label class="search-box" aria-label="Cari istilah koi"><span>⌕</span><input id="kamus-search" type="search" placeholder="Cari kiwa, sisik, umur..." autocomplete="off"></label>
+        <div class="variety-filters" role="group" aria-label="Filter kategori"><button class="variety-filter active" type="button" data-kategori="semua" aria-pressed="true">Semua</button>{% for k in kategori %}<button class="variety-filter" type="button" data-kategori="{{ k }}" aria-pressed="false">{{ k }}</button>{% endfor %}</div>
+        <p class="kamus-count" id="kamus-count" role="status"></p>
+      </div>
+      {% assign huruf = '' %}
+      {% for t in daftar %}{% assign h = t.nama | slice: 0 | upcase %}{% if h != huruf %}{% unless forloop.first %}</dl></div>{% endunless %}
+      <div class="kamus-group"><h3>{{ h }}</h3><dl>{% assign huruf = h %}{% endif %}
+        <div class="kamus-item" id="{{ t.nama | slugify }}" data-kategori="{{ t.kategori }}" data-cari="{{ t.nama | append: ' ' | append: t.jepang | append: ' ' | append: t.arti | downcase | escape }}">
+          {% if t.foto %}<img src="{{ t.foto | relative_url }}" alt="Contoh koi untuk istilah {{ t.nama }}" loading="lazy" width="64" height="96">{% endif %}
+          <div><dt>{{ t.nama }}{% if t.jepang %} <span lang="ja">{{ t.jepang }}</span>{% endif %} <em>{{ t.kategori }}</em></dt>
+          <dd>{{ t.arti }}{% if t.tautan_url %} <a class="kamus-more" href="{{ t.tautan_url | relative_url }}">{{ t.tautan_label | default: 'Baca selengkapnya' }}</a>{% endif %}{% if t.lihat.size > 0 %}<span class="kamus-see">Lihat juga: {% for l in t.lihat %}<a href="#{{ l | slugify }}">{{ l }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>{% endif %}</dd></div>
+        </div>{% endfor %}
+      </dl></div>
+      <div class="sale-empty" id="kamus-empty" hidden><strong>Istilah belum ditemukan.</strong><span>Coba kata lain, atau pilih kategori Semua.</span></div>
+      <div class="affiliate-disclosure"><strong>Tentang kamus ini</strong><p>Istilah koi berasal dari bahasa Jepang, dan pemakaiannya bisa sedikit berbeda antar breeder dan penghobi. Nama varietas dan tipe sisik dicocokkan dengan <a href="https://www.maff.go.jp/j/jas/jas_standard/attach/pdf/index-536.pdf" target="_blank" rel="noopener">standar istilah Nishikigoi Jepang (JAS 0020)</a>. Istilah lainnya dibandingkan dengan glosarium <a href="https://www.pondexperts.ca/fish-ponds/japanese-koi-terminology/" target="_blank" rel="noopener">Pond Experts</a>, <a href="https://www.pondtrademag.com/language-of-koi-glossary/" target="_blank" rel="noopener">Pond Trade Magazine</a>, dan <a href="https://nextdaykoi.com/koi-info/glossary-of-terms/" target="_blank" rel="noopener">Next Day Koi</a>.</p></div>
+      {% include share.html label='Bermanfaat? Bagikan ke sesama penghobi koi' %}
+    </section>
+  </main>
+  <footer><span>© 2026 Penggila Koi</span><a href="/#varietas">Lihat katalog varietas</a></footer>
+  <script>
+  (function(){
+    var tools=document.getElementById('kamus-tools'), q=document.getElementById('kamus-search'), count=document.getElementById('kamus-count'), empty=document.getElementById('kamus-empty');
+    var items=[].slice.call(document.querySelectorAll('.kamus-item')), groups=[].slice.call(document.querySelectorAll('.kamus-group')), buttons=[].slice.call(tools.querySelectorAll('.variety-filter')), kategori='semua';
+    tools.hidden=false;
+    function render(){
+      var term=q.value.trim().toLowerCase(), n=0;
+      items.forEach(function(i){ var ok=(kategori==='semua'||i.dataset.kategori===kategori)&&(!term||i.dataset.cari.indexOf(term)>-1); i.hidden=!ok; if(ok) n++; });
+      groups.forEach(function(g){ g.hidden=!g.querySelector('.kamus-item:not([hidden])'); });
+      count.textContent=n+' istilah'; empty.hidden=n>0;
+    }
+    function pilih(k){ kategori=k; buttons.forEach(function(b){ var on=b.dataset.kategori===k; b.classList.toggle('active',on); b.setAttribute('aria-pressed',String(on)); }); render(); }
+    buttons.forEach(function(b){ b.addEventListener('click',function(){ pilih(b.dataset.kategori); }); });
+    q.addEventListener('input',render);
+    document.addEventListener('click',function(e){
+      var a=e.target.closest('a[href^="#"]'); if(!a) return;
+      var t=document.getElementById(a.getAttribute('href').slice(1));
+      if(t&&t.hidden){ q.value=''; pilih('semua'); }
+    });
+    render();
+  })();
+  </script>
+  <script src="{{ '/assets/share.js?v=20261218-1' | relative_url }}"></script>
+  <script src="{{ '/navigation.js?v=20261218-1' | relative_url }}"></script>
+</body>
+</html>

@@ -42,6 +42,7 @@
         {% if page.cta_title and page.cta_url %}
         <div class="article-cta"><h3>{{ page.cta_title }}</h3>{% if page.cta_text %}<p>{{ page.cta_text }}</p>{% endif %}<a class="primary-button" href="{{ page.cta_url | relative_url }}">{{ page.cta_label | default: 'Pelajari selengkapnya' }}</a></div>
         {% endif %}
+        <p>Menemukan istilah yang belum Paman kenal? Cari artinya di <a href="/kamus/">Kamus Istilah Koi</a>.</p>
         {% include share.html label='Bermanfaat? Bagikan ke sesama penghobi koi' %}
       </div>
       {% assign siblings = site.varieties | where: 'group', page.group | sort: 'order' %}
