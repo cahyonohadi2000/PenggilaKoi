@@ -5,6 +5,12 @@ media:
     output: /assets/uploads
     rename: safe
     extensions: [jpg, jpeg, png, webp]
+  - name: kamus
+    label: Foto Kamus Istilah
+    input: assets/kamus
+    output: /assets/kamus
+    rename: safe
+    extensions: [jpg, jpeg, png, webp]
   - name: koi
     label: Foto Koi Dijual
     input: assets/koi-dijual
@@ -431,5 +437,7 @@ content:
             description: Tulis nama istilah persis seperti di kamus ini.
           - name: foto
             label: Foto contoh
-            type: string
-            description: "Contoh: /assets/varieties/kohaku.webp"
+            type: image
+            description: Foto tegak (rasio 2:3) paling pas, dengan bagian yang dijelaskan terlihat jelas.
+            options:
+              media: kamus

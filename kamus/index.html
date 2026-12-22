@@ -15,7 +15,7 @@ cover: /assets/varieties/kohaku.webp
   <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/styles.css?v=20261222-1' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/styles.css?v=20261222-2' | relative_url }}">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","name":"Kamus Istilah Koi","inLanguage":"id","url":{{ page.url | absolute_url | jsonify }},"hasDefinedTerm":[{% for t in daftar %}{"@type":"DefinedTerm","name":{{ t.nama | jsonify }},"description":{{ t.arti | jsonify }},"url":{% assign tid = t.nama | slugify %}{{ page.url | absolute_url | append: '#' | append: tid | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
   </script>
@@ -59,7 +59,7 @@ cover: /assets/varieties/kohaku.webp
       {% for t in daftar %}{% assign h = t.nama | slice: 0 | upcase %}{% if h != huruf %}{% unless forloop.first %}</dl></div>{% endunless %}
       <div class="kamus-group"><h3>{{ h }}</h3><dl>{% assign huruf = h %}{% endif %}
         <div class="kamus-item" id="{{ t.nama | slugify }}" data-kategori="{{ t.kategori }}" data-cari="{{ t.nama | append: ' ' | append: t.jepang | append: ' ' | append: t.arti | downcase | escape }}">
-          {% if t.foto %}<img src="{{ t.foto | relative_url }}" alt="Contoh koi untuk istilah {{ t.nama }}" loading="lazy" width="64" height="96">{% endif %}
+          {% if t.foto %}<img src="{{ t.foto | relative_url }}" alt="Contoh koi untuk istilah {{ t.nama }}" loading="lazy" width="88" height="132">{% endif %}
           <div><dt>{{ t.nama }}{% if t.jepang %} <span lang="ja">{{ t.jepang }}</span>{% endif %} <em>{{ t.kategori }}</em></dt>
           <dd>{{ t.arti }}{% if t.tautan_url %} <a class="kamus-more" href="{{ t.tautan_url | relative_url }}">{{ t.tautan_label | default: 'Baca selengkapnya' }}</a>{% endif %}{% if t.lihat.size > 0 %}<span class="kamus-see">Lihat juga: {% for l in t.lihat %}<a href="#{{ l | slugify }}">{{ l }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>{% endif %}</dd></div>
         </div>{% endfor %}

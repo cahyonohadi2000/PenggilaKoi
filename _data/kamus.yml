@@ -11,6 +11,7 @@ istilah:
     arti: "Merah. Biasa dipakai dalam nama varietas, misalnya Aka Matsuba atau Aka Bekko."
     jepang: "赤"
     lihat: ["Hi", "Beni"]
+    foto: /assets/kamus/aka.webp
   - nama: "Akame"
     kategori: "Tubuh"
     arti: "Mata dengan iris merah. Jarang ditemui, dan paling sering disebut pada Kigoi."
@@ -44,6 +45,7 @@ istilah:
     arti: "Merah yang pekat dan rata. Dalam obrolan sehari-hari sering dipakai bergantian dengan hi."
     jepang: "紅"
     lihat: ["Hi", "Aka"]
+    foto: /assets/kamus/beni.webp
   - nama: "Bloodline"
     kategori: "Seleksi"
     arti: "Garis keturunan dari breeder tertentu, misalnya Tomoin pada Kohaku atau Matsunosuke pada Sanke. Berguna untuk memperkirakan arah perkembangan koi."
@@ -77,6 +79,7 @@ istilah:
     arti: "Pola merah yang tersusun dalam beberapa blok terpisah, seperti anak tangga. Jumlah bloknya menentukan nama pola."
     jepang: "段模様"
     lihat: ["Nidan", "Sandan", "Yondan"]
+    foto: /assets/kamus/dan-moyo.webp
   - nama: "Doitsu"
     kategori: "Sisik"
     arti: "Koi yang hampir tanpa sisik, atau hanya punya sisik besar di garis punggung dan sisi badan. Doitsu adalah tipe sisik, bukan varietas, jadi bisa muncul pada banyak jenis koi."
@@ -88,6 +91,7 @@ istilah:
     arti: "Kulit terang di sekeliling sisik yang membentuk kesan jaring rapi. Mudah dilihat pada Asagi dan koi satu warna."
     jepang: "覆輪"
     lihat: ["Matsuba", "Asagi"]
+    foto: /assets/kamus/fukurin.webp
   - nama: "Gin Rin"
     kategori: "Sisik"
     arti: "Sisik yang berkilau seperti pecahan kaca atau berlian. Kilaunya ada pada sisik, berbeda dengan Hikari yang berkilau di seluruh kulit."
@@ -105,6 +109,7 @@ istilah:
     tautan_label: "Baca panduan Kohaku"
     tautan_url: "/varietas/kohaku/"
     lihat: ["Kohaku", "Taisho Sanke", "Showa Sanshoku"]
+    foto: /assets/kamus/gosanke.webp
   - nama: "Goshiki"
     kategori: "Varietas"
     arti: "Koi \"lima warna\" dengan dasar biru muda atau indigo berpola jaring, ditambah pola merah di punggung."
@@ -125,16 +130,19 @@ istilah:
     arti: "Bagian kepala koi. Bentuk dan kebersihan kepala ikut menentukan kesan keseluruhan."
     jepang: "鉢"
     lihat: ["Hana", "Menware"]
+    foto: /assets/kamus/hachi.webp
   - nama: "Hada"
     kategori: "Tubuh"
     arti: "Kulit koi secara keseluruhan. Kulit yang baik tampak bersih, sehat, dan bercahaya."
     jepang: "肌"
     lihat: ["Shiroji", "Tsuya"]
+    foto: /assets/kamus/hada.webp
   - nama: "Hana"
     kategori: "Tubuh"
     arti: "Hidung atau ujung depan kepala."
     jepang: "鼻"
     lihat: ["Hachi", "Kuchibeni"]
+    foto: /assets/kamus/hana.webp
   - nama: "Hariwake"
     kategori: "Varietas"
     arti: "Koi metallic berdasar putih platinum dengan pola kuning atau jingga."
@@ -146,11 +154,13 @@ istilah:
     arti: "Warna atau pola merah pada koi. Yang dicari adalah merah yang tebal dan rata dari kepala sampai ekor."
     jepang: "緋"
     lihat: ["Beni", "Kiwa", "Sashi"]
+    foto: /assets/kamus/hi.webp
   - nama: "Hikari"
     kategori: "Sisik"
     arti: "Kulit metallic yang berkilau di seluruh badan. Menjadi awalan nama kelompok seperti Hikarimuji dan Hikarimoyo."
     jepang: "光"
     lihat: ["Hikarimuji", "Hikarimoyo", "Gin Rin"]
+    foto: /assets/kamus/hikari.webp
   - nama: "Hikari Utsurimono"
     kategori: "Varietas"
     arti: "Kelompok Utsuri dan Showa berkulit metallic, misalnya Kin Showa."
@@ -174,6 +184,7 @@ istilah:
     arti: "Sirip."
     jepang: "鰭"
     lihat: ["Tejima", "Motoguro"]
+    foto: /assets/kamus/hire.webp
   - nama: "Inazuma"
     kategori: "Pola"
     arti: "Pola merah menyambung yang berkelok seperti petir dari kepala ke arah ekor."
@@ -212,11 +223,13 @@ istilah:
     tautan_label: "Baca panduan Taisho Sanke"
     tautan_url: "/varietas/taisho-sanke/"
     lihat: ["Tsubo Sumi", "Sumi"]
+    foto: /assets/kamus/kasane-sumi.webp
   - nama: "Kata"
     kategori: "Tubuh"
     arti: "Bahu, yaitu bagian badan di belakang kepala dan di depan sirip punggung."
     jepang: "肩"
     lihat: ["Kata Sumi", "Sugata"]
+    foto: /assets/kamus/kata.webp
   - nama: "Kata Moyo"
     kategori: "Pola"
     arti: "Pola yang berat di satu sisi badan saja, sehingga tampak tidak seimbang."
@@ -229,6 +242,7 @@ istilah:
     tautan_label: "Baca panduan Taisho Sanke"
     tautan_url: "/varietas/taisho-sanke/"
     lihat: ["Sumi", "Kata"]
+    foto: /assets/kamus/kata-sumi.webp
   - nama: "Kawagoi"
     kategori: "Sisik"
     arti: "Koi Doitsu yang nyaris tanpa sisik, atau hanya punya satu baris sisik di punggung. Disebut juga tipe kulit."
@@ -257,6 +271,7 @@ istilah:
     arti: "Emas. Menandai warna metallic, misalnya pada Kin Showa."
     jepang: "金"
     lihat: ["Hikari"]
+    foto: /assets/kamus/kin.webp
   - nama: "Kindai"
     kategori: "Pola"
     arti: "\"Modern\". Kindai Showa adalah Showa dengan warna putih yang lebih luas sehingga tampak lebih terang."
@@ -264,6 +279,7 @@ istilah:
     tautan_label: "Baca artikel Showa"
     tautan_url: "/artikel/showa-tiga-warna.html"
     lihat: ["Showa Sanshoku"]
+    foto: /assets/kamus/kindai.webp
   - nama: "Kiwa"
     kategori: "Pola"
     arti: "Batas belakang pola, yaitu tepi yang menghadap ke ekor. Kiwa yang tajam dan bersih sangat dihargai."
@@ -271,6 +287,7 @@ istilah:
     tautan_label: "Baca panduan Kohaku"
     tautan_url: "/varietas/kohaku/"
     lihat: ["Sashi", "Kamisori Kiwa", "Maruzome Kiwa"]
+    foto: /assets/kamus/kiwa.webp
   - nama: "Kohaku"
     kategori: "Varietas"
     arti: "Koi putih dengan pola merah, tanpa hitam. Dianggap sebagai dasar untuk belajar menilai Gosanke."
@@ -289,6 +306,7 @@ istilah:
     arti: "\"Berjubah\". Koi berpola merah yang ujung sisiknya bertepi indigo atau hitam."
     jepang: "衣"
     lihat: ["Ai Goromo", "Goshiki"]
+    foto: /assets/kamus/koromo.webp
   - nama: "Kuchibeni"
     kategori: "Pola"
     arti: "Merah di bibir, seperti memakai lipstik."
@@ -322,6 +340,7 @@ istilah:
     kategori: "Pola"
     arti: "Bulatan merah di kepala yang terpisah, sementara badan tetap punya pola merah."
     lihat: ["Tancho", "Kohaku"]
+    foto: /assets/kamus/maruten.webp
   - nama: "Maruzome Kiwa"
     kategori: "Pola"
     arti: "Kiwa berlekuk halus yang mengikuti bentuk bulat sisik."
@@ -344,6 +363,7 @@ istilah:
     tautan_label: "Baca panduan Showa"
     tautan_url: "/varietas/showa-sanshoku/"
     lihat: ["Motoguro", "Showa Sanshoku"]
+    foto: /assets/kamus/menware.webp
   - nama: "Mesu"
     kategori: "Umur"
     arti: "Koi betina. Badannya umumnya lebih besar dan berisi daripada jantan."
@@ -356,6 +376,7 @@ istilah:
     tautan_label: "Baca panduan Showa"
     tautan_url: "/varietas/showa-sanshoku/"
     lihat: ["Tejima", "Menware"]
+    foto: /assets/kamus/motoguro.webp
   - nama: "Mud Pond"
     kategori: "Seleksi"
     arti: "Kolam tanah atau lumpur tempat breeder membesarkan koi, biasanya selama musim hangat."
@@ -382,6 +403,7 @@ istilah:
     arti: "Nama Jepang untuk koi hias. Artinya kurang lebih \"ikan mas brokat\", merujuk pada kain bermotif indah."
     jepang: "錦鯉"
     lihat: ["Magoi"]
+    foto: /assets/kamus/nishikigoi.webp
   - nama: "Ochiba Shigure"
     kategori: "Varietas"
     arti: "Koi abu-abu dengan pola cokelat. Namanya menggambarkan daun gugur di atas air."
@@ -395,6 +417,7 @@ istilah:
     tautan_label: "Baca panduan Kohaku"
     tautan_url: "/varietas/kohaku/"
     lihat: ["Shiroji", "Dan Moyo"]
+    foto: /assets/kamus/odome.webp
   - nama: "Ogon"
     kategori: "Varietas"
     arti: "Koi metallic satu warna, seperti Yamabuki Ogon yang kuning dan Platinum Ogon yang putih."
@@ -418,6 +441,7 @@ istilah:
     tautan_label: "Baca persiapan pemijahan koi"
     tautan_url: "/artikel/10-persiapan-pemijahan-koi.html"
     lihat: ["Bloodline", "Sembetsu"]
+    foto: /assets/kamus/oyagoi.webp
   - nama: "Sandan"
     kategori: "Pola"
     arti: "Pola dengan tiga blok merah terpisah."
@@ -434,6 +458,7 @@ istilah:
     tautan_label: "Baca panduan Kohaku"
     tautan_url: "/varietas/kohaku/"
     lihat: ["Kiwa", "Hi"]
+    foto: /assets/kamus/sashi.webp
   - nama: "Sembetsu"
     kategori: "Seleksi"
     arti: "Seleksi bertahap yang dilakukan breeder untuk memilih burayak dan koi muda terbaik."
@@ -456,11 +481,13 @@ istilah:
     arti: "Putih. Dipakai dalam nama seperti Shiro Utsuri dan Shiro Bekko."
     jepang: "白"
     lihat: ["Shiroji"]
+    foto: /assets/kamus/shiro.webp
   - nama: "Shiroji"
     kategori: "Warna"
     arti: "Warna dasar putih pada kulit. Idealnya putih bersih, tidak kekuningan dan tanpa bintik."
     jepang: "白地"
     lihat: ["Hada", "Shimi"]
+    foto: /assets/kamus/shiroji.webp
   - nama: "Showa Sanshoku"
     kategori: "Varietas"
     arti: "Koi tiga warna berdasar hitam, dengan pola merah dan putih. Hitamnya melilit badan dan muncul di kepala."
@@ -488,11 +515,13 @@ istilah:
     arti: "Bentuk dan proporsi badan. Di kontes, bentuk badan menjadi hal terpenting yang dilihat juri."
     jepang: "姿"
     lihat: ["Kata", "Hada"]
+    foto: /assets/kamus/sugata.webp
   - nama: "Sumi"
     kategori: "Warna"
     arti: "Hitam, dari kata untuk tinta. Yang dicari adalah hitam pekat dan mengkilap dengan tepi tegas."
     jepang: "墨"
     lihat: ["Motoguro", "Tsubo Sumi", "Kasane Sumi"]
+    foto: /assets/kamus/sumi.webp
   - nama: "Taisho Sanke"
     kategori: "Varietas"
     arti: "Koi putih dengan pola merah dan aksen hitam di badan. Kepalanya umumnya tanpa hitam."
@@ -514,6 +543,7 @@ istilah:
     tautan_label: "Baca artikel Tategoi dan Tateshita"
     tautan_url: "/artikel/tategoi-dan-tateshita.html"
     lihat: ["Tateshita", "Sembetsu"]
+    foto: /assets/kamus/tategoi.webp
   - nama: "Tateshita"
     kategori: "Seleksi"
     arti: "Lapisan kedua hasil seleksi, tepat di bawah Tategoi. Kualitasnya tetap tinggi dan lebih sering dilepas untuk dijual."
@@ -527,6 +557,7 @@ istilah:
     tautan_label: "Baca panduan Taisho Sanke"
     tautan_url: "/varietas/taisho-sanke/"
     lihat: ["Motoguro", "Taisho Sanke"]
+    foto: /assets/kamus/tejima.webp
   - nama: "Tosai"
     kategori: "Umur"
     arti: "Koi di tahun pertama hidupnya, sampai berumur sekitar satu tahun."
@@ -538,6 +569,7 @@ istilah:
     tautan_label: "Baca panduan Taisho Sanke"
     tautan_url: "/varietas/taisho-sanke/"
     lihat: ["Kasane Sumi", "Sumi"]
+    foto: /assets/kamus/tsubo-sumi.webp
   - nama: "Tsuya"
     kategori: "Tubuh"
     arti: "Kilau sehat pada kulit dan warna koi."
@@ -554,6 +586,7 @@ istilah:
     arti: "Koi yang bersisik penuh. Istilah ini dipakai untuk membedakannya dari Doitsu."
     jepang: "和鯉"
     lihat: ["Doitsu"]
+    foto: /assets/kamus/wagoi.webp
   - nama: "Yondan"
     kategori: "Pola"
     arti: "Pola Kohaku dengan empat blok merah terpisah."
