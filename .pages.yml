@@ -130,6 +130,248 @@ content:
           path: artikel
           rename: safe
 
+  - name: obat
+    label: Obat Koi (link Shopee)
+    type: collection
+    path: _obat
+    format: yaml-frontmatter
+    filename:
+      template: "{slug}.md"
+      field: create
+    view:
+      primary: title
+      fields: [title, jenis, kelas, published]
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        label: Nama obat
+        type: string
+        required: true
+      - name: produk
+        label: Produk Shopee (link affiliate)
+        type: object
+        list: true
+        description: Tempel link affiliate di sini. Tombol Shopee muncul otomatis di halaman obat dan di semua penyakit yang memakainya.
+        fields:
+          - name: nama
+            label: Nama produk
+            type: string
+            required: true
+          - name: url
+            label: Link affiliate Shopee
+            type: string
+            required: true
+            description: "Contoh: https://s.shopee.co.id/xxxx"
+          - name: catatan
+            label: Catatan singkat
+            type: string
+          - name: foto
+            label: Foto produk
+            type: image
+            options:
+              media: images
+      - name: slug
+        label: Alamat halaman (slug)
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: Gunakan huruf kecil, angka, dan tanda hubung saja.
+        description: Jangan diubah setelah halaman terbit.
+      - name: bahan
+        label: Bahan aktif
+        type: string
+      - name: jenis
+        label: Jenis
+        type: select
+        required: true
+        options:
+          values: [Obat, Perlengkapan]
+      - name: kelas
+        label: Golongan obat
+        type: select
+        options:
+          values: [Obat keras, Obat bebas terbatas, Tidak tercantum]
+        description: Menurut Kepmen KP No. 52 Tahun 2014.
+      - name: order
+        label: Urutan
+        type: number
+      - name: summary
+        label: Ringkasan
+        type: text
+        required: true
+      - name: seo_description
+        label: Deskripsi Google (SEO)
+        type: text
+        options:
+          maxlength: 160
+      - name: published
+        label: Tampilkan di website
+        type: boolean
+        default: true
+      - name: fungsi
+        label: Kegunaan
+        type: text
+        list: true
+      - name: kadar_produk
+        label: Kadar bahan aktif produk (%)
+        type: number
+        description: Isi 0 jika penghitung tidak perlu kadar.
+      - name: dosis
+        label: Dosis
+        type: object
+        list: true
+        fields:
+          - name: untuk
+            label: Untuk
+            type: string
+          - name: kadar
+            label: Dosis tertulis
+            type: string
+          - name: lama
+            label: Lama pemakaian
+            type: string
+          - name: min
+            label: Jumlah terendah per 1.000 liter
+            type: number
+          - name: max
+            label: Jumlah tertinggi per 1.000 liter
+            type: number
+            description: Isi 0 agar tidak dihitung otomatis.
+          - name: satuan
+            label: Satuan
+            type: select
+            options:
+              values: [g, ml]
+      - name: cara
+        label: Cara pakai
+        type: text
+        list: true
+      - name: perhatian
+        label: Perhatian
+        type: text
+        list: true
+      - name: sumber
+        label: Sumber
+        type: object
+        list: true
+        fields:
+          - name: nama
+            label: Nama sumber
+            type: string
+          - name: url
+            label: Alamat web
+            type: string
+  - name: penyakit
+    label: Penyakit Koi
+    type: collection
+    path: _penyakit
+    format: yaml-frontmatter
+    filename:
+      template: "{slug}.md"
+      field: create
+    view:
+      primary: title
+      fields: [title, group, tingkat, published]
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        label: Nama penyakit
+        type: string
+        required: true
+      - name: slug
+        label: Alamat halaman (slug)
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: Gunakan huruf kecil, angka, dan tanda hubung saja.
+        description: Jangan diubah setelah halaman terbit.
+      - name: latin
+        label: Nama latin
+        type: string
+      - name: group
+        label: Kelompok
+        type: select
+        required: true
+        options:
+          values: [Parasit, Bakteri, Virus, Jamur, Lingkungan & lainnya]
+      - name: order
+        label: Urutan
+        type: number
+      - name: tingkat
+        label: Tingkat bahaya
+        type: select
+        required: true
+        options:
+          values: [Darurat, Segera, Pantau]
+      - name: summary
+        label: Ringkasan
+        type: text
+        required: true
+      - name: seo_description
+        label: Deskripsi Google (SEO)
+        type: text
+        options:
+          maxlength: 160
+      - name: foto
+        label: Foto penyakit
+        type: image
+        description: Pakai foto sendiri atau foto yang sudah diizinkan pemiliknya.
+        options:
+          media: images
+      - name: published
+        label: Tampilkan di website
+        type: boolean
+        default: true
+      - name: gejala
+        label: Kode gejala
+        type: string
+        list: true
+        description: Pakai kode dari file _data/gejala_koi.yml.
+      - name: ciri
+        label: Ciri yang terlihat
+        type: text
+        list: true
+      - name: penyebab
+        label: Penyebab
+        type: text
+      - name: langkah
+        label: Langkah penanganan
+        type: text
+        list: true
+      - name: obat
+        label: Kode obat
+        type: string
+        list: true
+        description: "Tulis slug obat, contoh: garam-ikan"
+      - name: pencegahan
+        label: Pencegahan
+        type: text
+        list: true
+      - name: sumber
+        label: Sumber
+        type: object
+        list: true
+        fields:
+          - name: nama
+            label: Nama sumber
+            type: string
+          - name: url
+            label: Alamat web
+            type: string
+      - name: body
+        label: Catatan tambahan
+        type: rich-text
+        options:
+          format: markdown
+          media: images
   - name: koi_farms
     label: Koi Farm
     type: collection

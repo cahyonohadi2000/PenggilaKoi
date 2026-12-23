@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087ea4"><meta name="description" content="{{ page.seo_description | escape }}">
+  <title>{{ page.judul_tab | default: page.title | escape }} | Penggila Koi</title>
+{% include social-meta.html %}
+  <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/styles.css?v=20261222-2' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/penyakit-koi/penyakit.css?v=20261223-1' | relative_url }}">
+</head>
+<body class="article-site sehat-site">
+  <header class="topbar">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Penggila Koi Tools"><img class="brand-logo" src="{{ '/assets/logo-penggila-koi.webp' | relative_url }}" alt="Logo Penggila Koi" width="48" height="48"><span><strong>PENGGILA KOI</strong><small>TOOLS</small></span></a>
+    <button class="menu-button" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Navigasi utama"><a href="/">Beranda</a><a href="/#kalkulator">Kalkulator</a><a href="/#varietas">Varietas</a><a href="/artikel/">Artikel</a><a href="/rekomendasi/">Rekomendasi</a><a href="/koi-farm/">Koi Farm</a><a href="/koi-dijual/">Koi Dijual</a><div class="nav-dropdown"><button class="nav-dropdown-toggle" type="button" aria-haspopup="true">Ebook</button><div class="nav-dropdown-menu"><a href="/ebook-gila-koi/">Gila Koi</a><a href="/ebook-dokter-koi/">Dokter Koi</a><a href="/ebook-kohaku/">Kohaku<span class="nav-badge nav-badge-wip">WIP</span></a><a href="/ebook-feeding-protocol/">Japan Breeder Feeding Protocol<span class="nav-badge">FREE</span></a></div></div></nav>
+  </header>

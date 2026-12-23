@@ -1,0 +1,35 @@
+{% include kepala-kesehatan.html %}
+  <main>
+    <section class="article-hero"><div>
+      <div class="breadcrumb"><a href="/penyakit-koi/">Penyakit Koi</a> / {{ page.group }}</div>
+      <h1>{{ page.title }}</h1>
+      <p class="latin">{{ page.latin }}</p>
+      <p>{{ page.summary }}</p>
+    </div></section>
+    <article class="article-shell">
+      <p class="tingkat tingkat-{{ page.tingkat | slugify }}"><strong>{{ page.tingkat }}</strong> {% case page.tingkat %}{% when 'Darurat' %}Bertindak hari ini. Koi bisa mati dalam waktu singkat.{% when 'Segera' %}Mulai penanganan dalam satu atau dua hari sebelum menyebar.{% else %}Jarang mengancam nyawa. Amati dan perbaiki pemicunya.{% endcase %}</p>
+      <div class="article-content">
+        {% if page.foto and page.foto != '' %}<img src="{{ page.foto | relative_url }}" alt="Contoh {{ page.title }} pada koi">{% endif %}
+        <h2>Ciri yang terlihat</h2>
+        <ul>{% for i in page.ciri %}<li>{{ i }}</li>{% endfor %}</ul>
+        <h2>Penyebab</h2>
+        <p>{{ page.penyebab }}</p>
+        <h2>Langkah penanganan</h2>
+        <ol class="langkah">{% for i in page.langkah %}<li>{{ i }}</li>{% endfor %}</ol>
+        {{ content }}
+        <h2>Pencegahan</h2>
+        <ul>{% for i in page.pencegahan %}<li>{{ i }}</li>{% endfor %}</ul>
+      </div>
+      {% if page.obat.size > 0 %}
+      <section class="obat-terkait"><h2>Obat dan perlengkapan</h2>
+        <p>Pilih sesuai langkah di atas. Jangan memakai beberapa obat sekaligus.</p>
+        {% for slug in page.obat %}{% assign o = site.obat | where: 'slug', slug | first %}{% if o and o.published != false %}
+        <div class="obat-baris"><div><h3><a href="{{ o.url | relative_url }}">{{ o.title }}</a></h3>{% include kelas-obat.html kelas=o.kelas %}<p>{{ o.summary }}</p><a class="lihat" href="{{ o.url | relative_url }}">{% if o.dosis.size > 0 %}Dosis dan cara pakai{% else %}Cara pakai{% endif %} →</a></div>{% include produk-obat.html obat=o %}{% if ada %}{% assign ada_produk = true %}{% endif %}</div>
+        {% endif %}{% endfor %}
+        {% if ada_produk %}<p class="afiliasi">Tombol Shopee adalah link affiliate. Dengan membeli lewat link ini, Paman ikut mendukung Penggila Koi.</p>{% endif %}
+      </section>{% endif %}
+      {% include sumber-kesehatan.html %}
+      {% include share.html label='Bagikan ke sesama penghobi koi' %}
+    </article>
+  </main>
+{% include kaki-kesehatan.html url='/penyakit-koi/' label='Lihat semua penyakit koi' %}

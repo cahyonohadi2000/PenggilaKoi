@@ -47,3 +47,17 @@ Isi lewat Pages CMS, menu **Koi Dijual**.
 Nomor WhatsApp untuk tombol Tanya diatur di menu **Pengaturan Koi Dijual** (format 62..., tanpa + dan spasi). Jika kosong, tombol mengarah ke Instagram.
 
 File tersimpan di `_koi_dijual/`, foto di `assets/koi-dijual/`, pengaturan di `_data/koi_dijual.yml`.
+
+## Penyakit Koi dan Obat Koi (/penyakit-koi/ dan /obat-koi/)
+
+Menambahkan link affiliate Shopee:
+
+1. Buka menu **Obat Koi (link Shopee)** dan pilih obatnya, misalnya Garam Ikan.
+2. Pada **Produk Shopee (link affiliate)**, klik tambah.
+3. Isi nama produk dan tempel link `https://s.shopee.co.id/...`, lalu simpan.
+
+Tombol Shopee muncul di halaman obat dan di semua halaman penyakit yang memakai obat itu. Selama link kosong, tombol tidak ditampilkan.
+
+Isi penyakit diatur di menu **Penyakit Koi**. Kode gejala ada di `_data/gejala_koi.yml`, dan kode obat adalah slug obat.
+
+Jangan memasang link untuk produk yang mengandung malachite green, nitrofuran, metronidazol, trichlorfon, dichlorvos, atau kloramfenikol (dilarang, Kepmen KP No. 52 Tahun 2014).

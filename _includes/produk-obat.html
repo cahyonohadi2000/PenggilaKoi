@@ -1,0 +1,4 @@
+{% assign ada = false %}{% for p in include.obat.produk %}{% if p.url and p.url != '' %}{% assign ada = true %}{% endif %}{% endfor %}
+{% if ada %}<div class="produk-daftar">{% for p in include.obat.produk %}{% if p.url and p.url != '' %}
+  <a class="produk-link" href="{{ p.url | escape }}" target="_blank" rel="sponsored nofollow noopener">{% if p.foto and p.foto != '' %}<img src="{{ p.foto | relative_url }}" alt="" loading="lazy" width="64" height="64">{% endif %}<span><strong>{{ p.nama }}</strong>{% if p.catatan %}<small>{{ p.catatan }}</small>{% endif %}</span><b>Lihat di Shopee ↗</b></a>{% endif %}{% endfor %}
+</div>{% endif %}

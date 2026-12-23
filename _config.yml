@@ -18,6 +18,12 @@ collections:
   koi_dijual:
     output: true
     permalink: /koi-dijual/:name/
+  penyakit:
+    output: true
+    permalink: /penyakit-koi/:name/
+  obat:
+    output: true
+    permalink: /obat-koi/:name/
 
 defaults:
   - scope:
@@ -40,6 +46,16 @@ defaults:
       type: koi_dijual
     values:
       layout: koi_dijual
+  - scope:
+      path: ""
+      type: penyakit
+    values:
+      layout: penyakit
+  - scope:
+      path: ""
+      type: obat
+    values:
+      layout: obat
 
 exclude:
   - README.md

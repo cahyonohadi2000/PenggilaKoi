@@ -1,0 +1,38 @@
+{% include kepala-kesehatan.html %}
+  <main>
+    <section class="article-hero"><div>
+      <div class="breadcrumb"><a href="/obat-koi/">Obat Koi</a> / {{ page.jenis }}</div>
+      <h1>{{ page.title }}</h1>
+      <p class="latin">{{ page.bahan }}</p>
+      <p>{{ page.summary }}</p>
+    </div></section>
+    <article class="article-shell">
+      {% include kelas-obat.html kelas=page.kelas %}
+      {% include produk-obat.html obat=page %}
+      {% if ada %}<p class="afiliasi">Tombol Shopee adalah link affiliate. Dengan membeli lewat link ini, Paman ikut mendukung Penggila Koi.</p>{% endif %}
+      <div class="article-content">
+        <h2>Kegunaan</h2>
+        <ul>{% for i in page.fungsi %}<li>{{ i }}</li>{% endfor %}</ul>
+        {% if page.dosis.size > 0 %}
+        <h2>Dosis</h2>
+        <div class="dosis" id="dosis" data-kadar="{{ page.kadar_produk | default: 0 }}">
+          <div class="dosis-input"><label>Volume air <span class="input-wrap"><input id="dosis-volume" type="number" min="1" step="any" inputmode="decimal" value="1000"><span>liter</span></span></label>
+          {% if page.kadar_produk > 0 %}<label>Bahan aktif di label <span class="input-wrap"><input id="dosis-kadar" type="number" min="0.1" max="100" step="any" inputmode="decimal" value="{{ page.kadar_produk }}"><span>%</span></span></label>{% endif %}</div>
+          {% for i in page.dosis %}<div class="dosis-baris"><div><strong>{{ i.untuk }}</strong><span>{{ i.kadar }}</span><span>{{ i.lama }}</span></div>{% if i.max > 0 %}<b class="dosis-hasil" data-min="{{ i.min }}" data-max="{{ i.max }}" data-satuan="{{ i.satuan }}">{{ i.min }}{% if i.min != i.max %}–{{ i.max }}{% endif %} {{ i.satuan }} per 1.000 liter</b>{% endif %}</div>{% endfor %}
+        </div>
+        <p>Belum tahu volume airnya? Pakai <a href="/#dosis-treatment">kalkulator bak karantina</a>.</p>
+        {% endif %}
+        <h2>Cara pakai</h2>
+        <ul>{% for i in page.cara %}<li>{{ i }}</li>{% endfor %}</ul>
+        <h2>Perhatian</h2>
+        <ul class="awas">{% for i in page.perhatian %}<li>{{ i }}</li>{% endfor %}</ul>
+        {{ content }}
+      </div>
+      {% assign urut = site.penyakit | sort: 'order' %}
+      <section class="obat-terkait"><h2>Dipakai untuk</h2><div class="tautan-penyakit">{% for p in urut %}{% if p.published != false and p.obat contains page.slug %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% endif %}{% endfor %}</div></section>
+      {% include sumber-kesehatan.html %}
+      {% include share.html label='Bagikan ke sesama penghobi koi' %}
+    </article>
+  </main>
+  {% if page.dosis.size > 0 %}<script src="{{ '/obat-koi/dosis.js?v=20261223-1' | relative_url }}"></script>{% endif %}
+{% include kaki-kesehatan.html url='/obat-koi/' label='Lihat semua obat koi' %}

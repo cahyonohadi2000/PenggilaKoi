@@ -1,0 +1,42 @@
+---
+title: "Penyakit Koi"
+judul_tab: "Penyakit Koi: Cari dari Gejala, Penyebab, dan Obatnya"
+seo_description: "Cari penyakit koi dari gejala yang terlihat. Lengkap dengan penyebab, langkah penanganan, dosis obat, dan pencegahannya."
+cover: /assets/varieties/kohaku.webp
+---
+{% assign daftar = site.penyakit | where_exp: 'p', 'p.published != false' | sort: 'order' %}
+{% include kepala-kesehatan.html %}
+  <main>
+    <section class="article-hero cari-hero"><div class="cari-grid">
+      <div class="cari-foto"><img src="/assets/varieties/kohaku.webp" alt="Koi Kohaku tampak atas" width="500" height="693">
+        {% assign titik = 'badan|50|47,sirip|29|71,insang|38|79,mata|60|84.5,mulut|50|93' | split: ',' %}{% for t in titik %}{% assign k = t | split: '|' %}<button type="button" class="titik" data-bagian="{{ k[0] }}" style="left:{{ k[1] }}%;top:{{ k[2] }}%"><i></i>{{ k[0] | capitalize }}</button>{% endfor %}
+      </div>
+      <div class="cari-isi">
+        <h1>Koi Paman sakit apa?</h1>
+        <p>Pilih bagian yang terlihat tidak normal, lalu tandai gejalanya. Boleh lebih dari satu.</p>
+        <div id="cari" hidden>
+          <div class="bagian-tab" role="group" aria-label="Bagian koi">{% for b in site.data.gejala_koi.bagian %}<button type="button" data-bagian="{{ b.nama | slugify }}" aria-pressed="false">{{ b.nama }}</button>{% endfor %}</div>
+          {% for b in site.data.gejala_koi.bagian %}<div class="gejala-set" data-bagian="{{ b.nama | slugify }}" role="group" aria-label="Gejala {{ b.nama }}" hidden>{% for g in b.gejala %}<button type="button" class="gejala" data-gejala="{{ g.id }}" aria-pressed="false">{{ g.label }}</button>{% endfor %}</div>{% endfor %}
+          <p class="cari-status" role="status"><span id="cari-status"></span> <a href="#hasil" id="cari-lihat" hidden>Lihat hasil</a> <button type="button" id="cari-hapus" hidden>Hapus pilihan</button></p>
+        </div>
+      </div>
+    </div></section>
+    <section class="sehat-wrap">
+      <a class="air-dulu" href="/penyakit-koi/keracunan-air/"><strong>Banyak koi bergejala bersamaan?</strong><span>Ukur air dulu. Keracunan amonia, nitrit, atau klorin sering dikira penyakit.</span></a>
+      <h2 id="hasil">Daftar penyakit</h2>
+      <div class="sehat-alat" id="alat" hidden>
+        <label class="search-box" aria-label="Cari penyakit"><span>⌕</span><input id="penyakit-cari" type="search" placeholder="Cari nama penyakit" autocomplete="off"></label>
+        <div class="variety-filters" role="group" aria-label="Kelompok penyakit"><button class="variety-filter active" type="button" data-grup="" aria-pressed="true">Semua</button>{% assign grup = daftar | map: 'group' | uniq %}{% for g in grup %}<button class="variety-filter" type="button" data-grup="{{ g | escape }}" aria-pressed="false">{{ g }}</button>{% endfor %}</div>
+      </div>
+      <div class="penyakit-grid" id="penyakit">{% for p in daftar %}
+        <a class="penyakit-kartu" href="{{ p.url | relative_url }}" data-grup="{{ p.group | escape }}" data-gejala="{{ p.gejala | join: ' ' }}" data-cari="{{ p.title | append: ' ' | append: p.latin | downcase | escape }}">
+          <span class="kartu-atas"><em>{{ p.group }}</em><b class="tanda tanda-{{ p.tingkat | slugify }}">{{ p.tingkat }}</b></span>
+          <strong>{{ p.title }}</strong><small>{{ p.summary }}</small><span class="cocok" hidden></span></a>{% endfor %}
+      </div>
+      <div class="sale-empty" id="kosong" hidden><strong>Tidak ada yang cocok.</strong><span>Kurangi pilihan gejala atau pilih kelompok Semua.</span></div>
+      <a class="ke-obat" href="/obat-koi/"><strong>Obat dan perlengkapan koi</strong><span>Dosis per volume air, cara pakai, dan bahan yang dilarang →</span></a>
+      <div class="affiliate-disclosure"><strong>Hasil pencarian bukan diagnosis</strong><p>Satu gejala bisa punya beberapa penyebab. Untuk memastikan parasit diperlukan mikroskop, dan untuk virus diperlukan uji PCR. Jika koi terus memburuk, hubungi dokter hewan ikan atau dinas perikanan setempat.</p></div>
+    </section>
+  </main>
+  <script src="{{ '/penyakit-koi/cari.js?v=20261223-1' | relative_url }}"></script>
+{% include kaki-kesehatan.html url='/obat-koi/' label='Lihat obat koi' %}

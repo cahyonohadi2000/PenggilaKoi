@@ -1,0 +1,23 @@
+---
+title: "Obat Koi"
+judul_tab: "Obat Koi: Fungsi, Dosis per Volume Air, dan Aturannya"
+seo_description: "Daftar obat dan perlengkapan koi dengan fungsi, dosis per volume air, peringatan, serta bahan yang dilarang di Indonesia."
+---
+{% assign daftar = site.obat | where_exp: 'o', 'o.published != false' | sort: 'order' %}
+{% include kepala-kesehatan.html %}
+  <main>
+    <section class="article-hero"><div><h1>Obat dan perlengkapan koi</h1><p>Kenali fungsi dan batas amannya sebelum menuang apa pun ke kolam. Belum tahu penyakitnya? <a href="/penyakit-koi/">Cari dari gejala dulu</a>.</p></div></section>
+    <section class="sehat-wrap">
+      {% assign jenis = 'Obat,Perlengkapan' | split: ',' %}{% for j in jenis %}
+      <h2>{{ j }}</h2>
+      <div class="penyakit-grid">{% for o in daftar %}{% if o.jenis == j %}
+        <a class="penyakit-kartu" href="{{ o.url | relative_url }}"><strong>{{ o.title }}</strong><span class="bahan">{{ o.bahan }}</span><small>{{ o.summary }}</small>{% include kelas-obat.html kelas=o.kelas %}</a>{% endif %}{% endfor %}
+      </div>{% endfor %}
+      <section class="dilarang"><h2>Bahan yang dilarang di Indonesia</h2>
+        <p>Keputusan Menteri Kelautan dan Perikanan No. 52 Tahun 2014 memasukkan bahan berikut ke daftar obat keras yang dilarang. Periksa komposisi sebelum membeli, termasuk pada produk impor.</p>
+        <ul><li><strong>Malachite green</strong><span>Sering ada di obat jamur dan white spot.</span></li><li><strong>Golongan nitrofuran</strong><span>Misalnya furazolidon dan nifurpirinol.</span></li><li><strong>Metronidazol</strong><span>Antiprotozoa golongan nitroimidazol.</span></li><li><strong>Trichlorfon dan dichlorvos</strong><span>Insektisida untuk kutu dan cacing jangkar.</span></li><li><strong>Kloramfenikol</strong><span>Antibiotik.</span></li></ul>
+        <p><a href="https://peraturan.bpk.go.id/Download/152516/Kepmen%20KKP%20Nomor%2052%20Tahun%202014.pdf" target="_blank" rel="noopener">Baca keputusannya</a>. Ada kemungkinan aturan ini diperbarui, jadi cek juga daftar obat ikan terdaftar di situs KKP.</p>
+      </section>
+    </section>
+  </main>
+{% include kaki-kesehatan.html url='/penyakit-koi/' label='Cari penyakit dari gejala' %}

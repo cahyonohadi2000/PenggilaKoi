@@ -1,0 +1,101 @@
+/* Penyakit Koi dan Obat Koi. Memakai warna dari styles.css. */
+.sehat-site [hidden] { display: none !important; }
+.sehat-site main a:focus-visible, .sehat-site main button:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+.sehat-site .article-hero { padding-block: 56px; }
+.sehat-site .article-hero .latin { margin: 10px 0 0; color: var(--cyan); font-size: 17px; }
+.sehat-site .article-hero p a { text-decoration: underline; text-underline-offset: 3px; }
+.article-hero > .cari-grid { max-width: 1116px; display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 52px; align-items: center; }
+.cari-foto { position: relative; border-radius: 24px; overflow: hidden; background: #0a72c4; }
+.cari-foto img { display: block; width: 100%; height: auto; }
+.titik { position: absolute; display: flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px 4px 7px; transform: translate(-14px, -50%); border: 0; border-radius: 99px; color: var(--navy); background: rgba(255,255,255,.94); font-size: 13px; font-weight: 700; cursor: pointer; }
+.titik i { width: 13px; height: 13px; border: 3px solid var(--blue); border-radius: 50%; }
+.titik.active { color: white; background: var(--navy); }
+.titik.active i { border-color: var(--cyan); }
+.titik[data-bagian="sirip"], .titik[data-bagian="insang"] { transform: translate(calc(-100% + 14px), -50%); flex-direction: row-reverse; padding: 4px 7px 4px 12px; }
+.cari-isi h1 { font-size: clamp(34px, 4.4vw, 54px); }
+.cari-isi > p { margin: 16px 0 24px; color: #c3dbe4; font-size: 17px; line-height: 1.6; }
+.bagian-tab { display: flex; flex-wrap: wrap; gap: 4px 20px; border-bottom: 1px solid rgba(255,255,255,.22); }
+.bagian-tab button { min-height: 44px; padding: 0; border: 0; border-bottom: 3px solid transparent; color: #c3dbe4; background: none; font-weight: 700; cursor: pointer; }
+.bagian-tab .active { color: white; border-color: var(--cyan); }
+.gejala-set { display: flex; flex-wrap: wrap; gap: 9px; align-content: flex-start; min-height: 158px; margin-top: 18px; }
+.gejala { min-height: 44px; padding: 8px 15px; border: 1px solid rgba(255,255,255,.35); border-radius: 12px; color: white; background: rgba(255,255,255,.07); font-size: 14px; font-weight: 600; text-align: left; cursor: pointer; }
+.gejala:hover { background: rgba(255,255,255,.16); }
+.gejala.active { border-color: var(--cyan); color: var(--navy); background: var(--cyan); }
+.article-hero .cari-status { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; min-height: 44px; max-width: none; margin: 16px 0 0; font-size: 15px; }
+.cari-status a, .cari-status button { padding: 0; border: 0; color: var(--cyan); background: none; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.sehat-wrap { max-width: 1116px; margin: auto; padding: 44px 24px 90px; }
+.sehat-wrap > h2 { margin: 44px 0 18px; font-size: clamp(26px, 3vw, 36px); scroll-margin-top: 96px; }
+.sehat-wrap > h2:first-child { margin-top: 0; }
+.sehat-alat { margin-bottom: 22px; }
+.air-dulu, .ke-obat { display: grid; gap: 4px; padding: 18px 22px; border-radius: 14px; font-size: 15px; }
+.air-dulu { color: #694c1c; background: #fff1d6; }
+.ke-obat { margin-top: 26px; color: white; background: var(--blue); }
+.air-dulu strong, .ke-obat strong { font: 800 17px Manrope, sans-serif; }
+.penyakit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; }
+.penyakit-kartu { display: flex; flex-direction: column; align-items: flex-start; padding: 19px 20px; border: 1px solid var(--line); border-radius: 16px; background: white; }
+.penyakit-kartu:hover, .paling-cocok { border-color: var(--blue); }
+.paling-cocok { box-shadow: 0 0 0 2px var(--blue); }
+.penyakit-kartu > strong { font: 800 18px/1.3 Manrope, sans-serif; }
+.penyakit-kartu small { margin-top: 7px; color: #435564; font-size: 14px; line-height: 1.55; }
+.penyakit-kartu .bahan { margin-top: 3px; color: var(--blue); font-size: 13px; font-weight: 600; }
+.penyakit-kartu .kelas { margin-top: 12px; }
+.kartu-atas { display: flex; justify-content: space-between; gap: 10px; width: 100%; margin-bottom: 9px; font-size: 13px; }
+.kartu-atas em { color: var(--muted); font-style: normal; }
+.cocok { margin-top: auto; padding-top: 12px; color: var(--blue); font-size: 13px; font-weight: 700; }
+.tanda-darurat { color: #b3261e; }.tanda-segera { color: #8a5300; }.tanda-pantau { color: #3d6475; }
+.tingkat { margin: 0 0 20px; padding: 15px 20px; border-radius: 14px; font-size: 15px; line-height: 1.5; }
+.tingkat strong { margin-right: 6px; font-family: Manrope; }
+.tingkat-darurat { color: #7d1610; background: #fde4e1; }.tingkat-segera { color: #694c1c; background: #fff1d6; }.tingkat-pantau { color: #24495a; background: #e3f0f5; }
+.sehat-site .article-shell { padding-top: 40px; }
+.sehat-site .article-content p a, .sumber a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.sehat-site .article-content li, .sehat-site .article-content p { font-size: 16px; }
+.langkah li::marker { color: var(--blue); font-weight: 800; }
+.kelas { display: inline-block; padding: 5px 11px; border-radius: 8px; font-size: 13px; font-weight: 700; }
+.kelas-keras { color: #7d1610; background: #fde4e1; }.kelas-terbatas { color: #694c1c; background: #fff1d6; }
+.obat-terkait { margin-top: 38px; }
+.obat-terkait h2, .sumber h2, .dilarang h2 { font-size: 27px; }
+.obat-terkait > p { color: var(--muted); font-size: 15px; }
+.obat-baris { margin-top: 12px; padding: 19px 21px; border: 1px solid var(--line); border-radius: 16px; background: white; }
+.obat-baris h3 { margin: 0 0 6px; font: 800 18px Manrope, sans-serif; }
+.obat-baris p { margin: 8px 0; color: #435564; font-size: 15px; line-height: 1.55; }
+.lihat { color: var(--blue); font-size: 14px; font-weight: 700; }
+.produk-daftar { display: grid; gap: 9px; margin: 14px 0; }
+.produk-link { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; padding: 13px 16px; border-radius: 12px; background: #fff0eb; }
+.produk-link img { border-radius: 9px; object-fit: cover; }
+.produk-link span { flex: 1 1 180px; }
+.produk-link strong, .produk-link small { display: block; }
+.produk-link small { margin-top: 2px; color: #6b4a40; font-size: 13px; }
+.produk-link b { padding: 11px 16px; border-radius: 10px; color: white; background: #c93a1b; font-size: 14px; }
+.produk-link:hover b { background: #a92e14; }
+.sehat-site .afiliasi { margin: 10px 0 18px; color: var(--muted); font-size: 13px; }
+.tautan-penyakit { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+.tautan-penyakit a { padding: 11px 15px; border: 1px solid var(--line); border-radius: 12px; background: white; font-size: 14px; font-weight: 600; }
+.tautan-penyakit a:hover { border-color: var(--blue); }
+.dosis { padding: 20px; border-radius: 16px; background: var(--ice); }
+.dosis-input { display: flex; flex-wrap: wrap; gap: 14px; }
+.dosis-input label { flex: 1 1 190px; font-size: 14px; font-weight: 700; }
+.dosis-input .input-wrap { background: white; }
+.dosis-input input { font-size: 16px; }
+.dosis-baris { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; align-items: center; padding: 16px 0; border-top: 1px solid var(--line); }
+.dosis-input + .dosis-baris { margin-top: 18px; }
+.dosis-baris:last-child { padding-bottom: 0; }
+.dosis-baris div { flex: 1 1 240px; }
+.dosis-baris strong, .dosis-baris span { display: block; font-size: 15px; line-height: 1.5; }
+.dosis-baris div span { color: #475c6b; font-size: 14px; }
+.dosis-hasil { color: var(--blue); font: 800 23px Manrope, sans-serif; }
+.awas li::marker { color: #b3261e; }
+.sumber { margin: 38px 0 24px; }
+.sumber ul { padding-left: 20px; }
+.sumber li, .sumber p { color: var(--muted); font-size: 14px; line-height: 1.75; }
+.dilarang { margin-top: 48px; padding: 28px clamp(20px, 4vw, 38px); border-radius: 20px; color: white; background: #7d1610; }
+.dilarang p { max-width: 760px; font-size: 15px; line-height: 1.65; }
+.dilarang a { text-decoration: underline; text-underline-offset: 3px; }
+.dilarang ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 0 28px; margin: 18px 0; padding: 0; list-style: none; }
+.dilarang li { padding: 12px 0; border-top: 1px solid rgba(255,255,255,.28); }
+.dilarang li span { display: block; margin-top: 2px; color: #ffd9d4; font-size: 14px; }
+@media (max-width: 860px) {
+  .article-hero > .cari-grid { grid-template-columns: 1fr; gap: 26px; }
+  .cari-isi { order: -1; }
+  .cari-foto { display: none; }
+  .gejala-set { min-height: 0; }
+}
