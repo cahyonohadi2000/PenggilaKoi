@@ -61,7 +61,7 @@ Ini ciri yang biasanya dicari:
 
 - **Berpusat di pangkal.** Hitam keluar dari pangkal sirip, membentuk setengah lingkaran, segitiga, atau kipas yang rapi.
 - **Tidak memenuhi sirip.** Bagian luar sirip tetap putih bersih, sehingga hitamnya tampak kontras.
-- **Seimbang kiri dan kanan.** Ukuran dan bentuknya serupa. Tidak harus sama persis, tetapi tidak timpang.
+- **Seimbang kiri dan kanan.** Keseimbangan didukung oleh motoguro yang muncul di kedua sirip dada, kanan dan kiri, bukan hanya di satu sisi. Ukuran dan bentuknya juga sebaiknya serupa. Tidak harus sama persis, tetapi tidak timpang.
 - **Pekat dan solid.** Hitamnya dalam dan rata pada ikan dewasa, bukan abu-abu atau berlubang-lubang.
 - **Serasi dengan badan.** Showa bersumi kuat cocok dengan motoguro yang tegas. Pada Kindai Showa, motoguro yang lebih kecil bisa tetap serasi.
 
