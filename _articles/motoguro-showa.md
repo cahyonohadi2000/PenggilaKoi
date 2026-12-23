@@ -7,14 +7,14 @@ intro: Luasnya hanya sebagian kecil dari tubuh, tetapi hampir selalu ikut diliha
 cover: /assets/articles/motoguro-showa.webp
 author: Penggila Koi
 date: 2026-12-23
-reading_time: 5 menit membaca
+reading_time: 4 menit membaca
 featured: false
 published: true
 seo_description: Mengenal motoguro pada koi Showa, mulai dari alasan motoguro penting, apakah motoguro bisa berkembang dari tosai, hingga ciri motoguro yang bagus.
-cta_title: Kenali Showa lebih lengkap
-cta_text: Pelajari sejarah, menware, cara menilai, dan tips memilih Showa di panduan varietas.
-cta_label: Baca panduan Showa
-cta_url: /varietas/showa-sanshoku/
+cta_title: Pelajari Showa di ebook Gila Koi
+cta_text: Bab Varietas & Karakteristik di ebook Gila Koi membahas Gosanke bersama varietas penting lainnya.
+cta_label: Lihat ebook Gila Koi
+cta_url: /ebook-gila-koi/
 ---
 
 ## Apa itu motoguro?
@@ -68,16 +68,3 @@ Ini ciri yang biasanya dicari:
 Sebaliknya, yang umumnya kurang disukai adalah hitam yang menutup hampir seluruh sirip pada ikan dewasa, hitam yang hanya berupa coretan tipis, atau motoguro yang besar di satu sisi tetapi kosong di sisi lain.
 
 Bagaimana dengan sirip yang putih polos? Pendapat penghobi berbeda. Ada yang masih menerimanya, ada yang menganggapnya kekurangan. Yang jelas, tanpa motoguro seekor Showa tetap Showa, hanya saja salah satu ciri khasnya tidak tampil.
-
-## Jangan membeli hanya karena motoguro
-
-Motoguro adalah penyempurna, bukan penentu tunggal. Saat memilih Showa, urutkan perhatian Paman seperti ini:
-
-1. **Bentuk badan** dan kesehatan ikan, termasuk sirip yang utuh serta seimbang.
-2. **Kualitas warna:** hi, sumi, dan shiroji.
-3. **Pola keseluruhan,** termasuk sumi di kepala dan badan.
-4. **Motoguro** sebagai nilai tambah.
-
-Showa berbadan bagus dengan motoguro yang kurang simetris tetap lebih menarik daripada Showa bermotoguro sempurna tetapi badannya lemah. Namun, jika ada dua Showa yang sama kuatnya, motoguro yang rapi bisa menjadi pembeda.
-
-Untuk Showa muda, coba foto kedua sirip dadanya dari atas setiap beberapa bulan. Dari situ Paman bisa melihat sendiri ke mana motoguronya berkembang, dan itulah salah satu keasyikan membesarkan Showa.
