@@ -28,4 +28,4 @@ Dimilin dengan bahan aktif **diflubenzuron** bekerja dengan mengganggu proses pe
 
 **Dosis tidak bisa ditentukan hanya dari nama “Dimilin”.** Formulasi dan konsentrasi produk dapat berbeda. Jika dosis atau penggunaan untuk ikan/kolam tidak tercantum jelas pada label, jangan menebak atau memakai acuan di atas; minta arahan ahli kesehatan ikan.
 
-[Lihat produk Dimilin di Shopee](https://s.shopee.co.id/AKb3UuWGiY)
+<div class="article-cta"><h3>Butuh Dimilin untuk kutu Argulus?</h3><p>Sebelum membeli, cek kandungan dan petunjuk pakai di label produknya, lalu hitung dosis sesuai volume air kolam Paman.</p><a class="primary-button" href="https://s.shopee.co.id/4LLvr0HxdE" target="_blank" rel="sponsored nofollow noopener">Lihat Dimilin di Shopee</a><p><small>Dengan membeli produk melalui link affiliate ini, Paman turut membantu Om Penggila Koi untuk terus menghadirkan artikel-artikel edukasi bagi penghobi koi.</small></p></div>
