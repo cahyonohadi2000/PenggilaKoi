@@ -67,7 +67,7 @@ Autofeeder menjalankan tiga hal yang sulit dilakukan manual:
 
 Majalah *Monthly Nishikigoi* menulis bahwa breeder dan dealer sudah lama memakai autofeeder. Alat ini bahkan dianggap penting untuk mengejar gelar tertinggi di All Japan Koi Show.
 
-<div class="article-cta"><h3>Mencari autofeeder untuk kolam koi?</h3><img src="/assets/articles/autofeeder-sunsun.webp" alt="Autofeeder SunSun dengan sebaran pakan 120 derajat" width="597" height="761" loading="lazy" style="max-width:360px;margin:16px auto 18px"><p>Cek autofeeder SunSun kualitas terbaik di Shopee, lalu sesuaikan kapasitas dan pengaturan jadwalnya dengan kebutuhan kolam Paman.</p><a class="primary-button" href="https://s.shopee.co.id/2LarVRhBsK" target="_blank" rel="sponsored nofollow noopener">Cek Autofeeder SunSun di Shopee</a><p><small>Dengan membeli produk melalui link affiliate ini, Paman turut membantu Om Penggila Koi untuk terus menghadirkan artikel-artikel edukasi bagi penghobi koi.</small></p></div>
+<div class="article-cta"><h3>Mencari autofeeder untuk kolam koi?</h3><img src="/assets/articles/autofeeder-sunsun.webp" alt="Autofeeder SunSun dengan sebaran pakan 120 derajat" width="597" height="761" loading="lazy" style="max-width:220px;margin:16px auto 18px"><p>Cek autofeeder SunSun kualitas terbaik di Shopee, lalu sesuaikan kapasitas dan pengaturan jadwalnya dengan kebutuhan kolam Paman.</p><a class="primary-button" href="https://s.shopee.co.id/2LarVRhBsK" target="_blank" rel="sponsored nofollow noopener">Cek Autofeeder SunSun di Shopee</a><p><small>Dengan membeli produk melalui link affiliate ini, Paman turut membantu Om Penggila Koi untuk terus menghadirkan artikel-artikel edukasi bagi penghobi koi.</small></p></div>
 
 ## Autofeeder mempercepat, tetapi bukan satu-satunya syarat
 
