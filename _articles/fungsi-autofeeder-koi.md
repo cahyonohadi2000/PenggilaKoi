@@ -7,7 +7,7 @@ intro: Hampir tidak mungkin membesarkan koi sampai jumbo dan bulky tanpa autofee
 cover: /assets/articles/fungsi-autofeeder-koi.webp
 author: Penggila Koi
 date: 2026-12-23
-reading_time: 6 menit membaca
+reading_time: 5 menit membaca
 featured: true
 published: true
 seo_description: Mengapa autofeeder penting untuk membesarkan koi jumbo dan bulky, serta cara membagi pakan koi 6–10 kali sehari dalam porsi kecil.
@@ -67,6 +67,8 @@ Autofeeder menjalankan tiga hal yang sulit dilakukan manual:
 
 Majalah *Monthly Nishikigoi* menulis bahwa breeder dan dealer sudah lama memakai autofeeder. Alat ini bahkan dianggap penting untuk mengejar gelar tertinggi di All Japan Koi Show.
 
+<div class="article-cta"><h3>Mencari autofeeder untuk kolam koi?</h3><p>Cek autofeeder SunSun kualitas terbaik di Shopee, lalu sesuaikan kapasitas dan pengaturan jadwalnya dengan kebutuhan kolam Paman.</p><a class="primary-button" href="https://s.shopee.co.id/2LarVRhBsK" target="_blank" rel="sponsored nofollow noopener">Cek Autofeeder SunSun di Shopee</a><p><small>Dengan membeli produk melalui link affiliate ini, Paman turut membantu Om Penggila Koi untuk terus menghadirkan artikel-artikel edukasi bagi penghobi koi.</small></p></div>
+
 ## Autofeeder mempercepat, tetapi bukan satu-satunya syarat
 
 Pakan yang sering hanya bekerja jika faktor lainnya mendukung:
@@ -88,15 +90,6 @@ Bulky juga berbeda dengan perut buncit. Body yang baik terlihat tebal dari bahu 
 6. **Naikkan frekuensi bertahap** menuju 8 atau 10 kali jika koi dan air tetap baik.
 7. **Ukur panjang dan foto koi setiap bulan** agar hasilnya bisa dinilai, bukan ditebak.
 
-## Risiko yang perlu diantisipasi
-
-- **Pakan macet.** Dalam uji autofeeder rakitan untuk kolam koi di Blitar, satu jadwal gagal pada tiga dari lima hari. Periksa apakah pakan benar-benar keluar.
-- **Pakan tumpah berlebihan.** Jangan mengisi wadah terlalu penuh, terutama saat bepergian.
-- **Pelet lembap.** Lindungi alat dari hujan, dan buang pelet yang menggumpal, berjamur, atau berbau.
-- **Koi kecil kalah bersaing.** Pastikan semua ikan mendapat bagian.
-
-Matikan jadwal sementara jika pompa atau aerator berhenti, amonia atau nitrit terdeteksi, atau koi megap-megap dan tidak mau makan. Saat air sangat panas, kurangi porsi siang dan tambah aerasi. Autofeeder tetap menjatuhkan pakan meskipun kolam sedang bermasalah.
-
 ## Kesimpulan
 
 Koi jumbo dan bulky lahir dari genetik yang baik, air yang stabil, dan pakan yang datang sesering mungkin dalam porsi kecil. Dua faktor pertama tetap wajib, tetapi tanpa frekuensi makan yang cukup, potensinya sulit keluar sepenuhnya.
@@ -111,4 +104,3 @@ Koi jumbo dan bulky lahir dari genetik yang baik, air yang stabil, dan pakan yan
 - Monthly Nishikigoi, [artikel autofeeder JPD](https://monthly-nishikigoi.com/en/jpd%E3%81%8B%E3%82%89%E6%96%B0%E3%81%9F%E3%81%AA%E8%87%AA%E5%8B%95%E7%B5%A6%E9%A4%8C%E6%A9%9F%E3%81%8C%E7%99%BB%E5%A0%B4-%E3%83%97%E3%83%AD%E3%81%8B%E3%82%89%E3%82%A2%E3%83%9E%E3%81%BE%E3%81%A7/).
 - JBL, [Feeding koi automatically](https://jbl.de/en/blog/detail/586/feeding-koi-automatically-an-automatic-feeder-at-the-garden-pond?country=ke).
 - The Witty Fish, [How big do koi get?](https://thewittyfish.com/how-big-do-koi-get/).
-- Andriawan (2018), [Penjadwal Pakan Ikan Koi Otomatis pada Kolam Menggunakan RTC DS3231](https://ejournal.unisbablitar.ac.id/index.php/antivirus/article/download/519/489), Universitas Islam Balitar.
