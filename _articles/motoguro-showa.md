@@ -65,6 +65,25 @@ Ini ciri yang biasanya dicari:
 - **Pekat dan solid.** Hitamnya dalam dan rata pada ikan dewasa, bukan abu-abu atau berlubang-lubang.
 - **Serasi dengan badan.** Showa bersumi kuat cocok dengan motoguro yang tegas. Pada Kindai Showa, motoguro yang lebih kecil bisa tetap serasi.
 
+Perbedaannya mudah terlihat dari bagian depan ikan:
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin:24px 0 12px">
+  <figure style="margin:0">
+    <img src="/assets/articles/motoguro-imbang.webp" alt="Bagian depan Showa dengan motoguro di sirip dada kanan dan kiri" width="900" height="641" style="width:100%;height:auto;margin:0 0 8px">
+    <figcaption><strong>Imbang kanan dan kiri</strong><br>Muncul di kedua sirip, tampilannya kokoh.</figcaption>
+  </figure>
+  <figure style="margin:0">
+    <img src="/assets/articles/motoguro-kanan-saja.webp" alt="Bagian depan Showa dengan motoguro hanya di sirip dada kanan" width="900" height="641" style="width:100%;height:auto;margin:0 0 8px">
+    <figcaption><strong>Kanan saja</strong><br>Sirip kiri kosong, sehingga tampak timpang.</figcaption>
+  </figure>
+  <figure style="margin:0">
+    <img src="/assets/articles/motoguro-tidak-ada.webp" alt="Bagian depan Showa tanpa motoguro di kedua sirip dada" width="900" height="641" style="width:100%;height:auto;margin:0 0 8px">
+    <figcaption><strong>Tidak ada</strong><br>Kedua sirip putih polos.</figcaption>
+  </figure>
+</div>
+
+*Gambar kedua dan ketiga adalah ilustrasi, hasil suntingan dari foto pertama.*
+
 Sebaliknya, yang umumnya kurang disukai adalah hitam yang menutup hampir seluruh sirip pada ikan dewasa, hitam yang hanya berupa coretan tipis, atau motoguro yang besar di satu sisi tetapi kosong di sisi lain.
 
 Bagaimana dengan sirip yang putih polos? Pendapat penghobi berbeda. Ada yang masih menerimanya, ada yang menganggapnya kekurangan. Yang jelas, tanpa motoguro seekor Showa tetap Showa, hanya saja salah satu ciri khasnya tidak tampil.
