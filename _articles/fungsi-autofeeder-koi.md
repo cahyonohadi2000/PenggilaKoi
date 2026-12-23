@@ -21,7 +21,7 @@ cta_url: /#kalkulator-pakan
 
 Di alam, koi tidak mengenal jam makan pagi dan sore. Mereka terus mencari serangga kecil, larva, plankton, alga, dan organisme di dasar perairan. Makanannya datang sedikit demi sedikit, hampir sepanjang waktu.
 
-Tubuhnya memang cocok dengan pola tersebut. Ikan mas, spesies yang sama dengan koi, **tidak memiliki lambung**. Makanan yang sudah digerus langsung masuk ke usus. FAO menggambarkan cara makannya sebagai aliran partikel kecil yang relatif terus-menerus, bukan santapan besar yang datang sesekali.
+Tubuhnya memang cocok dengan pola tersebut. Koi **tidak memiliki lambung**. Makanan yang sudah digerus langsung masuk ke usus. Karena itu, koi lebih cocok menerima makanan sedikit demi sedikit secara terus-menerus, bukan santapan besar yang datang sesekali.
 
 Di kolam, polanya sering terbalik. Koi menerima satu porsi besar di pagi hari, satu porsi besar di sore hari, lalu usus kosong di antaranya. Autofeeder membantu mengembalikan pola makan alaminya.
 
@@ -105,7 +105,7 @@ Koi jumbo dan bulky lahir dari genetik yang baik, air yang stabil, dan pakan yan
 
 ## Referensi
 
-- FAO, [penjelasan pencernaan ikan tanpa lambung](https://www.fao.org/4/X5738E/x5738e02.htm) dan [Common carp: natural food and feeding habits](https://fao.org/fishery/affris/species-profiles/common-carp/natural-food-and-feeding-habits/en).
+- FAO, [penjelasan pencernaan ikan tanpa lambung](https://www.fao.org/4/X5738E/x5738e02.htm).
 - Bahremand dkk. (2019), [penelitian frekuensi pakan 1–6 kali sehari pada benih koi](https://doaj.org/article/ac9a3d224d8e4400943ba8041968a6cf).
 - Kim & Lee (2017), [penelitian kadar lemak dan frekuensi pakan pada benih koi](https://koreascience.kr/article/JAKO201708034064078.page?lang=ko), *Korean Journal of Fisheries and Aquatic Sciences*.
 - Monthly Nishikigoi, [artikel autofeeder JPD](https://monthly-nishikigoi.com/en/jpd%E3%81%8B%E3%82%89%E6%96%B0%E3%81%9F%E3%81%AA%E8%87%AA%E5%8B%95%E7%B5%A6%E9%A4%8C%E6%A9%9F%E3%81%8C%E7%99%BB%E5%A0%B4-%E3%83%97%E3%83%AD%E3%81%8B%E3%82%89%E3%82%A2%E3%83%9E%E3%81%BE%E3%81%A7/).
