@@ -19,6 +19,8 @@ Website menggunakan Pages CMS sebagai panel penyuntingan dan GitHub Pages sebaga
 
 ## Menambahkan koi farm
 
+> Fitur Koi Farm sedang disembunyikan dari website. Profil yang disimpan di sini belum tampil sampai fitur dibuka lagi.
+
 1. Klik **New Koi Farm**.
 2. Isi identitas, wilayah, alamat, ringkasan, dan profil farm.
 3. Masukkan tautan Google Maps, Instagram, WhatsApp admin, dan grup lelang jika tersedia.

@@ -1,5 +1,5 @@
 title: Penggila Koi
-description: Tools, artikel, varietas, dan direktori koi farm untuk penghobi koi Indonesia.
+description: Tools, artikel, dan varietas untuk penghobi koi Indonesia.
 url: https://penggilakoi.my.id
 baseurl: ""
 lang: id
@@ -9,8 +9,10 @@ collections:
   articles:
     output: true
     permalink: /artikel/:name.html
+  # Fitur Koi Farm disembunyikan sementara (23 Des 2026). Untuk membuka lagi: output: true,
+  # hapus "published: false" di koi-farm/index.html, dan kembalikan tautan menunya.
   koi_farms:
-    output: true
+    output: false
     permalink: /koi-farm/:name/
   varieties:
     output: true
