@@ -19,7 +19,8 @@ Web aplikasi sederhana untuk membantu koi keeper melakukan perhitungan teknis de
 - Ciri pembeda, fokus memilih kualitas, dan varietas yang sering tertukar
 - Halaman indeks artikel dengan tautan yang dapat dibagikan
 - Tiga artikel awal tentang kualitas air, pakan, dan karantina
-- Tidak memerlukan login dan tidak mengirim data pengguna ke server
+- Kalkulator dan artikel tidak memerlukan login dan tidak mengirim data pengguna ke server
+- Progres Koi (`/progres-koi/`): catatan pertumbuhan koi per akun, dengan data di Supabase. Lihat `_supabase/PANDUAN.md`
 
 ## Menjalankan secara lokal
 
@@ -39,7 +40,7 @@ Setelah deployment selesai, aplikasi tersedia di:
 
 ## Catatan keamanan
 
-Versi ini tidak memiliki autentikasi, database, atau credential rahasia. Jangan menaruh password, API key, service-role key, maupun token asli di repository. Jika autentikasi ditambahkan nanti, gunakan layanan backend seperti Supabase atau Firebase dan simpan rahasia server di environment variables.
+Progres Koi memakai Supabase dengan kunci publik saja. Data tiap akun dijaga Row Level Security di `_supabase/skema.sql`. Jangan menaruh password, API key, service-role key, maupun token asli di repository.
 
 
 ## Mengelola konten

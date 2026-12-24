@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Progres Koi: Catatan Pertumbuhan Koi | Penggila Koi</title>
+<meta name="description" content="Catat ukuran, foto, dan video koi secara berkala. Lihat grafik pertumbuhan, buat gambar before after, dan simpan laporan JPG. Gratis untuk penghobi koi.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d68bb">
+<link rel="canonical" href="https://penggilakoi.my.id/progres-koi/">
+<meta property="og:title" content="Progres Koi: Catatan Pertumbuhan Koi">
+<meta property="og:description" content="Catat ukuran dan foto koi secara berkala, lalu buat gambar before after. Gratis.">
+<meta property="og:url" content="https://penggilakoi.my.id/progres-koi/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="gaya.css?v=1">
+</head><body>
+<header class="bak"><div class="w atas"><a class="merek" href="/"><img src="/assets/logo-penggila-koi.webp" alt="" width="36" height="36"><span><b>Progres Koi</b><small>Penggila Koi</small></span></a>
+<nav aria-label="Menu aplikasi"><a href="#kolam" id="n-kolam">Kolam</a><a href="#simulasi">Simulasi</a><a href="#tabel" id="n-tabel">Tabel</a><a href="#akun" id="n-akun">Akun</a></nav></div></header>
+<main>
+<section id="v-tamu" hidden><div class="bak"><div class="w tamu"><div><h1>Rekam koi dari kecil sampai jumbo</h1><p>Catat panjang koi, simpan foto dan tautan videonya tiap 1, 2, atau 3 bulan. Foto lama selalu siap dijadikan before after. Gratis.</p>
+<form class="kartu" id="f-masuk" novalidate><div class="seg" id="mode"><button type="button" data-m="daftar" aria-pressed="true">Daftar</button><button type="button" data-m="masuk" aria-pressed="false">Masuk</button></div>
+<button type="button" class="google" id="b-google" hidden>Lanjut dengan Google</button><p class="mute" id="ket-google" hidden>Untuk memakai akun Google, buka halaman ini di Chrome atau Safari.</p>
+<div id="isi-email" style="display:grid;gap:14px"><label>Email<input id="a-email" type="email" autocomplete="email" inputmode="email"></label><label id="l-sandi">Kata sandi <small id="s-sandi">(minimal 8 karakter)</small><input id="a-sandi" type="password" autocomplete="new-password"></label></div>
+<p class="mute" id="ket-sandi" hidden>Catat kata sandi Anda, karena belum bisa dipulihkan lewat email.</p>
+<p class="salah" id="e-masuk" role="alert"></p><p id="ok-masuk" role="status" hidden></p><button class="utama" id="b-masuk">Buat akun gratis</button><button type="button" class="kecil" id="b-lupa" hidden>Lupa kata sandi</button>
+<p class="mute">Penghobi lain tidak bisa melihat data dan foto Anda.</p></form>
+<button class="garis" data-a="contoh" style="margin-top:16px">Lihat contoh tanpa mendaftar</button></div><div id="gambar-tamu"></div></div></div>
+<div class="w langkah"><div><h2>Catat</h2><p>Masukkan jenis, breeder, dan ukuran awal koi, lalu ukur lagi sesuai jadwal.</p></div><div><h2>Bandingkan</h2><p>Lihat grafik pertumbuhan dan perkiraan ukuran sampai 3 tahun ke depan.</p></div><div><h2>Bagikan</h2><p>Simpan gambar before after dan laporan JPG untuk Instagram.</p></div></div></section>
+<section id="v-akun" hidden><div class="bak"><div class="w kepala"><div><h1>Akun</h1><p id="akun-email"></p></div><button class="putih" data-a="keluar">Keluar</button></div></div><div class="w akun">
+<section><h2>Penyimpanan</h2><p id="akun-foto"></p></section>
+<form id="f-sandi" novalidate><h2>Ganti kata sandi</h2><label>Kata sandi baru <small>(minimal 8 karakter)</small><input id="sandi-baru" type="password" autocomplete="new-password"></label><p class="salah" id="e-sandi" role="alert"></p><button id="b-sandi">Simpan kata sandi</button></form>
+<section><h2>Hapus akun</h2><p>Semua data koi, cek berkala, dan foto ikut terhapus dan tidak bisa dikembalikan.</p><button data-a="akun-hapus">Hapus akun saya</button></section></div></section>
+<section id="v-kolam">
+ <div class="bak"><div class="w">
+  <div class="kepala" id="kepala" hidden><div><h1>Koi di kolam saya</h1><p id="ringkas"></p></div><button class="utama" data-a="koi-baru">Tambah koi</button></div>
+  <div class="kosong" id="kosong" hidden><div><h1>Rekam koi dari kecil sampai jumbo</h1><p>Catat panjang koi, simpan foto dan tautan videonya tiap 1, 2, atau 3 bulan. Semua tersusun per ikan, jadi foto lama selalu siap dijadikan before after.</p><div class="baris"><button class="utama" data-a="koi-baru">Tambah koi pertama</button><button class="garis" data-a="contoh">Lihat contoh</button></div></div><div id="gambar"></div></div>
+  <div class="kepala" id="muat"><p>Membuka data kolam…</p></div>
+ </div></div>
+ <div class="w"><div class="info" id="info-contoh" hidden><span>Ini data contoh, tidak disimpan.</span><button data-a="contoh">Tutup contoh</button></div>
+ <div id="daftar" hidden><div class="alat"><input id="cari" type="search" placeholder="Cari jenis, nama, atau breeder" aria-label="Cari koi"><div class="seg" id="saring"><button data-s="semua" aria-pressed="true">Semua</button><button data-s="due" aria-pressed="false">Perlu dicek</button></div></div><div class="grid" id="grid"></div></div></div>
+</section>
+<section id="v-koi" hidden></section>
+<section id="v-tabel" hidden><div class="bak"><div class="w kepala"><div><h1>Tabel ukuran</h1><p>Panjang dalam cm, dikelompokkan per bulan sejak ukuran awal.</p></div><button class="putih" data-a="csv">Simpan ke Excel (CSV)</button></div></div><div class="w"><div class="scroll" id="tabel"></div><p class="mute" id="kuota" style="padding-bottom:40px"></p></div></section>
+<section id="v-simulasi" hidden><div class="bak"><div class="w"><div class="kepala"><div><h1>Simulasi pertumbuhan</h1><p>Perkiraan panjang koi 6 bulan sampai 3 tahun ke depan.</p></div></div>
+<div class="atur"><label>Koi<select id="s-koi2"></select></label><label>Ukuran sekarang (cm)<input id="s-cm" type="text" inputmode="decimal" value="20"></label><label>Target ukuran (cm)<input id="s-target" type="text" inputmode="decimal" value="50"></label></div></div></div>
+<div class="w"><div class="sim"><section><div class="baris"><div class="seg" id="s-dur"><button data-d="6">6 bulan</button><button data-d="12">1 tahun</button><button data-d="24">2 tahun</button><button data-d="36">3 tahun</button></div><div class="seg" id="s-sk"></div></div>
+<div class="grafik" id="s-graf" style="margin-top:16px"><svg role="img" aria-label="Grafik simulasi pertumbuhan"></svg></div>
+<div class="baris" style="margin-top:10px;flex-wrap:nowrap"><button class="utama" id="s-main">Putar</button><input id="s-bulan" type="range" min="0" max="24" value="24" aria-label="Bulan ke depan"></div></section>
+<section><p class="hasil" id="s-hasil" aria-live="off"></p><p class="mute" id="s-ket" style="margin:8px 0 14px"></p><svg id="sg" viewBox="0 0 900 1125" role="img" aria-label="Gambar koi sesuai ukuran simulasi"></svg></section></div>
+<h2>Perkiraan ukuran</h2><div class="scroll" id="s-tabel"></div>
+<p class="mute" style="padding-bottom:48px;max-width:75ch">Ini perkiraan, bukan janji hasil. Rumusnya kurva von Bertalanffy: koi tumbuh cepat saat kecil, lalu melambat mendekati ukuran maksimumnya. Standar mengikuti <a href="https://www.aquariumnexus.com/?p=2966">tabel ukuran per umur Aquarium Nexus</a> (maksimum sekitar 71 cm). Cepat mendekati batas atas <a href="https://www.kodamakoifarm.com/how-to-grow-big-koi/">panduan Kodama Koi Farm</a> (90 cm). Lambat mendekati <a href="https://digital.library.adelaide.edu.au/dspace/bitstream/2440/19083/2/02whole.pdf">data ikan mas liar</a> (60 cm). Genetik, jenis kelamin, pakan, suhu, dan kepadatan kolam bisa mengubah hasilnya.</p></div></section>
+</main>
+
+<dialog id="d-koi"><form id="f-koi" novalidate><h2 id="jd-koi">Tambah koi</h2><div class="kol">
+<label>No<input id="k-no" type="number" min="1" inputmode="numeric"></label>
+<label>Nama <small>(boleh kosong)</small><input id="k-nama" maxlength="60"></label>
+<label class="lebar">Jenis koi<input id="k-jenis" list="jenis" maxlength="60" placeholder="Misalnya Kohaku"></label>
+<label class="lebar">Asal breeder<input id="k-breeder" maxlength="80" placeholder="Nama farm atau breeder"></label>
+<label>Jenis kelamin<select id="k-kelamin"><option>Belum diketahui</option><option>Male</option><option>Female</option></select></label>
+<label>Asal koi<select id="k-asal"><option>Lokal</option><option>Import</option></select></label>
+<label>Tanggal awal<input id="k-tgl" type="date"></label>
+<label>Ukuran awal (cm)<input id="k-cm" type="text" inputmode="decimal" placeholder="25"></label>
+<label class="lebar">Jadwal cek<select id="k-interval"><option value="1">Setiap 1 bulan</option><option value="2">Setiap 2 bulan</option><option value="3">Setiap 3 bulan</option></select></label>
+</div><div id="m-koi"></div><p class="salah" id="e-koi" role="alert"></p><div class="baris"><button class="utama" id="s-koi">Simpan koi</button><button type="button" data-a="batal">Batal</button></div></form></dialog>
+<datalist id="jenis"></datalist>
+
+<dialog id="d-cek"><form id="f-cek" novalidate><h2 id="jd-cek">Catat cek berkala</h2><p class="mute" id="c-info"></p><div class="kol">
+<label>Tanggal cek<input id="c-tgl" type="date"></label>
+<label>Panjang (cm)<input id="c-cm" type="text" inputmode="decimal"></label>
+<label class="lebar">Catatan kondisi <small>(boleh kosong)</small><textarea id="c-catatan" rows="2" maxlength="1000" placeholder="Warna, pola, kesehatan, pakan"></textarea></label>
+</div><div id="m-cek"></div><p class="salah" id="e-cek" role="alert"></p><div class="baris"><button class="utama" id="s-cek">Simpan cek</button><button type="button" data-a="batal">Batal</button></div></form></dialog>
+
+<dialog id="d-hapus"><div class="isi"><h2>Hapus data ini?</h2><p id="h-teks"></p><div class="baris"><button class="utama" id="h-ya">Ya, hapus</button><button data-a="tutup">Batal</button></div></div></dialog>
+<dialog id="d-lap"><div class="isi"><h2>Laporan koi</h2><div id="lap-isi"><canvas id="lap-kanvas" role="img" aria-label="Pratinjau laporan koi"></canvas><div><label>Review singkat <small>(boleh diubah sebelum disimpan)</small><textarea id="lap-review" rows="11" maxlength="900"></textarea></label><button class="kecil" id="lap-ulang">Kembalikan review otomatis</button><p class="mute" id="lap-ket" role="status"></p><div class="baris" style="margin-top:14px"><button class="utama" id="lap-simpan">Simpan JPG</button><button data-a="tutup">Tutup</button></div></div></div></div></dialog>
+<dialog id="lihat"><div class="isi"><div id="l-isi"></div><div class="baris"><span id="l-teks" style="margin-right:auto"></span><button id="l-simpan">Simpan file</button><button class="utama" data-a="tutup">Tutup</button></div></div></dialog>
+<div id="toast" role="status" popover="manual" hidden></div>
+
+<script src="konfig.js?v=1"></script>
+<script src="supabase-2.121.0.js"></script>
+<script src="data.js?v=1"></script>
+<script src="app.js?v=1"></script>
+<script src="/assets/analytics.js"></script>
+</body></html>
