@@ -11,7 +11,7 @@ title: Artikel Koi
   <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/styles.css?v=20261224-1' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/styles.css?v=20261224-2' | relative_url }}">
 </head>
 <body class="article-site">
   <header class="topbar">
@@ -26,7 +26,7 @@ title: Artikel Koi
       <div class="section-heading"><div><p class="eyebrow">ARTIKEL TERBARU</p><h2>Mulai belajar</h2></div><span class="status-pill">{{ published_articles.size }} artikel</span></div>
       <div class="article-card-grid">
         {% for article in published_articles %}
-        <a class="article-card{% if forloop.first %} featured{% endif %}" href="{{ article.url | relative_url }}">{% if article.cover %}<img class="article-card-cover" src="{{ article.cover | relative_url }}" alt="" loading="lazy">{% endif %}<span class="article-category">{{ article.category | upcase }}</span><h3>{{ article.title }}</h3><p>{{ article.summary }}</p><span class="read-more">Baca artikel →</span></a>
+        <a class="article-card{% if forloop.first %} featured{% endif %}" href="{{ article.url | relative_url }}">{% if article.cover %}<img class="article-card-cover" src="{{ article.cover | relative_url }}" alt="" loading="lazy">{% endif %}<span class="article-category">{{ article.category | upcase }}</span>{% if article.member %}<span class="member-label">KHUSUS MEMBER</span>{% endif %}<h3>{{ article.title }}</h3><p>{{ article.summary }}</p><span class="read-more">Baca artikel →</span></a>
         {% endfor %}
       </div>
     </section>

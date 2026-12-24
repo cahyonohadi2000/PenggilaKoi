@@ -102,6 +102,15 @@ content:
         label: Tampilkan di website
         type: boolean
         default: false
+      - name: member
+        label: Khusus member (wajib login)
+        type: boolean
+        default: false
+        description: Isi artikel khusus member disimpan di Supabase. Jangan menulis isinya di sini, karena file ini bisa dibaca publik di GitHub.
+      - name: member_points
+        label: Poin yang dibahas (khusus member)
+        type: string
+        list: true
       - name: seo_description
         label: Deskripsi Google (SEO)
         type: text

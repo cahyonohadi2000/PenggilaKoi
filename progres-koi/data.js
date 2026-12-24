@@ -66,6 +66,11 @@ window.DataKoi = (() => {
     },
   };
 
+  // ---------- artikel khusus member ----------
+  // null berarti artikelnya belum terbit
+  const artikelMember = async (slug) =>
+    periksa(await sb.from('artikel_member').select('isi').eq('slug', slug).maybeSingle())?.isi || null;
+
   // ---------- data ----------
   const keBaris = (n, d) => n === 'koi'
     ? { no: d.no, nama: d.nama, jenis: d.jenis, breeder: d.breeder, kelamin: d.kelamin, asal: d.asal, tgl: d.tgl, cm: d.cm, jadwal: d.interval, media: d.media }
@@ -134,5 +139,5 @@ window.DataKoi = (() => {
     url: (id, kecil) => tautan[id]?.[kecil ? 'k' : 'b'] || '',
   };
 
-  return { siap, akun, db, foto, muat, BATAS_FOTO: 200 };
+  return { siap, akun, artikelMember, db, foto, muat, BATAS_FOTO: 200 };
 })();

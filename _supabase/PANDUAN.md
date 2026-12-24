@@ -43,3 +43,9 @@ Login yang sama dipakai di semua halaman.
 ## Keamanan
 
 Kunci di `progres-koi/konfig.js` adalah kunci publik dan aman terlihat. Jangan menaruh secret key atau service_role key di repository ini.
+
+## Artikel khusus member
+
+- Judul, ringkasan, sampul, dan poin bahasan ada di `_articles/<slug>.md` dengan `member: true`. Bagian ini terbuka untuk umum.
+- Isi lengkapnya ada di tabel `artikel_member` (rancangan: `artikel-member.sql`), kolom `isi` dalam bentuk HTML. Hanya akun yang sudah masuk yang bisa membacanya, dan hanya bila `terbit` bernilai true.
+- Jangan menyimpan isi artikel atau drafnya di repository ini, di branch mana pun, karena repository ini publik.

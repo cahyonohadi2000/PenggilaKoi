@@ -1,3 +1,6 @@
+---
+title: Akun
+---
 <!doctype html>
 <html lang="id">
 <head>
@@ -11,7 +14,7 @@
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=20261224-1">
+  <link rel="stylesheet" href="/styles.css?v=20261224-2">
 </head>
 <body>
   <header class="topbar">
@@ -23,7 +26,7 @@
     <p id="akun-muat" role="status">Memeriksa akun…</p>
     <section id="akun-tamu" hidden>
       <h1>Masuk ke Penggila Koi</h1>
-      <p>Satu akun untuk seluruh website. Gratis, cukup dengan akun Google Paman. Artikel dan kalkulator tetap bisa dibuka tanpa masuk.</p>
+      <p>Satu akun untuk seluruh website. Gratis, cukup dengan akun Google Paman. Setelah masuk, Paman bisa membaca artikel khusus member. Artikel lain dan kalkulator tetap terbuka tanpa masuk.</p>
       <button class="akun-google" id="akun-google" type="button">Lanjut dengan Google</button>
       <p id="akun-aplikasi" hidden>Login Google tidak bisa dipakai di dalam aplikasi ini. Buka menu di pojok layar, lalu pilih buka di Chrome atau Safari.</p>
       <p class="akun-salah" role="alert"></p>
@@ -32,7 +35,8 @@
     <section id="akun-profil" hidden>
       <div class="akun-profil"><span class="akun-foto" id="akun-foto" aria-hidden="true"></span><div><h1 id="akun-nama"></h1><p id="akun-email"></p></div></div>
       <div class="akun-menu">
-        <a href="/progres-koi/">Progres Koi<small>Catat pertumbuhan koi dan buat gambar before after</small></a>
+        {% assign khusus = site.articles | where: "published", true | where: "member", true | sort: "date" | reverse %}{% for a in khusus limit: 3 %}<a href="{{ a.url }}">{{ a.title }}<small>Artikel khusus member</small></a>
+        {% endfor %}<a href="/progres-koi/">Progres Koi<small>Catat pertumbuhan koi dan buat gambar before after</small></a>
         <a href="/progres-koi/#akun">Kelola data dan hapus akun<small>Lihat pemakaian foto atau hapus akun beserta datanya</small></a>
       </div>
       <button class="akun-keluar" id="akun-keluar" type="button">Keluar</button>
@@ -43,7 +47,7 @@
   <script src="/navigation.js?v=20261218-1"></script>
   <script src="/progres-koi/konfig.js?v=1"></script>
   <script src="/progres-koi/supabase-2.121.0.js"></script>
-  <script src="/progres-koi/data.js?v=1"></script>
+  <script src="/progres-koi/data.js?v=2"></script>
   <script src="/akun/halaman.js?v=1"></script>
 </body>
 </html>

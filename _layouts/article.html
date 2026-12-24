@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/styles.css?v=20261224-1' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/styles.css?v=20261224-2' | relative_url }}">
 </head>
 <body class="article-site">
   <header class="topbar">
@@ -20,13 +20,13 @@
     <nav class="main-nav" aria-label="Navigasi utama"><a href="/">Beranda</a><a href="/#kalkulator">Kalkulator</a><a href="/#varietas">Varietas</a><a class="active" aria-current="page" href="/artikel/">Artikel</a><a href="/rekomendasi/">Rekomendasi</a><a href="/koi-dijual/">Koi Dijual</a><div class="nav-dropdown"><button class="nav-dropdown-toggle" type="button" aria-haspopup="true">Ebook</button><div class="nav-dropdown-menu"><a href="/ebook-gila-koi/">Gila Koi</a><a href="/ebook-dokter-koi/">Dokter Koi</a><a href="/ebook-kohaku/">Kohaku<span class="nav-badge nav-badge-wip">WIP</span></a><a href="/ebook-feeding-protocol/">Japan Breeder Feeding Protocol<span class="nav-badge">FREE</span></a></div></div></nav>
   </header>
   <main>
-    <section class="article-hero"><div><div class="breadcrumb"><a href="{{ '/artikel/' | relative_url }}">Artikel</a> / {{ page.category }}</div><p class="eyebrow">{{ page.category | upcase }}</p><h1>{{ page.title }}</h1><p>{{ page.intro }}</p></div></section>
+    <section class="article-hero"><div><div class="breadcrumb"><a href="{{ '/artikel/' | relative_url }}">Artikel</a> / {{ page.category }}</div><p class="eyebrow">{{ page.category | upcase }}</p>{% if page.member %}<span class="member-label">KHUSUS MEMBER</span>{% endif %}<h1>{{ page.title }}</h1><p>{{ page.intro }}</p></div></section>
     <article class="article-shell">
       <div class="article-meta"><span>{{ page.author | default: 'Penggila Koi' }}</span><span>{{ page.reading_time | default: '5 menit membaca' }}</span><span>Diperbarui {{ page.date | date: '%d-%m-%Y' }}</span></div>
       {% include share.html label='Bagikan:' %}
       {% if page.cover %}<img class="article-cover" src="{{ page.cover | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
       <div class="article-content">
-        {{ content }}
+        {% if page.member %}{% include member.html %}{% else %}{{ content }}{% endif %}
         {% if page.cta_title and page.cta_url %}
         <div class="article-cta"><h3>{{ page.cta_title }}</h3>{% if page.cta_text %}<p>{{ page.cta_text }}</p>{% endif %}<a class="primary-button" href="{{ page.cta_url | relative_url }}">{{ page.cta_label | default: 'Pelajari selengkapnya' }}</a></div>
         {% endif %}
@@ -35,7 +35,11 @@
     </article>
   </main>
   <footer><span>© 2026 Penggila Koi</span><a href="{{ '/artikel/' | relative_url }}">Kembali ke semua artikel</a></footer>
-  <script src="{{ '/assets/share.js?v=20261218-1' | relative_url }}"></script>
+  {% if page.member %}<script src="/progres-koi/konfig.js?v=1"></script>
+  <script src="/progres-koi/supabase-2.121.0.js"></script>
+  <script src="/progres-koi/data.js?v=2"></script>
+  <script src="/assets/artikel-member.js?v=1"></script>
+  {% endif %}<script src="{{ '/assets/share.js?v=20261218-1' | relative_url }}"></script>
   <script src="{{ '/navigation.js?v=20261218-1' | relative_url }}"></script>
 </body>
 </html>

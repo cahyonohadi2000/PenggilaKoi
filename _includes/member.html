@@ -1,0 +1,17 @@
+        <div id="member-artikel" data-slug="{{ page.slug }}" aria-live="polite">
+          <p class="member-muat" id="member-muat" role="status">Memuat artikel…</p>
+          <section class="member-kunci" id="member-kunci" hidden>
+            <span class="member-label">KHUSUS MEMBER</span>
+            <h2>Masuk untuk membaca artikel ini</h2>
+            <p>Artikel ini gratis untuk member Penggila Koi. Cukup masuk dengan akun Google, lalu Paman langsung kembali ke halaman ini.</p>
+            {% if page.member_points %}<p class="member-isi">Yang dibahas di dalamnya:</p>
+            <ul>{% for poin in page.member_points %}<li>{{ poin }}</li>{% endfor %}</ul>{% endif %}
+            <a class="primary-button" href="/akun/?kembali={{ page.url | url_encode }}">Masuk dan baca gratis</a>
+          </section>
+          <section class="member-kunci" id="member-gagal" hidden>
+            <h2>Artikel belum bisa dimuat</h2>
+            <p id="member-pesan"></p>
+            <button class="primary-button" id="member-ulang" type="button">Coba lagi</button>
+          </section>
+          <noscript><p>Aktifkan JavaScript di browser untuk masuk dan membaca artikel ini.</p></noscript>
+        </div>

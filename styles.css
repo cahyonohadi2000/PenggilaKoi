@@ -738,3 +738,23 @@ a.product-category-card:hover { border-color: var(--blue); transform: translateY
   .topbar .menu-button { margin-left: 4px; }
   .topbar { padding: 0 14px; }
 }
+
+/* Artikel khusus member */
+.member-label { display: inline-block; white-space: nowrap; padding: 4px 9px; border-radius: 999px; color: var(--navy); background: #f6c960; font-size: 10px; font-weight: 800; letter-spacing: .1em; }
+.article-category + .member-label { margin-left: 8px; }
+.article-card .member-label { align-self: flex-start; margin: 10px 0 -8px; }
+.feed-card .member-label { align-self: flex-start; margin: 10px 0 0; }
+.article-hero .member-label { margin-bottom: 14px; }
+.member-kunci[hidden], .member-muat[hidden] { display: none; }
+.article-content .member-kunci h2 { margin: 16px 0 12px; }
+.article-content .member-kunci .member-isi { margin-bottom: 0; color: var(--navy); font-weight: 700; }
+.article-content .member-kunci ul { margin: 10px 0 26px; }
+.member-kunci .primary-button { display: inline-block; }
+.member-tabel { margin: 22px 0; overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; }
+.member-tabel table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; }
+.member-tabel th, .member-tabel td { padding: 12px 14px; text-align: left; vertical-align: top; }
+.member-tabel th { color: white; background: var(--navy); }
+.member-tabel td { color: #475c6b; border-top: 1px solid var(--line); }
+.article-content #member-artikel a:not(.primary-button) { color: var(--blue); text-decoration: underline; }
+.feed-meta { flex-wrap: wrap; }
+.feed-meta .article-category + .member-label { margin-left: 0; }
