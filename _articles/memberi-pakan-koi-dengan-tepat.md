@@ -69,13 +69,13 @@ Lebih aman memberikan pakan sedikit demi sedikit. Tambahkan pakan hanya jika sem
 
 ## Lebih baik dibagi daripada diberikan sekaligus
 
-Untuk kolam dengan kondisi air dan filtrasi yang baik, pakan harian dapat dibagi menjadi dua sampai empat kali pemberian.
+Untuk kolam dengan kondisi air dan filtrasi yang baik, bagi pakan harian menjadi minimal enam kali pemberian agar pertumbuhannya optimal. Kalau sulit dijaga setiap hari, [autofeeder](/artikel/fungsi-autofeeder-koi.html) bisa membantu.
 
 Pembagian porsi membuat koi memperoleh nutrisi secara lebih merata dan mengurangi beban limbah yang masuk ke filter dalam satu waktu.
 
 Namun, semakin sering memberi pakan bukan berarti pertumbuhan otomatis semakin baik. Frekuensi harus diikuti dengan pengendalian total pakan harian.
 
-Empat kali pemberian pakan dengan porsi berlebihan tetap akan menjadi overfeeding.
+Enam kali pemberian pakan dengan porsi berlebihan tetap akan menjadi overfeeding.
 
 ## Suhu air memengaruhi nafsu makan
 
@@ -123,7 +123,7 @@ Perubahan perilaku makan sering menjadi tanda awal adanya masalah sebelum gejala
 2. Sesuaikan ukuran pelet dengan ukuran mulut koi.
 3. Timbang pakan agar porsinya dapat dievaluasi.
 4. Berikan sedikit demi sedikit.
-5. Bagi pakan harian menjadi beberapa kali pemberian.
+5. Bagi pakan harian menjadi minimal enam kali pemberian.
 6. Amati apakah semua koi memperoleh makanan.
 7. Jangan rutin memberikan makanan manusia.
 8. Kurangi pakan ketika suhu atau kualitas air berubah.
