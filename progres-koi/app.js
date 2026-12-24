@@ -297,8 +297,9 @@ addEventListener('hashchange',()=>{tampil();scrollTo(0,0)});
 const APLIKASI_LAIN=/Instagram|FBAN|FBAV|TikTok|musical_ly/i.test(navigator.userAgent); // Google menolak login dari sini
 function gambarMasuk(){const d=mode==='daftar',L=mode==='lupa';for(const b of $('mode').children)b.setAttribute('aria-pressed',b.dataset.m===mode);
  $('b-masuk').textContent=L?'Kirim tautan ganti sandi':d?'Buat akun gratis':'Masuk';$('l-sandi').hidden=L;$('s-sandi').hidden=!d;$('a-sandi').autocomplete=d?'new-password':'current-password';
- $('b-google').hidden=!atur?.google||APLIKASI_LAIN||L;$('ket-google').hidden=!atur?.google||!APLIKASI_LAIN;$('b-lupa').hidden=!atur?.emailAktif||mode!=='masuk';
- $('ket-sandi').hidden=!d||!atur||atur.emailAktif||!atur.email;$('isi-email').hidden=$('b-masuk').hidden=atur?.email===false;$('e-masuk').textContent=d&&atur?.tutup?PESAN.signup_disabled:'';$('ok-masuk').hidden=true;
+ const muat=DataKoi.siap&&!atur,tutupEmail=muat||atur?.email===false;$('muat-masuk').hidden=!muat;$('mode').hidden=tutupEmail;$('b-google').className=atur?.email===false?'utama':'google';
+ $('b-google').hidden=!atur?.google||APLIKASI_LAIN||L;$('ket-google').hidden=!atur?.google||!APLIKASI_LAIN;$('b-lupa').hidden=tutupEmail||!atur?.emailAktif||mode!=='masuk';
+ $('ket-sandi').hidden=!d||!atur||atur.emailAktif||!atur.email;$('isi-email').hidden=$('b-masuk').hidden=tutupEmail;$('e-masuk').textContent=d&&atur?.tutup?PESAN.signup_disabled:'';$('ok-masuk').hidden=true;
  if(!DataKoi.siap){$('b-masuk').disabled=true;$('e-masuk').textContent='Pendaftaran segera dibuka. Sementara ini, lihat dulu contohnya.'}}
 const kabar=t=>{$('ok-masuk').textContent=t;$('ok-masuk').hidden=false};
 $('f-masuk').onsubmit=async ev=>{ev.preventDefault();const E=$('e-masuk'),B=$('b-masuk'),email=$('a-email').value.trim(),sandi=$('a-sandi').value;E.textContent='';$('ok-masuk').hidden=true;
@@ -315,8 +316,9 @@ $('f-sandi').onsubmit=async ev=>{ev.preventDefault();const s=$('sandi-baru').val
 async function segarkan(){const saya=user?.id;if(!saya)return;try{const d=await DataKoi.muat();if(user?.id!==saya)return;KOI=d.koi;CEK=d.cek;siapK=siapC=true;gagal='';terakhir=Date.now()}
  catch(e){if(user?.id!==saya)return;if(siapK)toast('Data terbaru belum bisa diambil. Periksa koneksi.');else gagal='Data kolam belum bisa dibuka. Periksa koneksi, lalu muat ulang halaman.'}tampil()}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&user&&!form&&!document.querySelector('dialog[open]')&&Date.now()-terakhir>60000)segarkan()});
+const gagalGoogle=/[?&#]error=/.test(location.search+location.hash);if(gagalGoogle)history.replaceState(null,'',location.pathname);
 gambarMasuk();tampil();
-if(DataKoi.siap){akun.pengaturan().then(a=>{atur=a;gambarMasuk()}).catch(()=>{});
+if(DataKoi.siap){akun.pengaturan().then(a=>{atur=a;gambarMasuk();if(gagalGoogle)$('e-masuk').textContent='Login Google dibatalkan atau gagal. Coba lagi.'}).catch(()=>{atur={email:true,google:true,emailAktif:false};gambarMasuk()});
  akun.pantau((u,kejadian)=>{if(u?.id!==user?.id){for(const d of document.querySelectorAll('dialog[open]'))d.close();form=null;KOI=[];CEK=[];siapK=siapC=false;gagal='';simpananGbr.clear();sim.koi='';$('a-sandi').value=''}
   user=u;db=u?DataKoi.db:null;tahuAkun=true;if(u)contoh=null;if(kejadian==='PASSWORD_RECOVERY'){location.hash='akun';toast('Buat kata sandi baru Anda.')}else if(!u&&rute()!=='simulasi')location.hash='';tampil();segarkan()})}
 })();

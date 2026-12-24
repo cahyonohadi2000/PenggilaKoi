@@ -6,15 +6,24 @@
 
 Folder ini diawali garis bawah, jadi tidak ikut tayang di situs.
 
-## Pengaturan login (dashboard Supabase)
+## Pengaturan login
 
-1. **Authentication > URL Configuration**: isi Site URL dengan `https://penggilakoi.my.id/progres-koi/`.
-2. **Authentication > Sign In / Providers > Email**: matikan **Confirm email**, lalu simpan. Email bawaan Supabase hanya terkirim ke anggota tim proyek, jadi penghobi tidak akan menerima email konfirmasi.
+Login memakai akun Google. Halaman masuk mengikuti pengaturan di Supabase, jadi kodenya tidak perlu diubah.
 
-Selama Confirm email mati, kata sandi yang lupa tidak bisa dipulihkan lewat email. Ada dua jalan keluar:
+1. [Google Auth Platform](https://console.cloud.google.com/auth/overview): buat proyek, pilih audience **External**, lalu isi Branding.
+   - Homepage: `https://penggilakoi.my.id/progres-koi/`
+   - Privacy policy: `https://penggilakoi.my.id/progres-koi/privasi/`
+2. **Clients > Create client > Web application**:
+   - Authorized JavaScript origins: `https://penggilakoi.my.id`
+   - Authorized redirect URIs: `https://aqgslericgzmirhzeipp.supabase.co/auth/v1/callback`
+3. **Audience > Publish app**, supaya semua akun Google bisa masuk.
+4. Supabase, **Authentication > Sign In / Providers > Google**: tempel Client ID dan Client Secret, lalu aktifkan.
+5. Supabase, **Authentication > URL Configuration**: Site URL `https://penggilakoi.my.id/progres-koi/`.
+6. Supabase, **Sign In / Providers > Email**: matikan.
 
-- **Login Google**: buat OAuth client di Google Cloud, lalu aktifkan di Sign In / Providers > Google. Tombolnya muncul sendiri di halaman.
-- **Layanan email sendiri**: isi SMTP (misalnya Resend atau Brevo) di pengaturan Authentication, lalu nyalakan lagi Confirm email. Tombol "Lupa kata sandi" muncul sendiri.
+Jangan menyalakan login email dengan Confirm email mati bersamaan dengan Google. Tanpa konfirmasi, orang bisa mendaftar memakai email milik orang lain, dan akunnya dapat tersambung ke login Google pemilik email itu. Kalau login email dibutuhkan, pasang SMTP dulu dan biarkan Confirm email menyala.
+
+Client Secret hanya ditempel di dashboard Supabase, jangan di repository ini.
 
 ## Batas paket gratis
 

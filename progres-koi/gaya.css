@@ -103,6 +103,7 @@ dialog form,dialog .isi{padding:22px;display:grid;gap:14px}
 .tamu svg{aspect-ratio:4/5;width:100%;height:auto;max-width:416px;margin:auto;display:block;border-radius:14px}
 .tamu>div>p{margin:14px 0 20px;max-width:46ch}
 .kartu{background:var(--bg);color:var(--ink);border-radius:14px;padding:20px;display:grid;gap:14px;max-width:460px}
+.kartu a,.akun a{color:var(--seri)}
 .kartu .seg{justify-self:start}
 .google{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
 .langkah{padding-block:36px 48px;display:grid;gap:10px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
@@ -110,3 +111,9 @@ dialog form,dialog .isi{padding:22px;display:grid;gap:14px}
 .akun{padding-block:28px 48px;display:grid;gap:30px;max-width:560px}
 .akun form,.akun section{display:grid;gap:12px;justify-items:start}
 .akun form label{width:100%}
+.tulisan{max-width:760px;padding-block:28px 56px}
+.tulisan h2{margin-top:28px}
+.tulisan h2:first-child{margin-top:0}
+.tulisan p,.tulisan ul{margin-top:8px}
+.tulisan ul{padding-left:20px}
+.tulisan a{color:var(--seri)}

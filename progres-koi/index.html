@@ -19,17 +19,19 @@
 <main>
 <section id="v-tamu" hidden><div class="bak"><div class="w tamu"><div><h1>Rekam koi dari kecil sampai jumbo</h1><p>Catat panjang koi, simpan foto dan tautan videonya tiap 1, 2, atau 3 bulan. Foto lama selalu siap dijadikan before after. Gratis.</p>
 <form class="kartu" id="f-masuk" novalidate><div class="seg" id="mode"><button type="button" data-m="daftar" aria-pressed="true">Daftar</button><button type="button" data-m="masuk" aria-pressed="false">Masuk</button></div>
-<button type="button" class="google" id="b-google" hidden>Lanjut dengan Google</button><p class="mute" id="ket-google" hidden>Untuk memakai akun Google, buka halaman ini di Chrome atau Safari.</p>
+<p class="mute" id="muat-masuk" role="status">Menyiapkan halaman masuk…</p>
+<button type="button" class="google" id="b-google" hidden>Lanjut dengan Google</button><p class="mute" id="ket-google" hidden>Login Google tidak bisa dipakai di dalam aplikasi ini. Buka menu di pojok layar, lalu pilih buka di Chrome atau Safari.</p>
 <div id="isi-email" style="display:grid;gap:14px"><label>Email<input id="a-email" type="email" autocomplete="email" inputmode="email"></label><label id="l-sandi">Kata sandi <small id="s-sandi">(minimal 8 karakter)</small><input id="a-sandi" type="password" autocomplete="new-password"></label></div>
 <p class="mute" id="ket-sandi" hidden>Catat kata sandi Anda, karena belum bisa dipulihkan lewat email.</p>
 <p class="salah" id="e-masuk" role="alert"></p><p id="ok-masuk" role="status" hidden></p><button class="utama" id="b-masuk">Buat akun gratis</button><button type="button" class="kecil" id="b-lupa" hidden>Lupa kata sandi</button>
-<p class="mute">Penghobi lain tidak bisa melihat data dan foto Anda.</p></form>
+<p class="mute">Penghobi lain tidak bisa melihat data dan foto Anda. <a href="privasi/">Kebijakan privasi</a></p></form>
 <button class="garis" data-a="contoh" style="margin-top:16px">Lihat contoh tanpa mendaftar</button></div><div id="gambar-tamu"></div></div></div>
 <div class="w langkah"><div><h2>Catat</h2><p>Masukkan jenis, breeder, dan ukuran awal koi, lalu ukur lagi sesuai jadwal.</p></div><div><h2>Bandingkan</h2><p>Lihat grafik pertumbuhan dan perkiraan ukuran sampai 3 tahun ke depan.</p></div><div><h2>Bagikan</h2><p>Simpan gambar before after dan laporan JPG untuk Instagram.</p></div></div></section>
 <section id="v-akun" hidden><div class="bak"><div class="w kepala"><div><h1>Akun</h1><p id="akun-email"></p></div><button class="putih" data-a="keluar">Keluar</button></div></div><div class="w akun">
 <section><h2>Penyimpanan</h2><p id="akun-foto"></p></section>
 <form id="f-sandi" novalidate><h2>Ganti kata sandi</h2><label>Kata sandi baru <small>(minimal 8 karakter)</small><input id="sandi-baru" type="password" autocomplete="new-password"></label><p class="salah" id="e-sandi" role="alert"></p><button id="b-sandi">Simpan kata sandi</button></form>
-<section><h2>Hapus akun</h2><p>Semua data koi, cek berkala, dan foto ikut terhapus dan tidak bisa dikembalikan.</p><button data-a="akun-hapus">Hapus akun saya</button></section></div></section>
+<section><h2>Hapus akun</h2><p>Semua data koi, cek berkala, dan foto ikut terhapus dan tidak bisa dikembalikan.</p><button data-a="akun-hapus">Hapus akun saya</button></section>
+<p><a href="privasi/">Kebijakan privasi</a></p></div></section>
 <section id="v-kolam">
  <div class="bak"><div class="w">
   <div class="kepala" id="kepala" hidden><div><h1>Koi di kolam saya</h1><p id="ringkas"></p></div><button class="utama" data-a="koi-baru">Tambah koi</button></div>
