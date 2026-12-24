@@ -25,6 +25,14 @@ Jangan menyalakan login email dengan Confirm email mati bersamaan dengan Google.
 
 Client Secret hanya ditempel di dashboard Supabase, jangan di repository ini.
 
+## Akun untuk seluruh website
+
+Login yang sama dipakai di semua halaman.
+
+- `assets/akun.js`: tombol Masuk atau foto profil di menu utama. Halaman baru yang memakai menu utama perlu baris `<script src="/assets/akun.js?v=1" defer></script>` di `<head>`.
+- `akun/`: halaman masuk, profil, dan keluar. Setelah masuk, pengunjung kembali ke halaman asalnya.
+- Alamat proyek Supabase tertulis di `progres-koi/konfig.js` dan sebagai nama simpanan di `assets/akun.js`. Ubah keduanya bila pindah proyek.
+
 ## Batas paket gratis
 
 - Foto 1 GB untuk semua pengguna. Foto dikecilkan dulu sebelum diunggah.

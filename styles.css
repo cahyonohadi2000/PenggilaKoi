@@ -683,3 +683,46 @@ a.product-category-card:hover { border-color: var(--blue); transform: translateY
   .kamus-group { grid-template-columns: 1fr; gap: 6px; }
   .kamus-group dl { grid-template-columns: 1fr; }
 }
+
+/* Akun: tombol di menu utama dan halaman /akun/ */
+.akun-tombol { flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 999px; color: white; background: var(--blue); font-size: 14px; font-weight: 700; }
+.akun-tombol:hover { background: var(--navy); }
+.akun-tombol.akun-masuk { padding: 4px 14px 4px 4px; color: var(--navy); background: var(--ice); }
+.akun-tombol.akun-masuk:hover { box-shadow: inset 0 0 0 1px var(--blue); }
+.akun-foto { position: relative; flex: none; width: 32px; height: 32px; display: grid; place-items: center; overflow: hidden; border-radius: 50%; color: white; background: var(--blue); font: 800 14px Manrope, sans-serif; }
+.akun-foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.akun-nama { max-width: 110px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.akun-halaman { max-width: 560px; min-height: 60vh; margin: 0 auto; padding: 64px 24px 80px; }
+.akun-halaman h1 { margin: 0 0 14px; font: 800 clamp(28px, 5vw, 38px)/1.2 Manrope, sans-serif; letter-spacing: -.02em; }
+.akun-halaman p { color: var(--muted); line-height: 1.65; }
+.akun-halaman p a { color: var(--blue); text-decoration: underline; }
+.akun-halaman [hidden] { display: none; }
+.akun-google { width: 100%; margin: 14px 0 6px; padding: 15px 20px; border: 0; border-radius: 12px; color: white; background: var(--blue); font-weight: 700; cursor: pointer; }
+.akun-google:hover { background: var(--navy); }
+.akun-google:disabled { opacity: .6; cursor: default; }
+.akun-halaman .akun-salah { color: #b3261e; font-weight: 600; }
+.akun-halaman .akun-salah:empty { display: none; }
+.akun-profil { display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+.akun-profil > div { min-width: 0; }
+.akun-profil h1 { margin: 0; font-size: 26px; overflow-wrap: anywhere; }
+.akun-profil p { margin: 4px 0 0; overflow-wrap: anywhere; }
+.akun-profil .akun-foto { width: 68px; height: 68px; font-size: 26px; }
+.akun-menu a { display: block; padding: 17px 0; border-top: 1px solid var(--line); font-weight: 700; }
+.akun-menu a:hover { color: var(--blue); }
+.akun-menu small { display: block; margin-top: 3px; color: var(--muted); font-size: 13px; font-weight: 400; }
+.akun-keluar { margin-top: 12px; padding: 12px 22px; border: 1px solid var(--line); border-radius: 12px; color: var(--navy); background: white; font-weight: 700; cursor: pointer; }
+.akun-keluar:hover { border-color: var(--blue); }
+@media (max-width: 800px) {
+  .topbar .menu-button { order: 3; margin-left: 12px; }
+  .topbar .akun-tombol { margin-left: auto; }
+}
+@media (max-width: 1240px) and (min-width: 801px) {
+  .main-nav { gap: 18px; font-size: 13px; }
+  .akun-nama { display: none; }
+  .akun-tombol.akun-masuk { padding: 4px; }
+}
+@media (max-width: 920px) and (min-width: 801px) {
+  .main-nav { gap: 12px; font-size: 12.5px; }
+  .main-nav > a, .nav-dropdown-toggle { white-space: nowrap; }
+  .topbar .akun-tombol:not(.akun-masuk) { padding: 8px 13px; font-size: 13px; }
+}

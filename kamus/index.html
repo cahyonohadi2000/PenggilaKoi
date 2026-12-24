@@ -9,14 +9,14 @@ cover: /assets/varieties/kohaku.webp
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-<script src="/assets/analytics.js"></script><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="/assets/analytics.js"></script><script src="/assets/akun.js?v=1" defer></script><meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#087ea4"><meta name="description" content="{{ page.seo_description | escape }}">
   <title>Kamus Istilah Koi: Arti Kiwa, Sashi, Tosai, dan Lainnya | Penggila Koi</title>
 {% include social-meta.html %}
   <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/styles.css?v=20261222-2' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/styles.css?v=20261224-1' | relative_url }}">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"DefinedTermSet","name":"Kamus Istilah Koi","inLanguage":"id","url":{{ page.url | absolute_url | jsonify }},"hasDefinedTerm":[{% for t in daftar %}{"@type":"DefinedTerm","name":{{ t.nama | jsonify }},"description":{{ t.arti | jsonify }},"url":{% assign tid = t.nama | slugify %}{{ page.url | absolute_url | append: '#' | append: tid | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
   </script>
