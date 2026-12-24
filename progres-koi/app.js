@@ -61,7 +61,7 @@ const pesan=e=>{const t=e?.message||'';return e?.teks||PESAN[e?.code]||(/batas_d
 // ---------- tampilan ----------
 const rute=()=>location.hash.slice(1)||'kolam';
 function tampil(){const tamu=!user&&!contoh;let r=rute();if(tamu&&r!=='simulasi')r='tamu';if(r==='akun'&&!user)r='kolam';const id=r.startsWith('koi-')?r.slice(4):null;
- $('n-tabel').hidden=tamu;$('n-kolam').textContent=tamu?'Masuk':'Kolam';$('n-akun').hidden=!user;
+ $('n-tabel').hidden=tamu;$('n-kolam').textContent=tamu?'Masuk':'Kolam';$('n-akun').hidden=!user;if(user){const n=user.user_metadata?.full_name||user.user_metadata?.name||user.email||'Akun';$('n-akun').textContent=n.split(/[\s@]/)[0];$('n-akun').title='Masuk sebagai '+n;$('n-akun').setAttribute('aria-label','Akun '+n)}
  $('v-tamu').hidden=r!=='tamu'||!tahuAkun;$('v-akun').hidden=r!=='akun';$('v-kolam').hidden=!(r==='tamu'?!tahuAkun:!id&&!['tabel','simulasi','akun'].includes(r));$('v-simulasi').hidden=r!=='simulasi';if(r!=='simulasi')berhenti();$('v-koi').hidden=!id;$('v-tabel').hidden=r!=='tabel';
  document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')===(['tabel','simulasi','akun'].includes(r)?'#'+r:'#kolam')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(id)detail(id);else if(r==='tabel')tabel();else if(r==='simulasi')simulasi();else if(r==='akun'){$('akun-email').textContent=user.email;$('akun-foto').textContent=siapK?teksFoto():'';$('f-sandi').hidden=!user.identities?.some(i=>i.provider==='email')}else kolam()}

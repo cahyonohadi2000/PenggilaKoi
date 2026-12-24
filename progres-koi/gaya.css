@@ -14,6 +14,7 @@ h3{font-size:18px;line-height:1.25;font-weight:700}
 nav{display:flex;gap:4px}
 nav a{color:#fff;text-decoration:none;padding:10px 14px;border-radius:99px;min-height:44px}
 @media(max-width:420px){nav{gap:0}nav a{padding:10px 11px}}
+#n-akun{max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#n-akun::before{content:'';display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:50%;background:#3ddc84;vertical-align:1px}
 nav a[aria-current]{background:#fff;color:#0a559b;font-weight:700}
 button,.tmb,input,select,textarea{font:inherit;border-radius:10px;min-height:44px}
 button,.tmb{border:0;padding:9px 18px;font-weight:700;cursor:pointer;background:var(--panel);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:8px}
