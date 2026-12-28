@@ -5,7 +5,7 @@ seo_description: "Event keeping koi Ochiba bersama Tani Koi Maju: 36 anakan pili
 cover: /assets/event-ochiba/ochiba-tani-koi-maju.webp
 ---
 {% assign ev = site.data.event_ochiba %}{% assign wa = ev.whatsapp_group | default: "" | strip %}
-{% capture tombol %}{% if wa != "" %}<a class="oc-btn" href="{{ wa | escape }}" target="_blank" rel="noopener">Gabung grup WA Tani Koi Maju</a>{% else %}<span class="oc-btn oc-btn-off">Link grup WA segera dibuka</span>{% endif %}{% endcapture %}
+{% assign nomor = ev.whatsapp_nomor | default: "" | strip %}{% capture tombol %}{% if wa != "" %}<a class="oc-btn" href="{{ wa | escape }}" target="_blank" rel="noopener">Gabung grup WA Tani Koi Maju</a>{% elsif nomor != "" %}<a class="oc-btn" href="https://wa.me/{{ nomor }}?text={{ 'Halo Tani Koi Maju, saya mau gabung grup WA untuk event keeping Ochiba.' | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener">Minta gabung grup WA</a>{% else %}<span class="oc-btn oc-btn-off">Link grup WA segera dibuka</span>{% endif %}{% endcapture %}
 <!doctype html>
 <html lang="id">
 <head>

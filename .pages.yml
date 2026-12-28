@@ -423,6 +423,10 @@ content:
         pattern:
           regex: "^(https://chat\\.whatsapp\\.com/.+)?$"
           message: "Tempel link undangan grup yang diawali https://chat.whatsapp.com/"
+      - name: whatsapp_nomor
+        label: Nomor WhatsApp Tani Koi Maju
+        type: string
+        description: Dipakai tombol selama link grup masih kosong. Format 62 tanpa + dan spasi.
       - name: foto_seleksi
         label: Foto proses seleksi anakan kecil
         type: image

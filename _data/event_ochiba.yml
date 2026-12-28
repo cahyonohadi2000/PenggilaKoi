@@ -1,6 +1,8 @@
 # Pengaturan halaman /event/keeping-ochiba/
 # whatsapp_group: link undangan grup, contoh https://chat.whatsapp.com/xxxx
 whatsapp_group: ""
+# whatsapp_nomor: dipakai tombol selama link grup masih kosong
+whatsapp_nomor: "6285868748800"
 foto_seleksi: ""
 foto_siap_keeping: ""
 foto_giant_bone: /assets/event-ochiba/pakan-nippon-giant-bone.webp
