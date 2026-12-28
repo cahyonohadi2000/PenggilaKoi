@@ -20,7 +20,7 @@ cover: /assets/event-ochiba/ochiba-tani-koi-maju.webp
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=20261224-1">
-  <link rel="stylesheet" href="/event/keeping-ochiba/event.css?v=20261228-6">
+  <link rel="stylesheet" href="/event/keeping-ochiba/event.css?v=20261228-7">
 </head>
 <body class="article-site ochiba-event">
   <header class="topbar">
@@ -93,7 +93,10 @@ cover: /assets/event-ochiba/ochiba-tani-koi-maju.webp
         <p>Selama keeping, semua anakan diberi campuran dua pakan Nippon Koi Food: Giant Bone untuk rangka dan Balance untuk warna.</p>
       </div>
       <div class="oc-feed">
-        {% if ev.foto_pakan and ev.foto_pakan != "" %}<img class="oc-foto" src="{{ ev.foto_pakan }}" alt="Pakan Nippon Giant Bone dan Balance" loading="lazy">{% else %}<div class="oc-foto oc-kosong">Foto pakan Nippon</div>{% endif %}
+        <div class="oc-pakan">
+          <figure>{% if ev.foto_giant_bone and ev.foto_giant_bone != "" %}<img src="{{ ev.foto_giant_bone }}" alt="Kemasan pakan Nippon Giant Bone" loading="lazy">{% endif %}<figcaption>Giant Bone</figcaption></figure>
+          <figure>{% if ev.foto_balance and ev.foto_balance != "" %}<img src="{{ ev.foto_balance }}" alt="Kemasan pakan Nippon Balance" loading="lazy">{% endif %}<figcaption>Balance</figcaption></figure>
+        </div>
         <div class="oc-feed-isi">
           <h3>Giant Bone + Balance</h3>
           <p><strong>Giant Bone</strong> dipilih untuk membentuk struktur tulang calon jumbo. Pakan ini berprotein 48% dengan tambahan kalsium dan fosfor untuk tulang punggung dan ekor.</p>

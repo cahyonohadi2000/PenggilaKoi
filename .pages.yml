@@ -433,8 +433,13 @@ content:
         type: image
         options:
           media: event
-      - name: foto_pakan
-        label: Foto pakan Nippon (Giant Bone + Balance)
+      - name: foto_giant_bone
+        label: Foto pakan Nippon Giant Bone
+        type: image
+        options:
+          media: event
+      - name: foto_balance
+        label: Foto pakan Nippon Balance
         type: image
         options:
           media: event

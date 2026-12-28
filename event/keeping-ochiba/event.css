@@ -73,7 +73,10 @@
 .oc-seleksi-foto .oc-kosong { color:#dcebf5; background:#0f4e7a; }
 .oc-seleksi-foto figcaption { margin-top:12px; font-size:16px; color:#cfe0ec; }
 .oc-feed { display:grid; grid-template-columns:1fr 1fr; align-items:center; overflow:hidden; border-radius:14px; background:var(--oc-pale); }
-.oc-feed .oc-foto { height:100%; object-fit:contain; background:#d9e5ea; }
+.oc-pakan { height:100%; display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:end; padding:34px 24px 26px; background:#fff; box-shadow:inset 0 0 0 2px var(--oc-pale); border-radius:14px 0 0 14px; }
+.oc-pakan figure { margin:0; text-align:center; }
+.oc-pakan img { display:block; width:100%; height:300px; object-fit:contain; object-position:50% 100%; }
+.oc-pakan figcaption { margin-top:12px; font-size:16px; font-weight:700; }
 .oc-feed-isi { padding:34px 38px; }
 .ochiba-event .oc-feed h3 { font-size:28px; }
 .oc-feed p { margin:14px 0 0; font-size:17px; }
@@ -119,6 +122,8 @@
   .oc-seleksi-inner { grid-template-columns:1fr; gap:34px; padding:56px 20px; }
   .oc-seleksi-foto { grid-template-columns:1fr; }
   .oc-feed-isi { padding:24px 22px 28px; }
+  .oc-pakan { padding:24px 14px 18px; border-radius:14px 14px 0 0; }
+  .oc-pakan img { height:200px; }
   .oc-school { grid-template-columns:repeat(6,1fr); gap:14px 10px; }
   .oc-feed { grid-template-columns:1fr; }
   .oc-alur ol { grid-template-columns:1fr 1fr; gap:28px 18px; }
