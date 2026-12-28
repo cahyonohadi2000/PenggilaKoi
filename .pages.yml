@@ -17,6 +17,12 @@ media:
     output: /assets/koi-dijual
     rename: safe
     extensions: [jpg, jpeg, png, webp]
+  - name: event
+    label: Foto Event
+    input: assets/event-ochiba
+    output: /assets/event-ochiba
+    rename: safe
+    extensions: [jpg, jpeg, png, webp]
 
 content:
   - name: articles
@@ -403,6 +409,44 @@ content:
       - name: instagram
         label: Link Instagram cadangan
         type: string
+
+  - name: event_ochiba
+    label: Event Keeping Ochiba
+    type: file
+    path: _data/event_ochiba.yml
+    format: yaml
+    fields:
+      - name: whatsapp_group
+        label: Link grup WhatsApp Tani Koi Maju
+        type: string
+        description: "Contoh: https://chat.whatsapp.com/xxxx"
+        pattern:
+          regex: "^(https://chat\\.whatsapp\\.com/.+)?$"
+          message: "Tempel link undangan grup yang diawali https://chat.whatsapp.com/"
+      - name: progres
+        label: Update progres keeping
+        type: object
+        list: true
+        fields:
+          - name: tanggal
+            label: Tanggal
+            type: date
+            required: true
+          - name: judul
+            label: Judul
+            type: string
+            required: true
+          - name: isi
+            label: Catatan
+            type: text
+          - name: foto
+            label: Foto
+            type: image
+            options:
+              media: event
+          - name: video
+            label: Link video
+            type: string
 
   - name: kamus
     label: Kamus Istilah Koi
