@@ -82,6 +82,15 @@
 .oc-feed p { margin:14px 0 0; font-size:17px; }
 .oc-bintang { padding:0 3px; font-weight:800; color:var(--oc-leaf); }
 
+.oc-profil { display:grid; grid-template-columns:1fr 420px; gap:72px; align-items:center; }
+.oc-profil-foto { order:2; display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:14px; }
+.oc-profil-logo { display:block; width:104px; height:auto; margin-bottom:18px; border-radius:50%; box-shadow:0 0 0 1px #d5dde2; }
+.oc-profil p { max-width:580px; margin:16px 0 0; font-size:18px; color:#3d5260; }
+.oc-profil address { max-width:580px; margin-top:20px; font-style:normal; font-size:16px; line-height:1.6; }
+.oc-profil-link { list-style:none; display:flex; flex-wrap:wrap; gap:12px; margin:24px 0 0; padding:0; }
+.oc-profil-link a { display:inline-flex; align-items:center; min-height:46px; padding:0 18px; border-radius:10px; background:var(--oc-pale); font-size:16px; font-weight:700; color:#06395f; transition:background .2s; }
+.oc-profil-link a:hover { background:#ffe3d3; }
+
 .oc-alur ol { list-style:none; counter-reset:a; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:28px; }
 .oc-alur li { counter-increment:a; padding-top:18px; border-top:3px solid var(--oc-leaf); }
 .oc-alur li:before { content:counter(a); font:800 30px/1 Manrope,sans-serif; color:var(--oc-leaf); }
@@ -103,6 +112,7 @@
 @media (max-width:1000px) {
   .oc-hero-inner { grid-template-columns:1fr 310px; gap:40px; }
   .oc-breed { grid-template-columns:1fr 1fr; gap:36px; }
+  .oc-profil { grid-template-columns:1fr 320px; gap:36px; }
 }
 @media (max-width:820px) {
   .oc-hero-inner { grid-template-columns:1fr; gap:36px; padding:40px 20px 44px; }
@@ -126,6 +136,11 @@
   .oc-pakan img { height:200px; }
   .oc-school { grid-template-columns:repeat(6,1fr); gap:14px 10px; }
   .oc-feed { grid-template-columns:1fr; }
+  .oc-profil { grid-template-columns:1fr; gap:26px; }
+  .oc-profil-foto { order:0; aspect-ratio:1; }
+  .oc-profil p { font-size:17px; }
+  .oc-profil-link { display:grid; }
+  .oc-profil-link a { justify-content:center; width:100%; }
   .oc-alur ol { grid-template-columns:1fr 1fr; gap:28px 18px; }
   .oc-updates article { grid-template-columns:1fr; gap:14px; }
   .oc-cta { margin-top:60px; padding:56px 20px; }
