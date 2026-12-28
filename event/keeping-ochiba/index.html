@@ -20,7 +20,7 @@ cover: /assets/event-ochiba/ochiba-shigure-datar.webp
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=20261224-1">
-  <link rel="stylesheet" href="/event/keeping-ochiba/event.css?v=20261228-2">
+  <link rel="stylesheet" href="/event/keeping-ochiba/event.css?v=20261228-3">
 </head>
 <body class="article-site ochiba-event">
   <header class="topbar">
@@ -68,17 +68,25 @@ cover: /assets/event-ochiba/ochiba-shigure-datar.webp
           <p>Burayak hasil persilangan diseleksi sampai hanya kualitas terbaik yang tinggal. Ke-36 ekor inilah yang masuk program keeping.</p>
         </div>
         <div class="oc-school" role="img" aria-label="36 ekor anakan Ochiba">{% for i in (1..36) %}{% assign m = i | times: 5 | modulo: 7 | modulo: 3 %}<svg aria-hidden="true"><use href="#oc-{% if m == 0 %}a{% elsif m == 1 %}b{% else %}c{% endif %}"/></svg>{% endfor %}</div>
+        <div class="oc-seleksi-foto">
+          <figure>{% if ev.foto_seleksi and ev.foto_seleksi != "" %}<img class="oc-foto" src="{{ ev.foto_seleksi }}" alt="Foto proses seleksi" loading="lazy">{% else %}<div class="oc-foto oc-kosong">Foto proses seleksi</div>{% endif %}<figcaption>Proses seleksi anakan Ochiba saat masih kecil</figcaption></figure>
+          <figure>{% if ev.foto_siap_keeping and ev.foto_siap_keeping != "" %}<img class="oc-foto" src="{{ ev.foto_siap_keeping }}" alt="Foto Ochiba siap keeping" loading="lazy">{% else %}<div class="oc-foto oc-kosong">Foto Ochiba siap keeping</div>{% endif %}<figcaption>Ochiba yang sudah siap untuk keeping</figcaption></figure>
+        </div>
       </div>
     </section>
 
     <section class="oc-section">
       <div class="oc-head">
-        <h2>Dua bulan di kolam vat, dua jenis pakan</h2>
-        <p>Selama keeping, semua anakan diberi pakan Nippon Koi Food. Setiap jenis dipilih untuk tugas yang berbeda.</p>
+        <h2>Dua bulan di kolam vat dengan pakan mix</h2>
+        <p>Selama keeping, semua anakan diberi campuran dua pakan Nippon Koi Food: Giant Bone untuk rangka dan Balance untuk warna.</p>
       </div>
       <div class="oc-feed">
-        <article>{% if ev.foto_giant_bone and ev.foto_giant_bone != "" %}<img class="oc-feed-foto" src="{{ ev.foto_giant_bone }}" alt="Kemasan pakan Nippon Giant Bone" loading="lazy">{% else %}<div class="oc-feed-foto oc-feed-kosong">Foto Nippon Giant Bone</div>{% endif %}<div class="oc-feed-isi"><h3>Giant Bone</h3><p class="oc-feed-for">Untuk rangka</p><p>Dipilih untuk membentuk struktur tulang calon jumbo. Pakan ini berprotein 48% dengan tambahan kalsium dan fosfor untuk tulang punggung dan ekor.</p></div></article>
-        <article>{% if ev.foto_balance and ev.foto_balance != "" %}<img class="oc-feed-foto" src="{{ ev.foto_balance }}" alt="Kemasan pakan Nippon Balance" loading="lazy">{% else %}<div class="oc-feed-foto oc-feed-kosong">Foto Nippon Balance</div>{% endif %}<div class="oc-feed-isi"><h3>Balance</h3><p class="oc-feed-for">Untuk warna</p><p>Mengandung wheatgerm. Dipilih agar pola Ochiba semakin cerah tanpa pakan color.<a class="oc-bintang" href="#catatan-color" aria-label="Lihat catatan tentang pakan color">*</a></p></div></article>
+        {% if ev.foto_pakan and ev.foto_pakan != "" %}<img class="oc-foto" src="{{ ev.foto_pakan }}" alt="Pakan Nippon Giant Bone dan Balance" loading="lazy">{% else %}<div class="oc-foto oc-kosong">Foto pakan Nippon</div>{% endif %}
+        <div class="oc-feed-isi">
+          <h3>Giant Bone + Balance</h3>
+          <p><strong>Giant Bone</strong> dipilih untuk membentuk struktur tulang calon jumbo. Pakan ini berprotein 48% dengan tambahan kalsium dan fosfor untuk tulang punggung dan ekor.</p>
+          <p><strong>Balance</strong> mengandung wheatgerm. Dipilih agar pola Ochiba semakin cerah tanpa pakan color.<a class="oc-bintang" href="#catatan-color" aria-label="Lihat catatan tentang pakan color">*</a></p>
+        </div>
       </div>
       <p class="oc-note" id="catatan-color">* Pakan color tidak digunakan karena sering membuat pola Ochiba melebar dan rusak. Kalau pola terus tumbuh, ikan bisa jadi seperti Chagoi.</p>
     </section>

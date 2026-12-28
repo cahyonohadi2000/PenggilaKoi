@@ -423,13 +423,18 @@ content:
         pattern:
           regex: "^(https://chat\\.whatsapp\\.com/.+)?$"
           message: "Tempel link undangan grup yang diawali https://chat.whatsapp.com/"
-      - name: foto_giant_bone
-        label: Foto pakan Nippon Giant Bone
+      - name: foto_seleksi
+        label: Foto proses seleksi anakan kecil
         type: image
         options:
           media: event
-      - name: foto_balance
-        label: Foto pakan Nippon Balance
+      - name: foto_siap_keeping
+        label: Foto Ochiba siap keeping
+        type: image
+        options:
+          media: event
+      - name: foto_pakan
+        label: Foto pakan Nippon (Giant Bone + Balance)
         type: image
         options:
           media: event

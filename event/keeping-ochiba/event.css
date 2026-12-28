@@ -50,15 +50,19 @@
 .oc-school { display:grid; grid-template-columns:repeat(9,1fr); gap:18px 14px; }
 .oc-school svg { display:block; width:100%; aspect-ratio:2; }
 
-.oc-feed { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
-.oc-feed article { overflow:hidden; border-radius:14px; background:var(--oc-pale); }
-.oc-feed-isi { padding:26px 30px 30px; }
-.oc-feed-foto { display:block; width:100%; aspect-ratio:4/3; object-fit:contain; background:#d9e5ea; }
-.oc-feed-kosong { display:grid; place-items:center; font-size:16px; font-weight:600; color:#435865; }
-.oc-bintang { padding:0 3px; font-weight:800; color:var(--oc-leaf); }
+.oc-foto { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; }
+.oc-kosong { display:grid; place-items:center; padding:16px; text-align:center; font-size:16px; font-weight:600; color:#435865; background:#d9e5ea; }
+.oc-seleksi-foto { grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.oc-seleksi-foto figure { margin:0; }
+.oc-seleksi-foto .oc-foto { border-radius:14px; }
+.oc-seleksi-foto .oc-kosong { color:#dcebf5; background:#0f4e7a; }
+.oc-seleksi-foto figcaption { margin-top:12px; font-size:16px; color:#cfe0ec; }
+.oc-feed { display:grid; grid-template-columns:1fr 1fr; align-items:center; overflow:hidden; border-radius:14px; background:var(--oc-pale); }
+.oc-feed .oc-foto { height:100%; object-fit:contain; background:#d9e5ea; }
+.oc-feed-isi { padding:34px 38px; }
 .ochiba-event .oc-feed h3 { font-size:28px; }
-.oc-feed p { margin:12px 0 0; font-size:17px; }
-.oc-feed .oc-feed-for { margin-top:4px; font-weight:700; color:var(--oc-leaf); }
+.oc-feed p { margin:14px 0 0; font-size:17px; }
+.oc-bintang { padding:0 3px; font-weight:800; color:var(--oc-leaf); }
 
 .oc-alur ol { list-style:none; counter-reset:a; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:28px; }
 .oc-alur li { counter-increment:a; padding-top:18px; border-top:3px solid var(--oc-leaf); }
@@ -96,6 +100,8 @@
   .oc-n-ochiba:after,.oc-n-kohaku:after,.oc-n-hasil:before { display:none; }
   .oc-seleksi { margin-top:60px; }
   .oc-seleksi-inner { grid-template-columns:1fr; gap:34px; padding:56px 20px; }
+  .oc-seleksi-foto { grid-template-columns:1fr; }
+  .oc-feed-isi { padding:24px 22px 28px; }
   .oc-school { grid-template-columns:repeat(6,1fr); gap:14px 10px; }
   .oc-feed { grid-template-columns:1fr; }
   .oc-alur ol { grid-template-columns:1fr 1fr; gap:28px 18px; }
