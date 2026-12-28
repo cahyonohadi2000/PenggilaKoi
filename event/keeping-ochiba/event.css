@@ -42,7 +42,7 @@
 .oc-n-ochiba:after { top:36%; bottom:-18px; border-bottom:0; }
 .oc-n-kohaku:after { top:-18px; height:calc(36% + 18px); border-top:0; }
 .oc-n-hasil:before { content:""; position:absolute; right:100%; top:50%; width:32px; border-top:2px solid var(--oc-leaf); }
-.oc-note { margin:28px 0 0; font-size:14px; color:var(--oc-slate); }
+.oc-note { margin:28px 0 0; font-size:15px; scroll-margin-top:110px; color:var(--oc-slate); }
 
 .oc-seleksi { margin-top:88px; background:var(--oc-deep); color:#fff; }
 .oc-seleksi-inner { max-width:1200px; margin:auto; padding:76px 30px; display:grid; grid-template-columns:.8fr 1.2fr; gap:64px; align-items:center; }
@@ -51,15 +51,14 @@
 .oc-school svg { display:block; width:100%; aspect-ratio:2; }
 
 .oc-feed { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
-.oc-feed article { padding:30px; border-radius:14px; background:var(--oc-pale); }
+.oc-feed article { overflow:hidden; border-radius:14px; background:var(--oc-pale); }
+.oc-feed-isi { padding:26px 30px 30px; }
+.oc-feed-foto { display:block; width:100%; aspect-ratio:4/3; object-fit:contain; background:#d9e5ea; }
+.oc-feed-kosong { display:grid; place-items:center; font-size:16px; font-weight:600; color:#435865; }
+.oc-bintang { padding:0 3px; font-weight:800; color:var(--oc-leaf); }
 .ochiba-event .oc-feed h3 { font-size:28px; }
 .oc-feed p { margin:12px 0 0; font-size:17px; }
 .oc-feed .oc-feed-for { margin-top:4px; font-weight:700; color:var(--oc-leaf); }
-.oc-color { display:grid; grid-template-columns:1fr 1.1fr; gap:10px 56px; margin-top:52px; }
-.oc-color h3 { font-size:24px; }
-.oc-color p { grid-column:1; margin:0; font-size:17px; color:#3d5260; }
-.oc-spread { grid-area:1/2/3/3; display:grid; grid-template-columns:repeat(3,1fr); gap:20px; align-self:center; text-align:center; font-size:15px; }
-.oc-spread svg { display:block; width:100%; margin-bottom:10px; }
 
 .oc-alur ol { list-style:none; counter-reset:a; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:28px; }
 .oc-alur li { counter-increment:a; padding-top:18px; border-top:3px solid var(--oc-leaf); }
@@ -98,8 +97,7 @@
   .oc-seleksi { margin-top:60px; }
   .oc-seleksi-inner { grid-template-columns:1fr; gap:34px; padding:56px 20px; }
   .oc-school { grid-template-columns:repeat(6,1fr); gap:14px 10px; }
-  .oc-feed,.oc-color { grid-template-columns:1fr; }
-  .oc-spread { grid-area:auto; margin-top:22px; gap:12px; font-size:14px; }
+  .oc-feed { grid-template-columns:1fr; }
   .oc-alur ol { grid-template-columns:1fr 1fr; gap:28px 18px; }
   .oc-updates article { grid-template-columns:1fr; gap:14px; }
   .oc-cta { margin-top:60px; padding:56px 20px; }

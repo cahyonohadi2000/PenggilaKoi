@@ -20,7 +20,7 @@ cover: /assets/event-ochiba/ochiba-shigure-datar.webp
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=20261224-1">
-  <link rel="stylesheet" href="/event/keeping-ochiba/event.css?v=20261228-1">
+  <link rel="stylesheet" href="/event/keeping-ochiba/event.css?v=20261228-2">
 </head>
 <body class="article-site ochiba-event">
   <header class="topbar">
@@ -77,18 +77,10 @@ cover: /assets/event-ochiba/ochiba-shigure-datar.webp
         <p>Selama keeping, semua anakan diberi pakan Nippon Koi Food. Setiap jenis dipilih untuk tugas yang berbeda.</p>
       </div>
       <div class="oc-feed">
-        <article><h3>Giant Bone</h3><p class="oc-feed-for">Untuk rangka</p><p>Dipilih untuk membentuk struktur tulang calon jumbo. Pakan ini berprotein 48% dengan tambahan kalsium dan fosfor untuk tulang punggung dan ekor.</p></article>
-        <article><h3>Balance</h3><p class="oc-feed-for">Untuk warna</p><p>Mengandung wheatgerm. Dipilih agar pola Ochiba semakin cerah tanpa harus memakai pakan color.</p></article>
+        <article>{% if ev.foto_giant_bone and ev.foto_giant_bone != "" %}<img class="oc-feed-foto" src="{{ ev.foto_giant_bone }}" alt="Kemasan pakan Nippon Giant Bone" loading="lazy">{% else %}<div class="oc-feed-foto oc-feed-kosong">Foto Nippon Giant Bone</div>{% endif %}<div class="oc-feed-isi"><h3>Giant Bone</h3><p class="oc-feed-for">Untuk rangka</p><p>Dipilih untuk membentuk struktur tulang calon jumbo. Pakan ini berprotein 48% dengan tambahan kalsium dan fosfor untuk tulang punggung dan ekor.</p></div></article>
+        <article>{% if ev.foto_balance and ev.foto_balance != "" %}<img class="oc-feed-foto" src="{{ ev.foto_balance }}" alt="Kemasan pakan Nippon Balance" loading="lazy">{% else %}<div class="oc-feed-foto oc-feed-kosong">Foto Nippon Balance</div>{% endif %}<div class="oc-feed-isi"><h3>Balance</h3><p class="oc-feed-for">Untuk warna</p><p>Mengandung wheatgerm. Dipilih agar pola Ochiba semakin cerah tanpa pakan color.<a class="oc-bintang" href="#catatan-color" aria-label="Lihat catatan tentang pakan color">*</a></p></div></article>
       </div>
-      <div class="oc-color">
-        <h3>Kenapa tidak memakai pakan color?</h3>
-        <p>Pakan color sering membuat pola Ochiba melebar dan merusak bentuknya. Kalau pola terus tumbuh, dasar abu-abunya tertutup dan ikan bisa berakhir tampak seperti Chagoi.</p>
-        <div class="oc-spread" role="img" aria-label="Ilustrasi pola Ochiba yang melebar sampai menutup seluruh badan seperti Chagoi">
-          <div><svg viewBox="0 0 64 32" aria-hidden="true"><use href="#oc-b"/></svg><span>Pola terjaga</span></div>
-          <div><svg viewBox="0 0 64 32" aria-hidden="true"><use href="#oc-badan"/><path d="M7 13c5-4 18-4 27-2s14 3 14 5-9 4-18 5-20 1-23-2 0-4 0-6Z" fill="#b2562a"/></svg><span>Pola melebar</span></div>
-          <div><svg viewBox="0 0 64 32" aria-hidden="true"><g><path d="M19 13C14 9 13 4 17 3c3 1 6 5 8 8M19 19c-5 4-6 9-2 10 3-1 6-5 8-8" fill="#b98a67"/><path d="M4 16c0-5 7-7 15-7 13 0 23 4 32 6l9-6c-2 5-2 9 0 14l-9-6c-9 2-19 6-32 6-8 0-15-2-15-7Z" fill="#9a6440"/></g></svg><span>Mirip Chagoi</span></div>
-        </div>
-      </div>
+      <p class="oc-note" id="catatan-color">* Pakan color tidak digunakan karena sering membuat pola Ochiba melebar dan rusak. Kalau pola terus tumbuh, ikan bisa jadi seperti Chagoi.</p>
     </section>
 
     <section class="oc-section oc-alur">
