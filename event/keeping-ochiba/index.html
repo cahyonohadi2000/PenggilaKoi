@@ -82,7 +82,7 @@ cover: /assets/event-ochiba/ochiba-tani-koi-maju.webp
         <div class="oc-school" role="img" aria-label="36 ekor anakan Ochiba">{% for i in (1..36) %}{% assign m = i | times: 5 | modulo: 7 | modulo: 3 %}<svg aria-hidden="true"><use href="#oc-{% if m == 0 %}a{% elsif m == 1 %}b{% else %}c{% endif %}"/></svg>{% endfor %}</div>
         <div class="oc-seleksi-foto">
           <figure>{% if ev.foto_seleksi and ev.foto_seleksi != "" %}<img class="oc-foto" src="{{ ev.foto_seleksi }}" alt="Foto proses seleksi" loading="lazy">{% else %}<div class="oc-foto oc-kosong">Foto proses seleksi</div>{% endif %}<figcaption>Proses seleksi anakan Ochiba saat masih kecil</figcaption></figure>
-          <figure>{% if ev.foto_siap_keeping and ev.foto_siap_keeping != "" %}<img class="oc-foto" src="{{ ev.foto_siap_keeping }}" alt="Foto Ochiba siap keeping" loading="lazy">{% else %}<div class="oc-foto oc-kosong">Foto Ochiba siap keeping</div>{% endif %}<figcaption>Ochiba yang sudah siap untuk keeping</figcaption></figure>
+          <figure>{% if ev.foto_siap_keeping and ev.foto_siap_keeping != "" %}<img class="oc-foto" src="{{ ev.foto_siap_keeping }}" alt="Foto Ochiba siap keeping" loading="lazy">{% else %}<div class="oc-foto oc-kosong">Foto Ochiba siap keeping</div>{% endif %}<figcaption>Sebagian dari 36 ekor terpilih, siap untuk keeping</figcaption></figure>
         </div>
       </div>
     </section>
