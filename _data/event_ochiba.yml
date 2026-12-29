@@ -1,6 +1,6 @@
 # Pengaturan halaman /event/keeping-ochiba/
 # whatsapp_group: link undangan grup, contoh https://chat.whatsapp.com/xxxx
-whatsapp_group: ""
+whatsapp_group: "https://chat.whatsapp.com/JKXNLr47zc0BiemVHJjTEL?s=cl&p=a&iam=2"
 # whatsapp_nomor: dipakai tombol selama link grup masih kosong
 whatsapp_nomor: "6285868748800"
 foto_seleksi: /assets/event-ochiba/seleksi-ochiba-kecil.webp
