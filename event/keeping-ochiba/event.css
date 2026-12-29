@@ -34,6 +34,7 @@
 
 .oc-tree { display:grid; grid-template-columns:1fr 1fr .86fr; gap:36px 64px; align-items:center; }
 .oc-node { position:relative; margin:0; }
+.oc-tree > figure { align-self:stretch; }
 .oc-node img { display:block; width:100%; height:auto; aspect-ratio:17/10; object-fit:cover; border-radius:14px; }
 .oc-node figcaption { padding-top:12px; }
 .oc-node small,.oc-node strong,.oc-node span { display:block; }
@@ -41,7 +42,9 @@
 .oc-node strong { font:800 22px/1.3 Manrope,sans-serif; }
 .oc-node span { margin-top:2px; font-size:15px; color:var(--oc-slate); }
 .oc-n-chagoi { grid-area:1/1; } .oc-n-ochiba { grid-area:1/2; } .oc-n-kohaku { grid-area:2/2; }
-.oc-n-hasil { grid-area:1/3/3/4; padding:28px; border-radius:14px; color:#fff; background:var(--oc-leaf); }
+.oc-n-hasil { grid-area:1/3/3/4; border-radius:14px; color:#fff; background:var(--oc-leaf); }
+.oc-n-hasil img { aspect-ratio:900/834; border-radius:14px 14px 0 0; }
+.oc-hasil-isi { padding:22px 24px 26px; }
 .oc-n-hasil small { color:#ffe0d0; }
 .oc-n-hasil strong { font-size:26px; }
 .oc-n-hasil p { margin:16px 0 6px; }
