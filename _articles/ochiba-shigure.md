@@ -50,14 +50,15 @@ Menurut tulisan Joop van Tol dari Koitoday, terjemahan yang lebih pas adalah "te
 
 ## Ciri Ochiba yang bagus
 
-Menilai Ochiba mirip dengan menilai Kohaku, ditambah satu hal penting, yaitu jaring sisiknya.
+Menilai Ochiba mirip dengan menilai Kohaku, ditambah satu hal penting, yaitu jaring sisiknya. Badan dan kulit tetap menjadi dasar: kepala besar, bahu lebar, badan padat, dan pangkal ekor tebal. Setelah itu, periksa lima hal berikut.
 
-- **Badan dan kulit.** Tetap menjadi dasar penilaian. Cari kepala besar, bahu lebar, badan padat, dan pangkal ekor tebal.
-- **Warna dasar rata.** Abu-abu kebiruannya seragam dari depan sampai ekor, tidak belang atau keruh.
-- **Pola seimbang.** Cokelat tersebar merata di sepanjang badan dan tidak terlalu kecil. Idealnya menyerupai pola Kohaku yang baik.
-- **Batas pola tegas.** Cokelat terpisah jelas dari abu-abu. Tepi yang kabur membuat pola tampak kotor.
-- **Jaring sisik rapi.** Garis di sekeliling setiap sisik, yang disebut **fukurin**, membentuk jaring yang teratur. Pada Ochiba, bagian ini sangat menentukan.
-- **Sirip dada serasi.** Cokelat di pangkal sirip dada, atau *motocha*, boleh ada asalkan muncul di kedua sisi.
+![Grafis cara menilai pola Ochiba Shigure: pola cokelat, pola jaring, batas pola, warna body, dan motocha](/assets/articles/ochiba-cara-menilai.webp)
+
+1. **Pola cokelat.** Seperti pola Kohaku yang baik: tersebar seimbang di sepanjang badan dan tidak terlalu kecil.
+2. **Pola jaring.** Garis di sekeliling setiap sisik, yang disebut **fukurin**, tampak rapi dan jelas. Pada Ochiba, bagian ini sangat menentukan.
+3. **Batas pola.** Cokelat terpisah tegas dari abu-abu. Tepi yang kabur membuat pola tampak kotor.
+4. **Warna body.** Abu-abu kebiruan yang terang dan rata dari depan sampai ekor, tidak belang.
+5. **Motocha.** Warna cokelat di pangkal sirip dada, semacam motoguro versi cokelat. Tidak wajib ada, tetapi menjadi nilai tambah kalau muncul di kedua sisi.
 
 Soal warna pola, cokelat tua seperti cokelat batangan atau anggur merah umumnya lebih dihargai daripada cokelat yang kekuningan.
 
